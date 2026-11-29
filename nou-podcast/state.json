@@ -1,0 +1,406 @@
+{
+  "processed": {
+    "nou-2026-15": {
+      "status": "seeded",
+      "title": "NOU 2026: 15 - Teknisk beregningsutvalg for kommunal og fylkeskommunal økonomi"
+    },
+    "nou-2026-14": {
+      "status": "seeded",
+      "title": "NOU 2026: 14 - Kunstig intelligens i høyere utdanning"
+    },
+    "nou-2026-13": {
+      "status": "seeded",
+      "title": "NOU 2026: 13 - Matsystemet mot 2050"
+    },
+    "nou-2026-12": {
+      "status": "seeded",
+      "title": "NOU 2026: 12 - Én helsetjeneste"
+    },
+    "nou-2026-11": {
+      "status": "seeded",
+      "title": "NOU 2026: 11 - En ansvarlig, finansiell forvaltning"
+    },
+    "nou-2026-10": {
+      "status": "seeded",
+      "title": "NOU 2026: 10 - Fellesskolen"
+    },
+    "nou-2026-9": {
+      "status": "seeded",
+      "title": "NOU 2026: 9 - Veien mot et bedre og mer forutsigbart skattesystem"
+    },
+    "nou-2026-8": {
+      "status": "seeded",
+      "title": "NOU 2026: 8 - Samarbeid og informasjonsdeling for å forebygge kriminalitet"
+    },
+    "nou-2026-7": {
+      "status": "seeded",
+      "title": "NOU 2026: 7 - Forsvarlighet, risiko og tillit"
+    },
+    "nou-2026-6": {
+      "status": "seeded",
+      "title": "NOU 2026: 6 - Den nye velferdskommunen"
+    },
+    "nou-2026-4": {
+      "status": "seeded",
+      "title": "NOU 2026: 4 - Kjernekraft i Norge?"
+    },
+    "nou-2026-5": {
+      "status": "seeded",
+      "title": "NOU 2026: 5 - Grunnlaget for inntektsoppgjørene 2026"
+    },
+    "nou-2026-3": {
+      "status": "seeded",
+      "title": "NOU 2026: 3 - Straffeforfølgelsen av  Viggo Kristiansen"
+    },
+    "nou-2026-2": {
+      "status": "seeded",
+      "title": "NOU 2026: 2 - Politikk for nye generasjoner"
+    },
+    "nou-2026-1": {
+      "status": "seeded",
+      "title": "NOU 2026: 1 - En bærekraftig kommunesektor"
+    },
+    "nou-2025-11": {
+      "status": "seeded",
+      "title": "NOU 2025: 11 - Revidert konkurranselov"
+    },
+    "nou-2025-10": {
+      "status": "seeded",
+      "title": "NOU 2025: 10 - Teknisk beregningsutvalg for kommunal og fylkeskommunal økonomi"
+    },
+    "nou-2025-9": {
+      "status": "seeded",
+      "title": "NOU 2025: 9 - Nederlaget – Norge i Afghanistan 2015–2021"
+    },
+    "nou-2025-8": {
+      "status": "seeded",
+      "title": "NOU 2025: 8 - Folkehelse – verdier, kunnskap og prioritering"
+    },
+    "nou-2025-7": {
+      "status": "seeded",
+      "title": "NOU 2025: 7 - Musikklandet"
+    },
+    "nou-2025-6": {
+      "status": "seeded",
+      "title": "NOU 2025: 6 - Samboerloven"
+    },
+    "nou-2025-5": {
+      "status": "seeded",
+      "title": "NOU 2025: 5 - Kvinners arbeidshelse"
+    },
+    "nou-2025-4": {
+      "status": "seeded",
+      "title": "NOU 2025: 4 - Grunnlaget for inntektsoppgjørene 2025"
+    },
+    "nou-2025-3": {
+      "status": "seeded",
+      "title": "NOU 2025: 3 - Ny kulturmiljølov"
+    },
+    "nou-2025-2": {
+      "status": "seeded",
+      "title": "NOU 2025: 2 - Samfunnsvern og omsorg"
+    },
+    "nou-2025-1": {
+      "status": "seeded",
+      "title": "NOU 2025: 1 - Felles ansvar, felles gevinst"
+    },
+    "nou-2024-24": {
+      "status": "seeded",
+      "title": "NOU 2024: 24 - Prøvd på nytt"
+    },
+    "nou-2024-23": {
+      "status": "seeded",
+      "title": "NOU 2024: 23 - Teknisk beregningsutvalg for kommunal og fylkeskommunal økonomi"
+    },
+    "nou-2024-22": {
+      "status": "seeded",
+      "title": "NOU 2024: 22 - Norske sparebanker – tradisjon og tilpasning"
+    },
+    "nou-2024-21": {
+      "status": "seeded",
+      "title": "NOU 2024: 21 - Trygge og enkle betalinger for alle"
+    },
+    "nou-2024-20": {
+      "status": "seeded",
+      "title": "NOU 2024: 20 - Det digitale (i) livet"
+    },
+    "nou-2024-19": {
+      "status": "seeded",
+      "title": "NOU 2024: 19 - Ny boligleielov"
+    },
+    "nou-2024-18": {
+      "status": "seeded",
+      "title": "NOU 2024: 18 - En universell tannhelsetjeneste"
+    },
+    "nou-2024-17": {
+      "status": "seeded",
+      "title": "NOU 2024: 17 - Kommersielle og ideelle aktørers rolle i fellesskapets velferdstjenester"
+    },
+    "nou-2024-16": {
+      "status": "seeded",
+      "title": "NOU 2024: 16 - Endringer i verdipapirhandelloven"
+    },
+    "nou-2024-15": {
+      "status": "seeded",
+      "title": "NOU 2024: 15 - En bedre regulert drosjenæring"
+    },
+    "nou-2024-14": {
+      "status": "seeded",
+      "title": "NOU 2024: 14 - Med lov skal data deles"
+    },
+    "nou-2024-13": {
+      "status": "seeded",
+      "title": "NOU 2024: 13 - Lov og frihet"
+    },
+    "nou-2024-12": {
+      "status": "seeded",
+      "title": "NOU 2024: 12 - Håndheving av mindre narkotikaovertredelser"
+    },
+    "nou-2024-11": {
+      "status": "seeded",
+      "title": "NOU 2024: 11 - Lavlønn i Norge"
+    },
+    "nou-2024-10": {
+      "status": "seeded",
+      "title": "NOU 2024: 10 - Ny motorferdsellov"
+    },
+    "nou-2024-9": {
+      "status": "seeded",
+      "title": "NOU 2024: 9 - Ny lov om offentlige anskaffelser"
+    },
+    "nou-2024-8": {
+      "status": "seeded",
+      "title": "NOU 2024: 8 - Likestillingens neste steg"
+    },
+    "nou-2024-7": {
+      "status": "seeded",
+      "title": "NOU 2024: 7 - Norge og EØS: Utvikling og erfaringer"
+    },
+    "nou-2024-6": {
+      "status": "seeded",
+      "title": "NOU 2024: 6 - Grunnlaget for inntektsoppgjørene 2024"
+    },
+    "nou-2024-5": {
+      "status": "seeded",
+      "title": "NOU 2024: 5 - Maktens ansikt"
+    },
+    "nou-2024-4": {
+      "status": "seeded",
+      "title": "NOU 2024: 4 - Voldtekt – et uløst samfunnsproblem"
+    },
+    "nou-2024-3": {
+      "status": "seeded",
+      "title": "NOU 2024: 3 - Felles innsats mot ekstremisme: Bedre vilkår for det forebyggende arbeidet"
+    },
+    "nou-2024-2": {
+      "status": "seeded",
+      "title": "NOU 2024: 2 - I samspill med naturen"
+    },
+    "nou-2024-1": {
+      "status": "seeded",
+      "title": "NOU 2024: 1 - Definisjon og registrering av ideelle velferdsaktører"
+    },
+    "nou-2023-30": {
+      "status": "seeded",
+      "title": "NOU 2023: 30 - Utfordringer for lønnsdannelsen og norsk økonomi"
+    },
+    "nou-2023-29": {
+      "status": "seeded",
+      "title": "NOU 2023: 29 - Abort i Norge"
+    },
+    "nou-2023-28": {
+      "status": "seeded",
+      "title": "NOU 2023: 28 - Investeringskontroll"
+    },
+    "nou-2023-27": {
+      "status": "seeded",
+      "title": "NOU 2023: 27 - Et nytt system for kvalitetsutvikling"
+    },
+    "nou-2023-26": {
+      "status": "seeded",
+      "title": "NOU 2023: 26 - Ny lov om offentlige anskaffelser"
+    },
+    "nou-2023-25": {
+      "status": "seeded",
+      "title": "NOU 2023: 25 - Omstilling til lavutslipp"
+    },
+    "nou-2023-24": {
+      "status": "seeded",
+      "title": "NOU 2023: 24 - Med barnet hele vegen"
+    },
+    "nou-2023-23": {
+      "status": "seeded",
+      "title": "NOU 2023: 23 - Helhetlig forvaltning av akvakultur for bærekraftig verdiskaping"
+    },
+    "nou-2023-22": {
+      "status": "seeded",
+      "title": "NOU 2023: 22 - På vei mot en bedre regulert drosjenæring"
+    },
+    "nou-2023-21": {
+      "status": "seeded",
+      "title": "NOU 2023: 21 - Embetsordningen – i takt med tiden"
+    },
+    "nou-2023-20": {
+      "status": "seeded",
+      "title": "NOU 2023: 20 - Tegnspråk for livet"
+    },
+    "nou-2023-18": {
+      "status": "seeded",
+      "title": "NOU 2023: 18 - Genteknologi i en bærekraftig fremtid"
+    },
+    "nou-2023-19": {
+      "status": "seeded",
+      "title": "NOU 2023: 19 - Læring, hvor ble det av deg  i alt mylderet?"
+    },
+    "nou-2023-17": {
+      "status": "seeded",
+      "title": "NOU 2023: 17 - Nå er det alvor"
+    },
+    "nou-2023-16": {
+      "status": "seeded",
+      "title": "NOU 2023: 16 - Evaluering av pandemihåndteringen"
+    },
+    "nou-2023-15": {
+      "status": "seeded",
+      "title": "NOU 2023: 15 - Bærekraftsrapportering"
+    },
+    "nou-2023-14": {
+      "status": "seeded",
+      "title": "NOU 2023: 14 - Forsvarskommisjonen av 2021"
+    },
+    "nou-2023-13": {
+      "status": "seeded",
+      "title": "NOU 2023: 13 - På høy tid"
+    },
+    "nou-2023-12": {
+      "status": "seeded",
+      "title": "NOU 2023: 12 - Grunnlaget for inntektsoppgjørene 2023"
+    },
+    "nou-2023-11": {
+      "status": "seeded",
+      "title": "NOU 2023: 11 - Raskt og riktig"
+    },
+    "nou-2023-10": {
+      "status": "seeded",
+      "title": "NOU 2023: 10 - Leve og oppleve"
+    },
+    "nou-2023-9": {
+      "status": "seeded",
+      "title": "NOU 2023: 9 - Generalistkommunesystemet"
+    },
+    "nou-2023-8": {
+      "status": "seeded",
+      "title": "NOU 2023: 8 - Fellesskapets sykehus"
+    },
+    "nou-2023-7": {
+      "status": "seeded",
+      "title": "NOU 2023: 7 - Trygg barndom, sikker fremtid"
+    },
+    "nou-2023-6": {
+      "status": "seeded",
+      "title": "NOU 2023: 6 - Finanstilsynet i en ny tid – ny lov om Finanstilsynet"
+    },
+    "nou-2023-5": {
+      "status": "seeded",
+      "title": "NOU 2023: 5 - Den store forskjellen"
+    },
+    "nou-2023-4": {
+      "status": "seeded",
+      "title": "NOU 2023: 4 - Tid for handling&#xD;"
+    },
+    "nou-2023-3": {
+      "status": "seeded",
+      "title": "NOU 2023: 3 - Mer av alt – raskere&#xD;"
+    },
+    "nou-2023-2": {
+      "status": "seeded",
+      "title": "NOU 2023: 2 - Fremtidens apotek – fleksibelt og forsvarlig"
+    },
+    "nou-2023-1": {
+      "status": "seeded",
+      "title": "NOU 2023: 1 - Kvalitetsvurdering og kvalitetsutvikling i skolen&#xD;"
+    },
+    "nou-2022-21": {
+      "status": "seeded",
+      "title": "NOU 2022: 21 - Strafferettslig vern av den seksuelle selvbestemmelsesretten"
+    },
+    "nou-2022-20": {
+      "status": "seeded",
+      "title": "NOU 2022: 20 - Et helhetlig skattesystem&#xD;"
+    },
+    "nou-2022-19": {
+      "status": "seeded",
+      "title": "NOU 2022: 19 - Oljepionerene –  en kompensasjonsordning&#xD;"
+    },
+    "nou-2022-18": {
+      "status": "seeded",
+      "title": "NOU 2022: 18 - Mellom mobilitet og migrasjon&#xD;"
+    },
+    "nou-2022-17": {
+      "status": "seeded",
+      "title": "NOU 2022: 17 - Veier inn&#xD;\n – ny modell for opptak til universiteter og høyskoler"
+    },
+    "nou-2022-16": {
+      "status": "seeded",
+      "title": "NOU 2022: 16 - En folkehøgskole for alle"
+    },
+    "nou-2022-15": {
+      "status": "seeded",
+      "title": "NOU 2022: 15 - Utleverings- og arrestordreloven&#xD;"
+    },
+    "nou-2022-14": {
+      "status": "seeded",
+      "title": "NOU 2022: 14 - Inntektsmåling i jordbruket"
+    },
+    "nou-2022-13": {
+      "status": "seeded",
+      "title": "NOU 2022: 13 - Med videre betydning&#xD;"
+    },
+    "nou-2022-12": {
+      "status": "seeded",
+      "title": "NOU 2022: 12 - Fondet i en brytningstid"
+    },
+    "nou-2022-11": {
+      "status": "seeded",
+      "title": "NOU 2022: 11 - Ditt personvern – vårt felles ansvar&#xD;"
+    },
+    "nou-2022-10": {
+      "status": "seeded",
+      "title": "NOU 2022: 10 - Inntektssystemet for kommunene"
+    },
+    "nou-2022-9": {
+      "status": "seeded",
+      "title": "NOU 2022: 9 - En åpen og opplyst  offentlig samtale"
+    },
+    "nou-2022-8": {
+      "status": "seeded",
+      "title": "NOU 2022: 8 - Ny minerallov"
+    },
+    "nou-2022-7": {
+      "status": "seeded",
+      "title": "NOU 2022: 7 - Et forbedret pensjonssystem&#xD;"
+    },
+    "nou-2022-6": {
+      "status": "seeded",
+      "title": "NOU 2022: 6 - Nett i tide"
+    },
+    "nou-2022-5": {
+      "status": "seeded",
+      "title": "NOU 2022: 5 - Myndighetenes håndtering av koronapandemien – del 2&#xD;"
+    },
+    "nou-2022-4": {
+      "status": "seeded",
+      "title": "NOU 2022: 4 - Grunnlaget for inntektsoppgjørene 2022"
+    },
+    "nou-2022-2": {
+      "status": "seeded",
+      "title": "NOU 2022: 2 - Akademisk ytringsfrihet&#xD;"
+    },
+    "nou-2022-3": {
+      "status": "seeded",
+      "title": "NOU 2022: 3 - På trygg grunn&#xD;"
+    }
+  },
+  "monthlyChars": {},
+  "_info": "seeded = fantes i RSS-feeden da prosjektet startet 2026-11-29, leses ikke inn"
+}

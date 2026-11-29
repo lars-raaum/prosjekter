@@ -1,0 +1,80 @@
+name: nou-podcast
+
+on:
+  # Mac-en pusher en ny NOU til inbox/
+  push:
+    branches: [main]
+    paths: ['nou-podcast/inbox/**']
+  # Plukker opp NOU-er som ventet (maks én per kjøring)
+  schedule:
+    - cron: '30 6 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Ikke kall ElevenLabs/Podbean, bare vis valgt tekst og pris'
+        type: boolean
+        default: false
+      force:
+        description: 'Overstyr sperrene (alder, usikkerhet, tegntak)'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nou-podcast
+  cancel-in-progress: false
+
+jobs:
+  episode:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    defaults:
+      run:
+        working-directory: nou-podcast
+    steps:
+      - uses: actions/checkout@v4
+      - name: Noe å gjøre?
+        id: check
+        run: |
+          if ls inbox/*.json >/dev/null 2>&1; then echo "go=true" >> $GITHUB_OUTPUT; else echo "Tom inbox."; fi
+      - uses: actions/setup-node@v4
+        if: steps.check.outputs.go
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: nou-podcast/package-lock.json
+      - if: steps.check.outputs.go
+        run: npm ci
+      - if: steps.check.outputs.go
+        run: node process.js ${{ inputs.dry_run && '--dry-run' || '' }}
+        env:
+          FORCE: ${{ inputs.force && '1' || '' }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ELEVENLABS_VOICE_ID: ${{ secrets.ELEVENLABS_VOICE_ID }}
+          PODBEAN_CLIENT_ID: ${{ secrets.PODBEAN_CLIENT_ID }}
+          PODBEAN_CLIENT_SECRET: ${{ secrets.PODBEAN_CLIENT_SECRET }}
+          MAILJET_API_KEY: ${{ secrets.MAILJET_API_KEY }}
+          MAILJET_API_SECRET: ${{ secrets.MAILJET_API_SECRET }}
+          EMAIL_FROM: ${{ secrets.EMAIL_FROM }}
+          EMAIL_TO: ${{ secrets.EMAIL_TO }}
+      - name: Last opp lyd/tekst (for feilsøking eller manuell publisering)
+        if: always() && steps.check.outputs.go
+        uses: actions/upload-artifact@v4
+        with:
+          name: nou-podcast-out
+          path: nou-podcast/out/
+          if-no-files-found: ignore
+          retention-days: 30
+      - name: Lagre tilstand
+        if: always() && steps.check.outputs.go && !inputs.dry_run
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A state.json inbox
+          git diff --cached --quiet && exit 0
+          git commit -m "nou-podcast: oppdater tilstand"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
+          exit 1

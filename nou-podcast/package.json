@@ -1,0 +1,13 @@
+{
+  "name": "nou-podcast",
+  "private": true,
+  "scripts": {
+    "start": "node process.js",
+    "dry-run": "node process.js --dry-run"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.14.0",
+    "mammoth": "^1.8.0",
+    "zod": "^4.0.0"
+  }
+}
