@@ -64,6 +64,9 @@ jobs:
           path: ~/.cache/puppeteer
           key: puppeteer-${{ hashFiles('cabin-checkers/package-lock.json') }}
       - run: npm ci
+        env:
+          # DNT bruker API-et og trenger ikke Chrome
+          PUPPETEER_SKIP_DOWNLOAD: ${{ startsWith(steps.pick.outputs.args, 'dnt') }}
       - run: node check.js ${{ steps.pick.outputs.args }}
         env:
           MAILJET_API_KEY: ${{ secrets.MAILJET_API_KEY }}

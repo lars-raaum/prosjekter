@@ -9,7 +9,6 @@
 
 const fs = require('fs');
 const path = require('path');
-const puppeteer = require('puppeteer');
 const { sendMail } = require('../felles/mailjet');
 
 const site = process.argv[2];
@@ -91,38 +90,22 @@ async function checkLagoya(page, cabin, startDate, endDate) {
   return { cabin, startDate, endDate, url, isAvailable: data.isAvailable };
 }
 
-async function checkDnt(page, cabin, startDate, endDate) {
+// DNT: bruker JSON-API-et som hyttebestilling.dnt.no selv kaller (ingen nettleser nødvendig).
+// Svaret har én oppføring per enhet med `available` (antall ledige).
+async function checkDnt(cabin, startDate, endDate) {
   const url = `https://hyttebestilling.dnt.no/hytte/${cabin.id}?startDate=${startDate}&endDate=${endDate}`;
-  await page.goto(url, { waitUntil: 'networkidle0', timeout: 90000 });
-
-  // Godta cookie-banner hvis den finnes
-  await page.evaluate(() => {
-    const words = ['godta', 'aksepter', 'tillat', 'ok', 'godkjenn', 'jeg forstår', 'forstår', 'accept', 'allow'];
-    const buttons = Array.from(document.querySelectorAll('button, a.button, .button, [role="button"]'));
-    for (const w of words) {
-      const b = buttons.find(btn => (btn.innerText || '').toLowerCase().includes(w));
-      if (b) { b.click(); return; }
-    }
-  }).catch(() => {});
-  await sleep(2000);
-  await sleep(10000);
-
-  const data = await page.evaluate(() => {
-    const pattern = /(\d+)\/(\d+)\s+ledig/i;
-    const matches = [];
-    document.querySelectorAll('*').forEach(el => {
-      const m = (el.innerText || '').match(pattern);
-      if (m) matches.push({ available: parseInt(m[1]), total: parseInt(m[2]) });
-    });
-    const cartButtons = Array.from(document.querySelectorAll('button'))
-      .filter(b => b.innerText.trim() === 'Legg i handlekurv');
-    return {
-      isAvailable: matches.some(m => m.available > 0) || cartButtons.some(b => !b.disabled),
-      availableCount: matches[0]?.available || 0,
-      totalCount: matches[0]?.total || 0
-    };
-  });
-  return { cabin: cabin.name, cabinId: cabin.id, startDate, endDate, url, ...data };
+  const api = `https://hyttebestilling.dnt.no/api/booking/available-price?cabinId=${cabin.id}&fromDate=${startDate}&toDate=${endDate}`;
+  const res = await fetch(api, { headers: { 'User-Agent': 'Mozilla/5.0 (cabin-checker)', Accept: 'application/json' } });
+  if (!res.ok) throw new Error(`DNT-API svarte ${res.status}`);
+  const products = (await res.json())?.data?.productsAndPrices;
+  if (!Array.isArray(products)) throw new Error('Uventet svar fra DNT-API – har det endret seg?');
+  const availableCount = products.reduce((n, p) => n + (Number(p.available) || 0), 0);
+  return {
+    cabin: cabin.name, cabinId: cabin.id, startDate, endDate, url,
+    isAvailable: availableCount > 0,
+    availableCount,
+    totalCount: products.length
+  };
 }
 
 // ---------------------------------------------------------------------------
@@ -158,28 +141,32 @@ async function main() {
 
   const results = [];
   if (ranges.length > 0) {
-    const browser = await puppeteer.launch({ headless: true, args: ['--no-sandbox', '--disable-setuid-sandbox'] });
+    // Bare Lågøya trenger nettleser; DNT bruker API-et direkte
+    const browser = site === 'lagoya'
+      ? await require('puppeteer').launch({ headless: true, args: ['--no-sandbox', '--disable-setuid-sandbox'] })
+      : null;
     try {
       for (const cabin of cabins) {
         for (const { startDate, endDate } of ranges) {
           const name = cabin.name || cabin;
-          const page = await browser.newPage();
+          const page = browser ? await browser.newPage() : null;
           try {
             const r = site === 'lagoya'
               ? await checkLagoya(page, cabin, startDate, endDate)
-              : await checkDnt(page, cabin, startDate, endDate);
+              : await checkDnt(cabin, startDate, endDate);
             console.log(`${r.isAvailable ? '🟢' : '⚪'} ${name} ${startDate}–${endDate}`);
             results.push(r);
           } catch (err) {
             console.error(`❌ ${name} ${startDate}–${endDate}: ${err.message}`);
             results.push({ cabin: name, startDate, endDate, isAvailable: false, error: err.message });
           } finally {
-            await page.close().catch(() => {});
+            if (page) await page.close().catch(() => {});
           }
+          if (!browser) await sleep(500); // vær snill mot DNT-API-et
         }
       }
     } finally {
-      await browser.close();
+      if (browser) await browser.close();
     }
   }
 
