@@ -1,0 +1,26 @@
+name: probe-regjeringen (midlertidig)
+on:
+  push:
+    paths: ['.github/workflows/probe-regjeringen.yml']
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          UA="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+          mkdir -p probe; out=probe/result.txt; : > $out
+          for u in \
+            "https://www.regjeringen.no/no/rss/Rss/2581966/?documentType=dokumenter/nouer" \
+            "https://www.regjeringen.no/no/dokumenter/nou-2026-14/id3191187/" \
+            "https://www.regjeringen.no/contentassets/321531d5b1124e0d9411102a34f567a1/no/docx/nou202620260006000ddddocx.docx" \
+            "https://www.regjeringen.no/contentassets/321531d5b1124e0d9411102a34f567a1/no/pdfs/nou202620260006000dddpdfs.pdf"; do
+            echo "$(curl -s -o body -w '%{http_code} %{content_type} %{size_download}' -A "$UA" -H 'Accept-Language: nb-NO' "$u") $u" >> $out
+            grep -o '<title>[^<]*' body | head -1 >> $out || true
+          done
+          curl -s -A "$UA" "https://www.regjeringen.no/no/dokumenter/nou-2026-14/id3191187/" | grep -oE 'href="[^"]*(docx|pdf|epub|\?ch=)[^"]*"' | sort -u | head -30 >> $out || true
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add probe && git commit -m "probe: resultat" && git push
