@@ -1,0 +1,40 @@
+name: weather-bot
+
+on:
+  schedule:
+    # GitHub bruker UTC: 05:00 UTC = 06:00 vinter / 07:00 sommer i Oslo.
+    # Kjøringer kan bli forsinket 5–30 minutter.
+    - cron: '0 5 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Ikke send e-post, bare test'
+        type: boolean
+        default: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    defaults:
+      run:
+        working-directory: weather-bot
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: weather-bot/package-lock.json
+      - run: npm ci
+      - run: node index.js ${{ inputs.dry_run && '--dry-run' || '' }}
+        env:
+          MAILJET_API_KEY: ${{ secrets.MAILJET_API_KEY }}
+          MAILJET_API_SECRET: ${{ secrets.MAILJET_API_SECRET }}
+          EMAIL_FROM: ${{ secrets.EMAIL_FROM }}
+          EMAIL_TO: ${{ secrets.EMAIL_TO }}
+          EMAIL_FROM_NAME: Weather Bot
+          LOCATION_NAME: Oslo
+          LATITUDE: '59.91'
+          LONGITUDE: '10.75'
+          TIMEZONE: Europe/Oslo
