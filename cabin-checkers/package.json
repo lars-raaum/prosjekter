@@ -1,0 +1,11 @@
+{
+  "name": "cabin-checkers",
+  "private": true,
+  "scripts": {
+    "lagoya": "node check.js lagoya",
+    "dnt": "node check.js dnt"
+  },
+  "dependencies": {
+    "puppeteer": "^24.3.0"
+  }
+}

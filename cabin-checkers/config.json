@@ -1,0 +1,15 @@
+{
+  "lagoya": {
+    "cabins": ["furulund", "sydnes", "enern", "hogda", "solhoy", "makeskjaer", "varden", "skrenten", "fjordglott"],
+    "dateRanges": []
+  },
+  "dnt": {
+    "cabins": [
+      { "id": "101209", "name": "Fuglemyrhytta" },
+      { "id": "101024831", "name": "Gressholmen - Styrbord" },
+      { "id": "101233402", "name": "Skjennungsvolden" }
+    ],
+    "dateRanges": [],
+    "upcomingWeekends": 2
+  }
+}

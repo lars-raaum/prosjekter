@@ -1,0 +1,82 @@
+name: cabin-checkers
+
+on:
+  schedule:
+    # UTC. Om vinteren er Oslo UTC+1, om sommeren UTC+2.
+    - cron: '0 5 * * 0,1,3,4,5,6'  # Lågøya, alle datoer (06/07 Oslo)
+    - cron: '0 5 * * 2'            # Lågøya, avbestillingsvindu tirsdag morgen
+    - cron: '0 11 * * 2'           # Lågøya, avbestillingsvindu tirsdag midt på dagen
+    - cron: '0 4 * * 0,2'          # DNT søndag og tirsdag morgen (05/06 Oslo)
+    - cron: '0 12 * * 2'           # DNT tirsdag ettermiddag
+  workflow_dispatch:
+    inputs:
+      site:
+        description: 'Hvilken sjekk'
+        type: choice
+        options: [lagoya, dnt]
+        default: dnt
+      cancellation_window:
+        description: 'Lågøya: bare avbestillingsvinduet (10–12 dager frem)'
+        type: boolean
+        default: false
+      dry_run:
+        description: 'Ikke send e-post'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: commit-results
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: cabin-checkers
+    steps:
+      - name: Velg sjekk
+        id: pick
+        working-directory: .
+        run: |
+          case "${{ github.event.schedule }}" in
+            '0 5 * * 0,1,3,4,5,6') echo "args=lagoya" >> $GITHUB_OUTPUT ;;
+            '0 5 * * 2'|'0 11 * * 2') echo "args=lagoya --cancellation-window" >> $GITHUB_OUTPUT ;;
+            '0 4 * * 0,2'|'0 12 * * 2') echo "args=dnt" >> $GITHUB_OUTPUT ;;
+            *)
+              a="${{ inputs.site }}"
+              [ "${{ inputs.cancellation_window }}" = "true" ] && a="$a --cancellation-window"
+              [ "${{ inputs.dry_run }}" = "true" ] && a="$a --dry-run"
+              echo "args=$a" >> $GITHUB_OUTPUT ;;
+          esac
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: cabin-checkers/package-lock.json
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/puppeteer
+          key: puppeteer-${{ hashFiles('cabin-checkers/package-lock.json') }}
+      - run: npm ci
+      - run: node check.js ${{ steps.pick.outputs.args }}
+        env:
+          MAILJET_API_KEY: ${{ secrets.MAILJET_API_KEY }}
+          MAILJET_API_SECRET: ${{ secrets.MAILJET_API_SECRET }}
+          EMAIL_FROM: ${{ secrets.EMAIL_FROM }}
+          EMAIL_TO: ${{ secrets.EMAIL_TO }}
+      - name: Lagre resultater i repoet
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add */results
+          git diff --cached --quiet && exit 0
+          git commit -m "cabin-checkers: resultater $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
+          exit 1
