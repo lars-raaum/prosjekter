@@ -35,6 +35,9 @@ jobs:
         working-directory: nou-podcast
     steps:
       - uses: actions/checkout@v4
+      # Reserve: PDF fra Kudos hvis Mac-en ikke har levert Word-filen innen ca. 30 timer
+      - name: Kudos-reserve
+        run: node kudos.js
       - name: Noe å gjøre?
         id: check
         run: |

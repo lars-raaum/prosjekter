@@ -12,6 +12,13 @@ Mac (hver time, launchd)                      GitHub Actions (starter av pushen)
 (også GitHub Actions). RSS-feeden er unntatt, men ikke dokumentene. Fra et vanlig
 hjemmenett går det fint.
 
+**Reserve: PDF fra Kudos.** Har Mac-en ikke levert Word-filen innen ca. 30 timer (eller den
+meldte feil), henter `kudos.js` PDF-en fra [Kudos](https://kudos.dfo.no/apne-data) (DFØ), som
+ikke ligger bak Cloudflare. `lib/pdf.js` deler PDF-en etter bokmerkene (eller skriftstørrelse
+når bokmerkene mangler), fjerner topptekst, bunntekst, fotnoter og vannmerker, og håndterer
+to spalter. På NOU 2026: 4 ble sammendraget 99,9 % likt Word-versjonen. E-posten sier fra når
+en episode er laget fra PDF.
+
 ## Sperrer
 - Maks én episode per kjøring, alltid den nyeste. Ventende tas i neste kjøring (daglig 06:30 UTC).
 - NOU-er eldre enn 7 dager hoppes over (e-post).

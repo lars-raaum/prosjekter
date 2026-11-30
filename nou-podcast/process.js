@@ -1,6 +1,6 @@
 // Lager én podkastepisode fra den nyeste NOU-en i inbox/.
 //
-// Flyt: inbox/<id>.docx + <id>.json  →  Claude finner sammendragskapitlet  →  ElevenLabs
+// Flyt: inbox/<id>.docx (fra Mac-en) eller <id>.pdf (Kudos-reserven, se kudos.js) + <id>.json  →  Claude finner sammendragskapitlet  →  ElevenLabs
 //       →  Podbean  →  e-post  →  state.json oppdateres og filene fjernes fra inbox/
 //
 //   node process.js             vanlig kjøring
@@ -17,6 +17,7 @@ const Anthropic = require('@anthropic-ai/sdk').default;
 const { zodOutputFormat } = require('@anthropic-ai/sdk/helpers/zod');
 const { z } = require('zod');
 const { parseDocx, sectionWithChildren } = require('./lib/docx');
+const { parsePdf } = require('./lib/pdf');
 const { sendMail } = require('../felles/mailjet');
 
 const DRY_RUN = process.argv.includes('--dry-run');
@@ -56,7 +57,7 @@ function record(state, id, entry) {
 }
 
 function removeFromInbox(id) {
-  for (const ext of ['.docx', '.json']) fs.rmSync(path.join(INBOX, id + ext), { force: true });
+  for (const ext of ['.docx', '.pdf', '.json']) fs.rmSync(path.join(INBOX, id + ext), { force: true });
 }
 
 // ---------------------------------------------------------------------------
@@ -258,14 +259,15 @@ async function main() {
     saveState(state);
     await sendMail({
       subject: `NOU-podkast: fikk ikke hentet ${m.title}`,
-      text: `${m.error}\n${m.link}\n\nLast ned Word-filen selv og legg den i nou-podcast/inbox/ som ${m.id}.docx, ` +
+      text: `${m.error}\n${m.link}\n\nReserven prøver å hente PDF-en fra Kudos i de neste daglige kjøringene. ` +
+        `Vil du heller bruke Word-filen: last den ned selv og legg den i nou-podcast/inbox/ som ${m.id}.docx, ` +
         `sammen med ${m.id}.json (kopier fra git-historikken), og slett oppføringen i state.json.`,
       fromName: 'NOU-podkast',
     });
   }
 
   const pending = inbox
-    .filter(m => !state.processed[m.id] && fs.existsSync(path.join(INBOX, m.id + '.docx')))
+    .filter(m => !state.processed[m.id] && ['.docx', '.pdf'].some(ext => fs.existsSync(path.join(INBOX, m.id + ext))))
     .sort((a, b) => new Date(b.pubDate) - new Date(a.pubDate));
 
   if (pending.length === 0) { console.log('Ingen nye NOU-er i inbox.'); return; }
@@ -286,9 +288,12 @@ async function main() {
     return;
   }
 
-  // 1. Les Word-filen og finn sammendraget
-  const { sections } = await parseDocx(path.join(INBOX, meta.id + '.docx'));
-  console.log(`📑 ${sections.length} seksjoner`);
+  // 1. Les Word-filen (eller PDF-en fra Kudos) og finn sammendraget
+  const docx = path.join(INBOX, meta.id + '.docx');
+  const source = fs.existsSync(docx) ? 'word' : 'pdf';
+  const { sections, warnings } = source === 'word' ? await parseDocx(docx) : await parsePdf(path.join(INBOX, meta.id + '.pdf'));
+  console.log(`📑 ${sections.length} seksjoner fra ${source === 'word' ? 'Word' : 'PDF (Kudos)'}`);
+  if (source === 'pdf') for (const w of warnings) console.log(`   ⚠️  ${w}`);
   const summary = await findSummary(meta, sections);
   console.log(`🧭 Valgt: ${summary.headings.join(' / ')} – ${summary.text.length} tegn${summary.confident ? '' : ' (USIKKER)'}\n   ${summary.reason}`);
 
@@ -308,7 +313,7 @@ async function main() {
   // 2. Sperrer
   const stop = async (status, why) => {
     console.log(`⛔ ${why}`);
-    record(state, meta.id, { status, title: meta.title, chars: spoken.length, heading: summary.heading });
+    record(state, meta.id, { status, title: meta.title, chars: spoken.length, heading: summary.heading, source });
     removeFromInbox(meta.id);
     saveState(state);
     await sendMail({
@@ -327,7 +332,7 @@ async function main() {
   state.monthlyChars[month()] = usedThisMonth + spoken.length;
   fs.mkdirSync(OUT, { recursive: true });
   fs.writeFileSync(path.join(OUT, `${meta.id}.mp3`), audio);
-  record(state, meta.id, { status: 'audio-generated', title: meta.title, chars: spoken.length, heading: summary.heading });
+  record(state, meta.id, { status: 'audio-generated', title: meta.title, chars: spoken.length, heading: summary.heading, source });
   saveState(state);
 
   // 4. Publiser
@@ -353,7 +358,9 @@ async function main() {
   console.log(`✅ Publisert: ${url}`);
   await sendMail({
     subject: `🎙️ Ny episode: ${title}`,
-    text: `${url}\n\nKapittel: ${summary.headings.join(' / ')} (${spoken.length} tegn, ca. $${cost.toFixed(2)})\n\n${description}`,
+    text: `${url}\n\nKapittel: ${summary.headings.join(' / ')} (${spoken.length} tegn, ca. $${cost.toFixed(2)})` +
+      (source === 'pdf' ? '\nKilde: PDF fra Kudos (Word-filen kom ikke fra Mac-en) – lytt gjerne gjennom for feil fra PDF-lesingen.' : '') +
+      `\n\n${description}`,
     fromName: 'NOU-podkast',
   });
 }
