@@ -70,3 +70,18 @@ def test_ikke_avsluttet_nar_avkortet():
     # Simuler referat under arbeid: alt etter Bastholms siste hovedinnlegg fjernes
     st = parse(html[:kutt] + '>x</div></div>')
     assert not st.avsluttet
+
+
+def test_telling(st):
+    from src.oppsummer import telling
+    t = "\n".join(telling(st))
+    assert "Une Bastholm (MDG): 2 hovedspørsmål, 3 replikker" in t
+    assert "Kristian August Eilertsen (FrP): 1 hovedspørsmål, 7 replikker" in t
+    assert "Hovedspørsmål 1: 22 replikker" in t
+
+
+def test_html_tegnsett():
+    from src.epost import til_html
+    h = til_html("Spørsmål om æ, ø og å")
+    assert '<meta charset="utf-8">' in h
+    assert "æ, ø og å" in h

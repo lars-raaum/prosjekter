@@ -24,6 +24,32 @@ def _taler(i: Innlegg) -> str:
     return f"{i.navn} ({i.parti})" if i.parti else i.navn
 
 
+def telling(st: Sporretime) -> List[str]:
+    """Ferdig opptelte innlegg, så modellen ikke må telle selv."""
+    hoved: dict = {}
+    repl: dict = {}
+    parti: dict = {}
+    for h in st.hovedsporsmal:
+        navn = f"{h.sporsmalsstiller} ({h.parti})"
+        hoved[navn] = hoved.get(navn, 0) + 1
+        parti[h.parti] = parti.get(h.parti, 0) + 1
+        for r in h.replikker:
+            if r.rolle == "representant":
+                n = f"{r.navn} ({r.parti})"
+                repl[n] = repl.get(n, 0) + 1
+                parti[r.parti] = parti.get(r.parti, 0) + 1
+    ut = ["FERDIG TELTE INNLEGG (bruk disse tallene, ikke tell selv):"]
+    for n in sorted(set(hoved) | set(repl), key=lambda x: -(hoved.get(x, 0) + repl.get(x, 0))):
+        ut.append(f"- {n}: {hoved.get(n, 0)} hovedspørsmål, {repl.get(n, 0)} replikker")
+    ut.append("Per parti (hovedspørsmål + replikker): " + ", ".join(
+        f"{p} {k}" for p, k in sorted(parti.items(), key=lambda x: -x[1])))
+    for h in st.hovedsporsmal:
+        per = h.tilleggsspørsmål_per_person()
+        ut.append(f"Hovedspørsmål {h.nr}: {sum(per.values())} replikker fra representanter"
+                  + (f" ({', '.join(f'{k} {v}' for k, v in per.items())})" if per else ""))
+    return ut
+
+
 def bygg_input(md: Motedag, st: Sporretime, url: str) -> str:
     """Komprimert, strukturert tekst av referatet: det modellen faktisk trenger."""
     linjer: List[str] = [
@@ -31,6 +57,8 @@ def bygg_input(md: Motedag, st: Sporretime, url: str) -> str:
         f"Statsråder som møtte: {', '.join(md.statsrader or st.statsrader)}",
         f"Ukorrigert referat: {'ja' if st.ukorrigert else 'nei'}",
         f"Antall hovedspørsmål: {len(st.hovedsporsmal)}",
+        "",
+        *telling(st),
         "",
     ]
     for h in st.hovedsporsmal:

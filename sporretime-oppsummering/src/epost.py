@@ -34,8 +34,11 @@ def til_html(markdown_tekst: str) -> str:
     for tag, stil in STIL.items():
         html = re.sub(rf"<{tag}(?=[\s>])", f'<{tag} style="{stil}"', html)
     return (
+        '<!DOCTYPE html>\n<html lang="no">\n<head>\n<meta charset="utf-8">\n'
+        '<meta name="viewport" content="width=device-width, initial-scale=1">\n</head>\n<body>\n'
         '<div style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;'
-        'font-size:15px;line-height:1.5;max-width:720px;color:#222;">' + html + "</div>"
+        'font-size:15px;line-height:1.5;max-width:720px;color:#222;">' + html + "</div>\n"
+        "</body>\n</html>\n"
     )
 
 
