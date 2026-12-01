@@ -24,6 +24,7 @@ SENDT = ROT / "state" / "sendt"
 FORSINKET = ROT / "state" / "forsinket"
 FEIL = ROT / "state" / "feil"
 DATA = ROT / "state" / "data"
+KONTROLL = ROT / "state" / "kontroll"
 FRIST = time(18, 0)
 
 
@@ -59,6 +60,7 @@ def kjør(dato: date, nå: datetime, tving: bool, tørr: bool, cron: bool) -> in
         return 0
 
     from .oppsummer import bygg_input, oppsummer
+    from .parse import finn_innlegg
 
     st = h.sporretime
     if not md.statsrader:
@@ -70,10 +72,14 @@ def kjør(dato: date, nå: datetime, tving: bool, tørr: bool, cron: bool) -> in
         print("Skrev modellinput til utkast.txt")
         return 0
 
-    o = oppsummer(md, st, url)
+    o = oppsummer(md, st, url, finn_innlegg(h.html))
+    if not tørr:
+        _skriv(KONTROLL / f"{nøkkel}.json", {"runder": o.kontroll})
     if tørr:
         (ROT / "utkast.md").write_text(f"EMNE: {o.emne}\n\n{o.markdown}", encoding="utf-8")
         (ROT / "utkast.html").write_text(epost.til_html(o.markdown), encoding="utf-8")
+        (ROT / "utkast-kontroll.json").write_text(
+            json.dumps({"runder": o.kontroll}, ensure_ascii=False, indent=2), encoding="utf-8")
         print(f"Tørrkjøring: skrev utkast.md og utkast.html ({o.emne})")
         return 0
 

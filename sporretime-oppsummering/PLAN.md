@@ -98,3 +98,11 @@ sporretime-oppsummering/
 ## Åpne spørsmål
 - Mottakeradresse og verifisert Mailjet-avsender (bruker de felles secrets `EMAIL_TO` og `EMAIL_FROM`).
 - Senere: statistikk over hvem som spør hvem, transkribering som reserve.
+
+## Kvalitetskontroll (01.12.2026)
+Etter at utkast 2 la et standpunkt i feil munn («Stortingets vedtak» om fødestrukturen, mens Lie bare viste til statsrådens løfte), er det lagt inn tre lag:
+1. **Prompt** (`prompts/oppsummering.md`): referatet er eneste kilde, alt skal tilskrives den som sa det, og påstander skal skilles fra fakta.
+2. **Faktasjekk med Claude** (`prompts/kontroll.md`, `prompts/retting.md`): et eget kall sjekker hver påstand mot referatet og returnerer feil som JSON. Feilene rettes, og kontrollen kjøres på nytt, opptil 2 rettinger. Feil som blir stående, vises som et varsel øverst i mailen. Loggen lagres i `state/kontroll/`.
+3. **Maskinell sitatsjekk** (`src/sitatsjekk.py`): hvert «sitat» skal stå ordrett i referatet og være sagt av en person som nevnes i samme setning, eller av noen som deltok i samme hovedspørsmål.
+
+Referatet sendes som en bufret prefiks (prompt caching), så kontroll- og retterundene koster lite ekstra.

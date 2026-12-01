@@ -65,6 +65,7 @@ jobs:
           path: |
             sporretime-oppsummering/utkast.md
             sporretime-oppsummering/utkast.html
+            sporretime-oppsummering/utkast-kontroll.json
           if-no-files-found: ignore
       - name: Lagre status i repoet
         if: always()
