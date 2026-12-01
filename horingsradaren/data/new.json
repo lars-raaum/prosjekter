@@ -1,19 +1,13 @@
 [
  {
-  "id": "ep-20261201CHE14513",
-  "src": "ep",
-  "type": "Komitéhøring",
-  "title": "Platform power and political visibility: impacts on democratic discourse",
-  "url": "https://www.europarl.europa.eu/committees/en/platform-power-and-political-visibility-/product-details/20261201CHE14513",
-  "dep": "Komité IMCO EUDS",
-  "desc": "On 7 December, the EUDS and IMCO Committees will hold a joint public hearing on “Platform power and political visibility” examining the impacts of algorithmic systems and platform design choices on democratic discourse.",
-  "frist": "07.12.2026",
-  "tider": [
-   {
-    "sted": "Brussel",
-    "tid": "07.12.2026 kl. 15:00"
-   }
-  ],
+  "id": "reg-3194982",
+  "src": "reg",
+  "type": "Høring",
+  "title": "Høring av forslag til ny forskrift om beredskapslagring av petroleumsprodukter",
+  "url": "https://www.regjeringen.no/no/dokumenter/horing-av-forslag-til-ny-forskrift-om-beredskapslagring-av-petroleumsprodukter/id3194982/",
+  "dep": "Nærings- og fiskeridepartementet",
+  "desc": "Nærings- og fiskeridepartementet (NFD) sender med dette forslag til ny forskrift om beredskapslagring av petroleumsprodukter på høring. Forskriften skal erstatte forskrift av 1. september 2006 nr. 1019 om beredskapslagring av",
+  "frist": "01.03.2027",
   "firstSeen": "2026-12-01"
  }
 ]
