@@ -20,7 +20,7 @@ concurrency:
 
 jobs:
   oppdater:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04   # Playwright 1.48 støtter 24.04
     timeout-minutes: 15
     defaults:
       run:
@@ -31,6 +31,9 @@ jobs:
         with:
           python-version: '3.12'
       - name: Installer Playwright (for Europaparlamentet)
+        # Feiler dette (f.eks. Ubuntu-speilet nede), beholdes forrige EP-data
+        continue-on-error: true
+        timeout-minutes: 6
         run: |
           pip install playwright==1.48.0
           python -m playwright install --with-deps chromium
