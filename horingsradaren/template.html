@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Åpne høringer fra regjeringen, Stortinget, EU-kommisjonen og Europaparlamentet.">
+<title>Høringsradaren</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap">
+<style>
+html{-webkit-text-size-adjust:100%}:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}
+/* Layout: massive countdown masthead, then a dense deadline-ordered grid of cards with big day counters */
+:root{
+  --bg:#eef0f4; --surface:#ffffff; --ink:#0d1226; --muted:#5b6380; --line:#d5d9e4;
+  --reg:#1f3cff; --sto:#0b7a5a; --ec:#9a6a00; --ep:#c0175c; --hot:#ff4d1f; --hot-bg:#fff0ea; --hero:#0d1226; --hero-fg:#f3f5ff;
+  --display:"Bricolage Grotesque",system-ui,sans-serif; --body:"Instrument Sans",system-ui,sans-serif; --mono:"JetBrains Mono",ui-monospace,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0a0d1a; --surface:#131833; --ink:#eef1ff; --muted:#98a0c4; --line:#252c52;
+  --reg:#7d8fff; --sto:#3fd6a3; --ec:#f2c14e; --ep:#ff74a8; --hot:#ff7a52; --hot-bg:#2a1610; --hero:#050712; --hero-fg:#f3f5ff; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0a0d1a; --surface:#131833; --ink:#eef1ff; --muted:#98a0c4; --line:#252c52;
+  --reg:#7d8fff; --sto:#3fd6a3; --ec:#f2c14e; --ep:#ff74a8; --hot:#ff7a52; --hot-bg:#2a1610; --hero:#050712; --hero-fg:#f3f5ff; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.5}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.hero{background:var(--hero);color:var(--hero-fg);margin-top:calc(-1 * env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 2.5rem);padding-bottom:2.5rem;overflow:hidden;position:relative}
+.hero::after{content:"";position:absolute;right:-8rem;top:-8rem;width:32rem;height:32rem;border-radius:50%;background:radial-gradient(circle,#1f3cff55,transparent 65%);pointer-events:none}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:.7}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(3rem,9vw,7.5rem);line-height:.9;letter-spacing:-.04em;margin:.6rem 0 1rem;text-wrap:balance}
+h1 em{font-style:normal;color:#ffd23f}
+.lede{max-width:60ch;font-size:1.1rem;opacity:.85;margin:0}
+.stats{display:flex;flex-wrap:wrap;gap:1.5rem 2.5rem;margin-top:2.2rem;position:relative;z-index:1}
+.stat b{display:block;font-family:var(--display);font-weight:800;font-size:clamp(2.4rem,5vw,3.6rem);line-height:1;font-variant-numeric:tabular-nums}
+.stat span{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;opacity:.7}
+.stat.reg b{color:#8fa0ff}.stat.sto b{color:#55e3b4}.stat.hot b{color:#ff7a52}.stat.ec b{color:#f2c14e}.stat.ep b{color:#ff74a8}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding-block:.9rem}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+.controls{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}
+.seg{display:flex;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:3px}
+.seg button{font:600 14px var(--body);border:0;background:none;color:var(--muted);padding:.45rem .95rem;border-radius:999px;cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.seg button:focus-visible,#q:focus-visible,select:focus-visible{outline:3px solid var(--reg);outline-offset:2px}
+#q{flex:1 1 220px;min-width:0;font:15px var(--body);padding:.6rem 1rem;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink)}
+select{font:600 14px var(--body);padding:.55rem .8rem;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);max-width:100%}
+.count{font-family:var(--mono);font-size:12px;color:var(--muted);margin-left:auto}
+main{padding-block:1.6rem 4rem}
+.group{margin-bottom:2.2rem}
+.group h2{font-family:var(--display);font-weight:700;font-size:1.5rem;letter-spacing:-.02em;margin:0 0 .9rem;display:flex;align-items:baseline;gap:.6rem}
+.group h2 small{font-family:var(--mono);font-size:12px;color:var(--muted);font-weight:500}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:.9rem}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.2rem;display:grid;grid-template-columns:1fr auto;gap:.3rem 1rem;text-decoration:none;color:inherit;transition:transform .15s,border-color .15s}
+.card:hover{transform:translateY(-2px);border-color:var(--ink)}
+.card:focus-visible{outline:3px solid var(--reg);outline-offset:2px}
+.card.urgent{background:var(--hot-bg);border-color:var(--hot)}
+.src{font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.src.reg{color:var(--reg)}.src.sto{color:var(--sto)}.src.ec{color:var(--ec)}.src.ep{color:var(--ep)}
+.days{grid-row:1 / span 3;grid-column:2;text-align:right;min-width:4.2rem}
+.days b{display:block;font-family:var(--display);font-weight:800;font-size:2.6rem;line-height:.9;font-variant-numeric:tabular-nums}
+.days span{font-family:var(--mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.urgent .days b{color:var(--hot)}
+.title{font-family:var(--display);font-weight:700;font-size:1.08rem;line-height:1.25;margin:0;min-width:0}
+.meta{font-size:13px;color:var(--muted);min-width:0}
+.desc{grid-column:1 / -1;font-size:13.5px;color:var(--muted);margin:.3rem 0 0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.foot{grid-column:1 / -1;display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.5rem}
+.chip{font-family:var(--mono);font-size:11px;padding:.2rem .55rem;border-radius:6px;background:var(--bg);color:var(--muted)}
+.new{font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;background:#ffd23f;color:#0d1226;padding:.1rem .4rem;border-radius:4px;margin-left:.4rem;vertical-align:1px}
+.stat.new b{color:#ffd23f}
+.srcstat{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;margin-top:.6rem}
+.srcstat .err{color:var(--hot)}
+.chip.type{background:var(--ink);color:var(--surface)}
+.chip.oral{background:var(--sto);color:var(--surface)}
+.empty{padding:3rem 0;text-align:center;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding-block:1.5rem 3rem;font-size:13px;color:var(--muted)}
+footer a{color:inherit}
+@media (prefers-reduced-motion:reduce){.card{transition:none}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+  <div class="eyebrow">Høringsradaren · <span id="gen">oppdateres automatisk</span></div>
+  <h1>Si din mening <em>før fristen går ut.</em></h1>
+  <p class="lede">Alle åpne høringer fra departementene, Stortingets komiteer, EU-kommisjonen og Europaparlamentet, samlet på ett sted og sortert etter hvor lite tid du har igjen.</p>
+  <div class="stats">
+    <div class="stat"><b id="s-all">0</b><span>åpne høringer</span></div>
+    <div class="stat reg"><b id="s-reg">0</b><span>regjeringen</span></div>
+    <div class="stat sto"><b id="s-sto">0</b><span>Stortinget</span></div>
+    <div class="stat ec"><b id="s-ec">0</b><span>EU-kommisjonen</span></div>
+    <div class="stat ep"><b id="s-ep">0</b><span>Europaparlamentet</span></div>
+    <div class="stat new"><b id="s-new">0</b><span>nye siste 3 dager</span></div>
+    <div class="stat hot"><b id="s-hot">0</b><span>frist innen 7 dager</span></div>
+  </div>
+</div></header>
+<div class="bar"><div class="wrap controls">
+  <div class="seg" role="group" aria-label="Kilde">
+    <button id="f-all" data-f="all" aria-pressed="true">Alle</button>
+    <button id="f-reg" data-f="reg" aria-pressed="false">Regjeringen</button>
+    <button id="f-sto" data-f="sto" aria-pressed="false">Stortinget</button>
+    <button id="f-ec" data-f="ec" aria-pressed="false">EU-kommisjonen</button>
+    <button id="f-ep" data-f="ep" aria-pressed="false">Europaparlamentet</button>
+  </div>
+  <select id="typ" aria-label="Type høring"><option value="">Alle typer</option></select>
+  <select id="dep" aria-label="Departement eller komité"><option value="">Alle avsendere</option></select>
+  <input id="q" type="search" placeholder="Søk i tittel, departement, komité …" aria-label="Søk">
+  <span class="count" id="count"></span>
+</div></div>
+<main class="wrap" id="list"></main>
+<footer><div class="wrap">Kilder: <a href="https://www.regjeringen.no/no/dokument/hoyringar/id1763/" target="_blank" rel="noopener">regjeringen.no/høyringar</a> (status «På høring»), <a href="https://data.stortinget.no" target="_blank" rel="noopener">data.stortinget.no</a> (status Aktiv/Pågår), <a href="https://ec.europa.eu/info/law/better-regulation/have-your-say" target="_blank" rel="noopener">Have your say</a> (åpne for tilbakemelding) og <a href="https://www.europarl.europa.eu/committees/en/events/events-hearings" target="_blank" rel="noopener">Europaparlamentets komitéhøringer</a> (kommende). EU-titler står på engelsk som i originalen. Oppdateres automatisk kl. 07, 12 og 16 på hverdager.<div class="srcstat" id="srcstat"></div></div></footer>
+<script>
+const P=/*__DATA__*/null;const DATA=P.items;
+const _n=new Date();const TODAY=new Date(_n.getFullYear(),_n.getMonth(),_n.getDate());
+const isNew=x=>x.firstSeen&&(TODAY-new Date(x.firstSeen+'T00:00'))/864e5<=3;
+const parse=s=>{const m=/^(\d\d)\.(\d\d)\.(\d{4})$/.exec(s||'');if(!m||m[3]==='0001')return null;return new Date(+m[3],m[2]-1,+m[1])};
+const daysLeft=d=>d?Math.round((d-TODAY)/864e5):null;
+const items=DATA.map(x=>({...x,fd:parse(x.frist)})).map(x=>({...x,dl:daysLeft(x.fd)})).filter(x=>x.dl===null||x.dl>=0)
+  .sort((a,b)=>(a.dl??9999)-(b.dl??9999));
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fmt=d=>d.toLocaleDateString('nb-NO',{day:'numeric',month:'long',year:'numeric'});
+let F='all';
+document.getElementById('gen').textContent='oppdatert '+new Date(P.generated).toLocaleString('nb-NO',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'});
+const $=id=>document.getElementById(id);
+$('s-all').textContent=items.length;
+$('s-reg').textContent=items.filter(x=>x.src==='reg').length;
+$('s-sto').textContent=items.filter(x=>x.src==='sto').length;
+$('s-ec').textContent=items.filter(x=>x.src==='ec').length;
+$('s-ep').textContent=items.filter(x=>x.src==='ep').length;
+const SRC={reg:'Regjeringen',sto:'Stortinget',ec:'EU-kommisjonen',ep:'Europaparlamentet'};
+{const st=$('srcstat');Object.entries(SRC).forEach(([k,n])=>{const s=P.status[k]||{};const e=document.createElement('span');e.className=s.ok===false?'err':'';e.textContent=n+': '+(s.ok===false?'henting feilet, viser data fra '+(s.updated?new Date(s.updated).toLocaleString('nb-NO',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}):'tidligere'):'ok');st.appendChild(e)})}
+[...new Set(items.map(x=>x.type))].sort((a,b)=>a.localeCompare(b,'nb')).forEach(t=>{const o=document.createElement('option');o.value=t;o.textContent=t;$('typ').appendChild(o)});
+$('s-new').textContent=items.filter(isNew).length;
+$('s-hot').textContent=items.filter(x=>x.dl!==null&&x.dl<=7).length;
+[...new Set(items.map(x=>x.dep).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'nb')).forEach(d=>{const o=document.createElement('option');o.value=d;o.textContent=d;$('dep').appendChild(o)});
+function bucket(x){if(x.dl===null)return['Pågår nå',0];if(x.dl<=7)return['Frist denne uka',1];if(x.dl<=31)return['Frist innen en måned',2];return['Lengre frist',3]}
+function card(x){
+  const urgent=x.dl!==null&&x.dl<=7;
+  const dayTxt=x.dl===null?'—':x.dl;
+  const lab=x.dl===null?'pågår':x.dl===0?'i dag':x.src==='ep'?(x.dl===1?'dag til':'dager til'):x.dl===1?'dag igjen':'dager igjen';
+  let chips=[`<span class="chip type">${esc(x.type)}</span>`];
+  if(x.fd)chips.push(`<span class="chip">${x.src==='ep'?'Høring':'Frist'} ${fmt(x.fd)}</span>`);
+  if(x.src==='ec'&&x.ref)chips.push(`<span class="chip">${esc(x.ref)}</span>`);
+  if(x.src==='sto'){
+    if(x.ref)chips.push(`<span class="chip">${esc(x.ref)}</span>`);
+    (x.tider||[]).filter(t=>t.sted!=='skriftlig').forEach(t=>chips.push(`<span class="chip oral">Muntlig ${esc(t.tid)}</span>`));
+    if(x.skriftlig)chips.push('<span class="chip">Skriftlige innspill</span>');
+  }
+  return `<a class="card${urgent?' urgent':''}" href="${esc(x.url)}" target="_blank" rel="noopener">
+    <div class="src ${x.src}">${SRC[x.src]}</div>
+    <div class="days"><b>${dayTxt}</b><span>${lab}</span></div>
+    <h3 class="title">${esc(x.title.replace(/^Høring\s*[-–:]\s*/i,''))}${isNew(x)?'<span class="new">Ny</span>':''}</h3>
+    <div class="meta">${esc(x.dep)}</div>
+    ${x.desc?`<p class="desc">${esc(x.desc)}</p>`:''}
+    <div class="foot">${chips.join('')}</div></a>`;
+}
+function render(){
+  const q=$('q').value.trim().toLowerCase(),dep=$('dep').value,typ=$('typ').value;
+  const list=items.filter(x=>(F==='all'||x.src===F)&&(!dep||x.dep===dep)&&(!typ||x.type===typ)&&(!q||(x.title+' '+x.dep+' '+(x.desc||'')+' '+(x.ref||'')+' '+x.type).toLowerCase().includes(q)));
+  $('count').textContent=list.length+' treff';
+  if(!list.length){$('list').innerHTML='<div class="empty">Ingen høringer passer søket. Prøv et annet ord eller fjern filteret.</div>';return}
+  const g={};list.forEach(x=>{const[n,o]=bucket(x);(g[o]??={n,a:[]}).a.push(x)});
+  $('list').innerHTML=Object.keys(g).sort().map(k=>`<section class="group"><h2>${g[k].n}<small>${g[k].a.length}</small></h2><div class="grid">${g[k].a.map(card).join('')}</div></section>`).join('');
+}
+document.querySelectorAll('.seg button').forEach(b=>b.onclick=()=>{F=b.dataset.f;document.querySelectorAll('.seg button').forEach(c=>c.setAttribute('aria-pressed',c===b));render()});
+$('q').oninput=render;$('dep').onchange=render;$('typ').onchange=render;
+render();
+</script>
+</body>
+</html>
