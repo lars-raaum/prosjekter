@@ -1,29 +1,40 @@
 {
- "generated": "2026-12-01T14:58+01:00",
+ "generated": "2026-12-02T14:00+01:00",
  "status": {
   "reg": {
    "ok": true,
-   "updated": "2026-12-01T14:45+01:00",
-   "count": 63,
+   "updated": "2026-12-02T11:45+01:00",
+   "count": 59,
    "via": "mac"
   },
   "sto": {
    "ok": true,
-   "updated": "2026-12-01T14:58+01:00",
-   "count": 29
+   "updated": "2026-12-02T14:00+01:00",
+   "count": 37
   },
   "ec": {
    "ok": true,
-   "updated": "2026-12-01T14:58+01:00",
-   "count": 39
+   "updated": "2026-12-02T14:00+01:00",
+   "count": 36
   },
   "ep": {
    "ok": true,
-   "updated": "2026-12-01T14:58+01:00",
-   "count": 7
+   "updated": "2026-12-02T14:00+01:00",
+   "count": 5
   }
  },
  "items": [
+  {
+   "id": "reg-3195315",
+   "src": "reg",
+   "type": "Høring",
+   "title": "Høring - endringer i jernbaneloven m.fl. (sikkerhetsbestemmelser)",
+   "url": "https://www.regjeringen.no/no/dokumenter/horing-endringer-i-jernbaneloven-m.fl.-sikkerhetsbestemmelser/id3195315/",
+   "dep": "Samferdselsdepartementet",
+   "desc": "Samferdselsdepartementet sender med dette på høring et forslag til endringer i jernbaneloven, jernbaneundersøkelsesloven og COTIF-loven. Disse lovendringene skal tilrettelegge for å styrke det forebyggende sikkerhetsarbeidet på jernbanen.",
+   "frist": "13.01.2027",
+   "firstSeen": "2026-12-02"
+  },
   {
    "id": "reg-3194982",
    "src": "reg",
@@ -366,17 +377,6 @@
    "firstSeen": "start"
   },
   {
-   "id": "reg-3178998",
-   "src": "reg",
-   "type": "Høring",
-   "title": "Høring av forslag til forskriftsfestet tilskuddordning for økt produksjonskapasitet i norsk forsvarsindustri",
-   "url": "https://www.regjeringen.no/no/dokumenter/horing-av-forslag-til-forskriftsfestet-tilskuddordning-for-okt-produksjonskapasitet-i-norsk-forsvarsindustri/id3178998/",
-   "dep": "Forsvarsdepartementet",
-   "desc": "Forsvarsdepartementet sender med dette på høring forslag til forskriftsfestet tilskuddordning for økt produksjonskapasitet i norsk forsvarsindustri.",
-   "frist": "01.12.2026",
-   "firstSeen": "start"
-  },
-  {
    "id": "reg-3179142",
    "src": "reg",
    "type": "Høring",
@@ -396,28 +396,6 @@
    "dep": "Helse- og omsorgsdepartementet",
    "desc": "Helse- og omsorgsdepartementet sender på høring rapporten Likeverdige spesialisthelsetjenester til samene i Norge. Ekspertutvalget for samiske spesialisthelsetjenester ble nedsatt 24. juni 2025 for å gjennomføre en utredning for blant annet å",
    "frist": "19.01.2027",
-   "firstSeen": "start"
-  },
-  {
-   "id": "reg-3176947",
-   "src": "reg",
-   "type": "Høring",
-   "title": "Høring om utvidet bachelor i militære ingeniørfag og ledelse og oppheving av rammeplan ingeniørutdanning",
-   "url": "https://www.regjeringen.no/no/dokumenter/horing-om-utvidet-bachelor-i-militare-ingeniorfag-og-ledelse-og-oppheving-av-rammeplan-ingeniorutdanning/id3176947/",
-   "dep": "Kunnskapsdepartementet",
-   "desc": "Kunnskapsdepartementet sender med dette på høring forslag om å oppheve forskrift om rammeplan for ingeniørutdanning og forslag om endringer i universitets- og høyskoleforskriften for at det kan gis bachelorutdanning med normert tid på fire år,",
-   "frist": "01.12.2026",
-   "firstSeen": "start"
-  },
-  {
-   "id": "reg-3179055",
-   "src": "reg",
-   "type": "Høring",
-   "title": "Høring – forslag til endringer i forskrift om bruk av statsflagget og handelsflagget",
-   "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endringer-i-forskrift-om-bruk-av-statsflagget-og-handelsflagget/id3179055/",
-   "dep": "Utenriksdepartementet",
-   "desc": "Utenriksdepartementet sender med dette på høring forslag til endringer i forskrift 21. oktober 1927 nr. 9733 angående bruk av statsflagget og handelsflagget.",
-   "frist": "01.12.2026",
    "firstSeen": "start"
   },
   {
@@ -517,17 +495,6 @@
    "dep": "Energidepartementet",
    "desc": "Energidepartementet foreslår endringer i energiloven og energilovforskriften om prisregulering av fjernvarme med mer, se vedlagt høringsnotat",
    "frist": "08.12.2026",
-   "firstSeen": "start"
-  },
-  {
-   "id": "reg-3176630",
-   "src": "reg",
-   "type": "Høring",
-   "title": "Høring - Høring om endring i forskrift om ordningen Arktis 2030",
-   "url": "https://www.regjeringen.no/no/dokumenter/horing-horing-om-endring-i-forskrift-om-ordningen-arktis-2030/id3176630/",
-   "dep": "Kommunal- og distriktsdepartementet",
-   "desc": "Kommunal- og distriktsdepartementet  sender med dette forslag til endringer i forskrift nr. 342 av 6 mars 2026, om Kommunal- og distriktsdepartementets tilskuddsmidler til Arktis 2030 på høring.",
-   "frist": "01.12.2026",
    "firstSeen": "start"
   },
   {
@@ -707,22 +674,11 @@
    "firstSeen": "start"
   },
   {
-   "id": "reg-3167476",
-   "src": "reg",
-   "type": "Høring",
-   "title": "Høring - Forslag til endringer i forskrift om Omsetningsrådets myndighet vedrørende markedsregulering for jordbruksråvarer (rammeforskriften)",
-   "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endringer-i-forskrift-om-omsetningsradets-myndighet-vedrorende-markedsregulering-for-jordbruksravarer-rammeforskriften/id3167476/",
-   "dep": "Landbruks- og matdepartementet",
-   "desc": "Landbruks- og matdepartementet sender med dette på høring forslag til endringer i forskrift om Omsetningsrådets myndighet vedrørende markedsregulering for jordbruksråvarer (rammeforskriften).",
-   "frist": "01.12.2026",
-   "firstSeen": "start"
-  },
-  {
    "id": "sto-10005933",
    "src": "sto",
    "type": "Muntlig høring",
    "title": "Kontroll og kultur i utenrikstjenesten",
-   "ref": null,
+   "ref": "Innst. 107 S (2026-2027)",
    "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=107272",
    "dep": "Kontroll- og konstitusjonskomiteen",
    "frist": "",
@@ -731,24 +687,6 @@
     {
      "sted": "Stortingets komitéhus, Akersgt. 18 Høringssal 1",
      "tid": "01.10.2026"
-    }
-   ],
-   "firstSeen": "start"
-  },
-  {
-   "id": "sto-10006031",
-   "src": "sto",
-   "type": "Skriftlig høring",
-   "title": "Representantforslag om å styrke ambulansetenesta og akuttberedskapen i heile Noreg",
-   "ref": "Dokument 8:38 S (2026–2027)",
-   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200499",
-   "dep": "Helse- og omsorgskomiteen",
-   "frist": "01.12.2026",
-   "skriftlig": true,
-   "tider": [
-    {
-     "sted": "skriftlig",
-     "tid": "01.12.2026"
     }
    ],
    "firstSeen": "start"
@@ -860,6 +798,168 @@
     }
    ],
    "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "sto-10006038",
+   "src": "sto",
+   "type": "Skriftlig høring",
+   "title": "Representantforslag om å styrke nasjonal kapasitet til å oppdage og stanse uautorisert droneaktivitet",
+   "ref": "Dokument 8:47 S (2026–2027)",
+   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200521",
+   "dep": "Samferdselskomiteen",
+   "frist": "07.12.2026",
+   "skriftlig": true,
+   "tider": [
+    {
+     "sted": "skriftlig",
+     "tid": "07.12.2026"
+    }
+   ],
+   "firstSeen": "2026-12-02"
+  },
+  {
+   "id": "sto-10006039",
+   "src": "sto",
+   "type": "Skriftlig høring",
+   "title": "Ein likestillingspolitikk i takt med tida. Likestilling for gutar og menn",
+   "ref": "Meld. St. 5 (2026–2027)",
+   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200538",
+   "dep": "Familie- og kulturkomiteen",
+   "frist": "18.01.2027",
+   "skriftlig": true,
+   "tider": [
+    {
+     "sted": "skriftlig",
+     "tid": "18.01.2027"
+    }
+   ],
+   "firstSeen": "2026-12-02"
+  },
+  {
+   "id": "sto-10006040",
+   "src": "sto",
+   "type": "Skriftlig høring",
+   "title": "Representantforslag om å bygge 30 000 boliger for førstegangsetablerere",
+   "ref": "Dokument 8:53 S (2026–2027)",
+   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200527",
+   "dep": "Kommunal- og forvaltningskomiteen",
+   "frist": "18.12.2026",
+   "skriftlig": true,
+   "tider": [
+    {
+     "sted": "skriftlig",
+     "tid": "18.12.2026"
+    }
+   ],
+   "firstSeen": "2026-12-02"
+  },
+  {
+   "id": "sto-10006041",
+   "src": "sto",
+   "type": "Skriftlig høring",
+   "title": "Representantforslag om en slankere og mer effektiv stat",
+   "ref": "Dokument 8:42 S (2026–2027)",
+   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200512",
+   "dep": "Kommunal- og forvaltningskomiteen",
+   "frist": "18.12.2026",
+   "skriftlig": true,
+   "tider": [
+    {
+     "sted": "skriftlig",
+     "tid": "18.12.2026"
+    }
+   ],
+   "firstSeen": "2026-12-02"
+  },
+  {
+   "id": "sto-10006042",
+   "src": "sto",
+   "type": "Skriftlig høring",
+   "title": "Representantforslag om at Norge skal bli det sjette landet i Europas nye retursamarbeid",
+   "ref": "Dokument 8:52 S (2026–2027)",
+   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200526",
+   "dep": "Kommunal- og forvaltningskomiteen",
+   "frist": "18.12.2026",
+   "skriftlig": true,
+   "tider": [
+    {
+     "sted": "skriftlig",
+     "tid": "18.12.2026"
+    }
+   ],
+   "firstSeen": "2026-12-02"
+  },
+  {
+   "id": "sto-10006043",
+   "src": "sto",
+   "type": "Skriftlig høring",
+   "title": "Endringer i arbeids- og velferdsforvaltningsloven (behandlingsansvar i arbeids- og velferdsforvaltningen)",
+   "ref": "Prop. 32 L (2026–2027)",
+   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200558",
+   "dep": "Arbeids- og sosialkomiteen",
+   "frist": "16.12.2026",
+   "skriftlig": true,
+   "tider": [
+    {
+     "sted": "skriftlig",
+     "tid": "16.12.2026"
+    }
+   ],
+   "firstSeen": "2026-12-02"
+  },
+  {
+   "id": "sto-10006044",
+   "src": "sto",
+   "type": "Skriftlig høring",
+   "title": "Representantforslag om strengere regulering av kosmetiske inngrep og injeksjoner",
+   "ref": "Dokument 8:57 S (2026–2027)",
+   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200532",
+   "dep": "Helse- og omsorgskomiteen",
+   "frist": "01.01.2027",
+   "skriftlig": true,
+   "tider": [
+    {
+     "sted": "skriftlig",
+     "tid": "01.01.2027"
+    }
+   ],
+   "firstSeen": "2026-12-02"
+  },
+  {
+   "id": "sto-10006045",
+   "src": "sto",
+   "type": "Skriftlig høring",
+   "title": "Representantforslag om å la kommunene selv regulere konsum av alkohol på offentlig sted",
+   "ref": "Dokument 8:58 S (2026–2027)",
+   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200531",
+   "dep": "Helse- og omsorgskomiteen",
+   "frist": "01.01.2027",
+   "skriftlig": true,
+   "tider": [
+    {
+     "sted": "skriftlig",
+     "tid": "01.01.2027"
+    }
+   ],
+   "firstSeen": "2026-12-02"
+  },
+  {
+   "id": "sto-10006046",
+   "src": "sto",
+   "type": "Skriftlig høring",
+   "title": "Representantforslag om styrket vern, tydeligere ansvar og én vei inn for pårørende",
+   "ref": "Dokument 8:63 S (2026–2027)",
+   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200556",
+   "dep": "Helse- og omsorgskomiteen",
+   "frist": "01.01.2027",
+   "skriftlig": true,
+   "tider": [
+    {
+     "sted": "skriftlig",
+     "tid": "01.01.2027"
+    }
+   ],
+   "firstSeen": "2026-12-02"
   },
   {
    "id": "sto-10005877",
@@ -1023,7 +1123,7 @@
    "ref": "Ares(2022)5375434",
    "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/13535_en",
    "dep": "Consumers",
-   "frist": "26.01.2027",
+   "frist": "27.01.2027",
    "firstSeen": "start"
   },
   {
@@ -1123,17 +1223,6 @@
    "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/18133_en",
    "dep": "Single market",
    "frist": "02.12.2026",
-   "firstSeen": "start"
-  },
-  {
-   "id": "ec-18393",
-   "src": "ec",
-   "type": "Utkast til rettsakt",
-   "title": "Amendments of motor vehicle safety requirements in view of their application to fully automated vehicles",
-   "ref": "Ares(2026)5700242",
-   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/18393_en",
-   "dep": "Single market",
-   "frist": "01.12.2026",
    "firstSeen": "start"
   },
   {
@@ -1243,18 +1332,7 @@
    "ref": "Ares(2025)576265",
    "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14511_en",
    "dep": "Single market",
-   "frist": "26.01.2027",
-   "firstSeen": "start"
-  },
-  {
-   "id": "ec-15112",
-   "src": "ec",
-   "type": "Kommisjonens forslag",
-   "title": "EU rules on administrative cooperation - recast",
-   "ref": "Ares(2025)8331049",
-   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/15112_en",
-   "dep": "Taxation",
-   "frist": "01.12.2026",
+   "frist": "27.01.2027",
    "firstSeen": "start"
   },
   {
@@ -1291,17 +1369,6 @@
    "firstSeen": "start"
   },
   {
-   "id": "ec-18512",
-   "src": "ec",
-   "type": "Innspill til initiativ",
-   "title": "Review of the International Procurement Instrument",
-   "ref": "Ares(2026)6077724",
-   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/18512_en",
-   "dep": "Trade",
-   "frist": "01.12.2026",
-   "firstSeen": "start"
-  },
-  {
    "id": "ec-15252",
    "src": "ec",
    "type": "Offentlig konsultasjon",
@@ -1311,6 +1378,23 @@
    "dep": "Single market",
    "frist": "04.12.2026",
    "firstSeen": "start"
+  },
+  {
+   "id": "ep-20261202CHE14514",
+   "src": "ep",
+   "type": "Komitéhøring",
+   "title": "AFET hearing on EU–US strategic relations",
+   "url": "https://www.europarl.europa.eu/committees/en/afet-hearing-on-eu-us-strategic-relation/product-details/20261202CHE14514",
+   "dep": "Komité AFET",
+   "desc": "On Thursday 10 December, the Committee on Foreign Affairs will hold a public hearing on EU–US strategic relations. Members will have the opportunity to exchange views with a panel of three distinguished experts on the current state of transatlantic relations and prospects for future cooperation.",
+   "frist": "10.12.2026",
+   "tider": [
+    {
+     "sted": "Brussel",
+     "tid": "10.12.2026 kl. 13:24"
+    }
+   ],
+   "firstSeen": "2026-12-02"
   },
   {
    "id": "ep-20261201CHE14513",
@@ -1379,57 +1463,6 @@
     }
    ],
    "firstSeen": "2026-11-27"
-  },
-  {
-   "id": "ep-20261124CHE14510",
-   "src": "ep",
-   "type": "Komitéhøring",
-   "title": "Public hearing on promoting freedom of expression in the EU’s external action",
-   "url": "https://www.europarl.europa.eu/committees/en/public-hearing-on-promoting-freedom-of-e/product-details/20261124CHE14510",
-   "dep": "Komité DROI",
-   "desc": "On Tuesday, 1 December 2026, at 17:30-18:45, the European Parliament’s Subcommittee on Human Rights (DROI) will hold a public hearing on promoting freedom of expression in the EU’s external action.",
-   "frist": "01.12.2026",
-   "tider": [
-    {
-     "sted": "Brussel",
-     "tid": "01.12.2026 kl. 17:30"
-    }
-   ],
-   "firstSeen": "2026-11-26"
-  },
-  {
-   "id": "ep-20261117CHE14506",
-   "src": "ep",
-   "type": "Komitéhøring",
-   "title": "Sustaining Europe’s cultural institutions as anchors of European values",
-   "url": "https://www.europarl.europa.eu/committees/en/sustaining-europe-s-cultural-institution/product-details/20261117CHE14506",
-   "dep": "Komité CULT",
-   "desc": "On 1 December, the CULT Committee will host a public hearing on \" Sustaining Europe’s cultural institutions as anchors of European values”. The hearing will address the key challenges and opportunities faced by cultural institutions.",
-   "frist": "01.12.2026",
-   "tider": [
-    {
-     "sted": "Brussel",
-     "tid": "01.12.2026 kl. 14:30"
-    }
-   ],
-   "firstSeen": "start"
-  },
-  {
-   "id": "ep-20261124CHE14511",
-   "src": "ep",
-   "type": "Komitéhøring",
-   "title": "From Learning to Earning: How can inclusive education, training and acquiring skills",
-   "url": "https://www.europarl.europa.eu/committees/en/from-learning-to-earning-how-can-inclusi/product-details/20261124CHE14511",
-   "dep": "Komité EMPL",
-   "desc": "On 1 December 2026, the EMPL Committee will hold a public hearing on the transition from education to work for young persons with disabilities, as part of the fourth edition of the European Parliament’s Disability Rights Week.",
-   "frist": "01.12.2026",
-   "tider": [
-    {
-     "sted": "Brussel",
-     "tid": "01.12.2026 kl. 09:30"
-    }
-   ],
-   "firstSeen": "start"
   }
  ]
 }
