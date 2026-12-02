@@ -7,6 +7,14 @@
       "availableCount": 0,
       "errorCount": 0,
       "results": []
+    },
+    {
+      "checkTime": "2026-12-02T08:23:36.072Z",
+      "mode": "cancellation-window",
+      "totalChecked": 0,
+      "availableCount": 0,
+      "errorCount": 0,
+      "results": []
     }
   ]
 }
