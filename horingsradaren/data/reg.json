@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T15:45+01:00",
+ "generated": "2026-12-02T06:47+01:00",
  "items": [
   {
    "id": "reg-3194982",
@@ -312,16 +312,6 @@
    "frist": "07.01.2027"
   },
   {
-   "id": "reg-3178998",
-   "src": "reg",
-   "type": "Høring",
-   "title": "Høring av forslag til forskriftsfestet tilskuddordning for økt produksjonskapasitet i norsk forsvarsindustri",
-   "url": "https://www.regjeringen.no/no/dokumenter/horing-av-forslag-til-forskriftsfestet-tilskuddordning-for-okt-produksjonskapasitet-i-norsk-forsvarsindustri/id3178998/",
-   "dep": "Forsvarsdepartementet",
-   "desc": "Forsvarsdepartementet sender med dette på høring forslag til forskriftsfestet tilskuddordning for økt produksjonskapasitet i norsk forsvarsindustri.",
-   "frist": "01.12.2026"
-  },
-  {
    "id": "reg-3179142",
    "src": "reg",
    "type": "Høring",
@@ -340,26 +330,6 @@
    "dep": "Helse- og omsorgsdepartementet",
    "desc": "Helse- og omsorgsdepartementet sender på høring rapporten Likeverdige spesialisthelsetjenester til samene i Norge. Ekspertutvalget for samiske spesialisthelsetjenester ble nedsatt 24. juni 2025 for å gjennomføre en utredning for blant annet å",
    "frist": "19.01.2027"
-  },
-  {
-   "id": "reg-3176947",
-   "src": "reg",
-   "type": "Høring",
-   "title": "Høring om utvidet bachelor i militære ingeniørfag og ledelse og oppheving av rammeplan ingeniørutdanning",
-   "url": "https://www.regjeringen.no/no/dokumenter/horing-om-utvidet-bachelor-i-militare-ingeniorfag-og-ledelse-og-oppheving-av-rammeplan-ingeniorutdanning/id3176947/",
-   "dep": "Kunnskapsdepartementet",
-   "desc": "Kunnskapsdepartementet sender med dette på høring forslag om å oppheve forskrift om rammeplan for ingeniørutdanning og forslag om endringer i universitets- og høyskoleforskriften for at det kan gis bachelorutdanning med normert tid på fire år,",
-   "frist": "01.12.2026"
-  },
-  {
-   "id": "reg-3179055",
-   "src": "reg",
-   "type": "Høring",
-   "title": "Høring – forslag til endringer i forskrift om bruk av statsflagget og handelsflagget",
-   "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endringer-i-forskrift-om-bruk-av-statsflagget-og-handelsflagget/id3179055/",
-   "dep": "Utenriksdepartementet",
-   "desc": "Utenriksdepartementet sender med dette på høring forslag til endringer i forskrift 21. oktober 1927 nr. 9733 angående bruk av statsflagget og handelsflagget.",
-   "frist": "01.12.2026"
   },
   {
    "id": "reg-3178971",
@@ -450,16 +420,6 @@
    "dep": "Energidepartementet",
    "desc": "Energidepartementet foreslår endringer i energiloven og energilovforskriften om prisregulering av fjernvarme med mer, se vedlagt høringsnotat",
    "frist": "08.12.2026"
-  },
-  {
-   "id": "reg-3176630",
-   "src": "reg",
-   "type": "Høring",
-   "title": "Høring - Høring om endring i forskrift om ordningen Arktis 2030",
-   "url": "https://www.regjeringen.no/no/dokumenter/horing-horing-om-endring-i-forskrift-om-ordningen-arktis-2030/id3176630/",
-   "dep": "Kommunal- og distriktsdepartementet",
-   "desc": "Kommunal- og distriktsdepartementet  sender med dette forslag til endringer i forskrift nr. 342 av 6 mars 2026, om Kommunal- og distriktsdepartementets tilskuddsmidler til Arktis 2030 på høring.",
-   "frist": "01.12.2026"
   },
   {
    "id": "reg-3170886",
@@ -620,16 +580,6 @@
    "dep": "Helse- og omsorgsdepartementet",
    "desc": "Helse- og omsorgsdepartementet sender på høring forslag til lov- og forskriftsendringer for å få en varig hjemmel for det nasjonale kartleggingssystemet for selvmord i psykisk helsevern og tverrfaglig spesialisert rusbehandling.",
    "frist": "10.12.2026"
-  },
-  {
-   "id": "reg-3167476",
-   "src": "reg",
-   "type": "Høring",
-   "title": "Høring - Forslag til endringer i forskrift om Omsetningsrådets myndighet vedrørende markedsregulering for jordbruksråvarer (rammeforskriften)",
-   "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endringer-i-forskrift-om-omsetningsradets-myndighet-vedrorende-markedsregulering-for-jordbruksravarer-rammeforskriften/id3167476/",
-   "dep": "Landbruks- og matdepartementet",
-   "desc": "Landbruks- og matdepartementet sender med dette på høring forslag til endringer i forskrift om Omsetningsrådets myndighet vedrørende markedsregulering for jordbruksråvarer (rammeforskriften).",
-   "frist": "01.12.2026"
   }
  ]
 }
