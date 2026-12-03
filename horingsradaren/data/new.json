@@ -1,192 +1,30 @@
 [
  {
-  "id": "reg-3195315",
-  "src": "reg",
-  "type": "Høring",
-  "title": "Høring - endringer i jernbaneloven m.fl. (sikkerhetsbestemmelser)",
-  "url": "https://www.regjeringen.no/no/dokumenter/horing-endringer-i-jernbaneloven-m.fl.-sikkerhetsbestemmelser/id3195315/",
-  "dep": "Samferdselsdepartementet",
-  "desc": "Samferdselsdepartementet sender med dette på høring et forslag til endringer i jernbaneloven, jernbaneundersøkelsesloven og COTIF-loven. Disse lovendringene skal tilrettelegge for å styrke det forebyggende sikkerhetsarbeidet på jernbanen.",
-  "frist": "13.01.2027",
-  "firstSeen": "2026-12-02"
+  "id": "ec-18853",
+  "src": "ec",
+  "type": "Utkast til rettsakt",
+  "title": "European Health Data Space – Data Quality and Utility Label",
+  "ref": "Ares(2026)7185588",
+  "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/18853_en",
+  "dep": "Public health",
+  "frist": "04.01.2027",
+  "firstSeen": "2026-12-03"
  },
  {
-  "id": "sto-10006038",
-  "src": "sto",
-  "type": "Skriftlig høring",
-  "title": "Representantforslag om å styrke nasjonal kapasitet til å oppdage og stanse uautorisert droneaktivitet",
-  "ref": "Dokument 8:47 S (2026–2027)",
-  "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200521",
-  "dep": "Samferdselskomiteen",
-  "frist": "07.12.2026",
-  "skriftlig": true,
-  "tider": [
-   {
-    "sted": "skriftlig",
-    "tid": "07.12.2026"
-   }
-  ],
-  "firstSeen": "2026-12-02"
- },
- {
-  "id": "sto-10006039",
-  "src": "sto",
-  "type": "Skriftlig høring",
-  "title": "Ein likestillingspolitikk i takt med tida. Likestilling for gutar og menn",
-  "ref": "Meld. St. 5 (2026–2027)",
-  "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200538",
-  "dep": "Familie- og kulturkomiteen",
-  "frist": "18.01.2027",
-  "skriftlig": true,
-  "tider": [
-   {
-    "sted": "skriftlig",
-    "tid": "18.01.2027"
-   }
-  ],
-  "firstSeen": "2026-12-02"
- },
- {
-  "id": "sto-10006040",
-  "src": "sto",
-  "type": "Skriftlig høring",
-  "title": "Representantforslag om å bygge 30 000 boliger for førstegangsetablerere",
-  "ref": "Dokument 8:53 S (2026–2027)",
-  "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200527",
-  "dep": "Kommunal- og forvaltningskomiteen",
-  "frist": "18.12.2026",
-  "skriftlig": true,
-  "tider": [
-   {
-    "sted": "skriftlig",
-    "tid": "18.12.2026"
-   }
-  ],
-  "firstSeen": "2026-12-02"
- },
- {
-  "id": "sto-10006041",
-  "src": "sto",
-  "type": "Skriftlig høring",
-  "title": "Representantforslag om en slankere og mer effektiv stat",
-  "ref": "Dokument 8:42 S (2026–2027)",
-  "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200512",
-  "dep": "Kommunal- og forvaltningskomiteen",
-  "frist": "18.12.2026",
-  "skriftlig": true,
-  "tider": [
-   {
-    "sted": "skriftlig",
-    "tid": "18.12.2026"
-   }
-  ],
-  "firstSeen": "2026-12-02"
- },
- {
-  "id": "sto-10006042",
-  "src": "sto",
-  "type": "Skriftlig høring",
-  "title": "Representantforslag om at Norge skal bli det sjette landet i Europas nye retursamarbeid",
-  "ref": "Dokument 8:52 S (2026–2027)",
-  "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200526",
-  "dep": "Kommunal- og forvaltningskomiteen",
-  "frist": "18.12.2026",
-  "skriftlig": true,
-  "tider": [
-   {
-    "sted": "skriftlig",
-    "tid": "18.12.2026"
-   }
-  ],
-  "firstSeen": "2026-12-02"
- },
- {
-  "id": "sto-10006043",
-  "src": "sto",
-  "type": "Skriftlig høring",
-  "title": "Endringer i arbeids- og velferdsforvaltningsloven (behandlingsansvar i arbeids- og velferdsforvaltningen)",
-  "ref": "Prop. 32 L (2026–2027)",
-  "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200558",
-  "dep": "Arbeids- og sosialkomiteen",
-  "frist": "16.12.2026",
-  "skriftlig": true,
-  "tider": [
-   {
-    "sted": "skriftlig",
-    "tid": "16.12.2026"
-   }
-  ],
-  "firstSeen": "2026-12-02"
- },
- {
-  "id": "sto-10006044",
-  "src": "sto",
-  "type": "Skriftlig høring",
-  "title": "Representantforslag om strengere regulering av kosmetiske inngrep og injeksjoner",
-  "ref": "Dokument 8:57 S (2026–2027)",
-  "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200532",
-  "dep": "Helse- og omsorgskomiteen",
-  "frist": "01.01.2027",
-  "skriftlig": true,
-  "tider": [
-   {
-    "sted": "skriftlig",
-    "tid": "01.01.2027"
-   }
-  ],
-  "firstSeen": "2026-12-02"
- },
- {
-  "id": "sto-10006045",
-  "src": "sto",
-  "type": "Skriftlig høring",
-  "title": "Representantforslag om å la kommunene selv regulere konsum av alkohol på offentlig sted",
-  "ref": "Dokument 8:58 S (2026–2027)",
-  "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200531",
-  "dep": "Helse- og omsorgskomiteen",
-  "frist": "01.01.2027",
-  "skriftlig": true,
-  "tider": [
-   {
-    "sted": "skriftlig",
-    "tid": "01.01.2027"
-   }
-  ],
-  "firstSeen": "2026-12-02"
- },
- {
-  "id": "sto-10006046",
-  "src": "sto",
-  "type": "Skriftlig høring",
-  "title": "Representantforslag om styrket vern, tydeligere ansvar og én vei inn for pårørende",
-  "ref": "Dokument 8:63 S (2026–2027)",
-  "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200556",
-  "dep": "Helse- og omsorgskomiteen",
-  "frist": "01.01.2027",
-  "skriftlig": true,
-  "tider": [
-   {
-    "sted": "skriftlig",
-    "tid": "01.01.2027"
-   }
-  ],
-  "firstSeen": "2026-12-02"
- },
- {
-  "id": "ep-20261202CHE14514",
+  "id": "ep-20261202CHE14515",
   "src": "ep",
   "type": "Komitéhøring",
-  "title": "AFET hearing on EU–US strategic relations",
-  "url": "https://www.europarl.europa.eu/committees/en/afet-hearing-on-eu-us-strategic-relation/product-details/20261202CHE14514",
-  "dep": "Komité AFET",
-  "desc": "On Thursday 10 December, the Committee on Foreign Affairs will hold a public hearing on EU–US strategic relations. Members will have the opportunity to exchange views with a panel of three distinguished experts on the current state of transatlantic relations and prospects for future cooperation.",
+  "title": "Public hearing: Homelessness and anti-poverty strategy",
+  "url": "https://www.europarl.europa.eu/committees/en/public-hearing-homelessness-and-anti-pov/product-details/20261202CHE14515",
+  "dep": "Komité EMPL",
+  "desc": "On 10 December 2026, from 09:00 to 10:30, the Special Committee on the Housing Crisis in the European Union (HOUS), jointly with the Committee on Employment and Social Affairs (EMPL), will hold a public hearing on Homelessness and anti-poverty strategy in the European Parliament in Brussels (ANTALL 4Q1).",
   "frist": "10.12.2026",
   "tider": [
    {
     "sted": "Brussel",
-    "tid": "10.12.2026 kl. 13:24"
+    "tid": "10.12.2026 kl. 09:00"
    }
   ],
-  "firstSeen": "2026-12-02"
+  "firstSeen": "2026-12-03"
  }
 ]

@@ -1,26 +1,26 @@
 {
- "generated": "2026-12-02T14:00+01:00",
+ "generated": "2026-12-03T18:07+01:00",
  "status": {
   "reg": {
    "ok": true,
-   "updated": "2026-12-02T11:45+01:00",
+   "updated": "2026-12-02T15:45+01:00",
    "count": 59,
    "via": "mac"
   },
   "sto": {
    "ok": true,
-   "updated": "2026-12-02T14:00+01:00",
-   "count": 37
+   "updated": "2026-12-03T18:07+01:00",
+   "count": 36
   },
   "ec": {
    "ok": true,
-   "updated": "2026-12-02T14:00+01:00",
+   "updated": "2026-12-03T18:07+01:00",
    "count": 36
   },
   "ep": {
    "ok": true,
-   "updated": "2026-12-02T14:00+01:00",
-   "count": 5
+   "updated": "2026-12-03T18:07+01:00",
+   "count": 6
   }
  },
  "items": [
@@ -355,17 +355,6 @@
    "firstSeen": "start"
   },
   {
-   "id": "reg-3180079",
-   "src": "reg",
-   "type": "Høring",
-   "title": "Høring om forslag om endringer i CO2-kompensasjonsordningen for fiskeflåten",
-   "url": "https://www.regjeringen.no/no/dokumenter/horing-om-forslag-om-endringer-i-co2-kompensasjonsordningen-for-fiskeflaten/id3180079/",
-   "dep": "Nærings- og fiskeridepartementet",
-   "desc": "Nærings- og fiskeridepartementet sender med dette på høring forslag til endringer i Forskrift om midlertidig tilskudd som kompensasjon for CO2-avgift på drivstoff for fiske og fangst. Endringer i ordningen vil tre i kraft 1. januar 2027, og gjøres",
-   "frist": "02.12.2026",
-   "firstSeen": "start"
-  },
-  {
    "id": "reg-3173894",
    "src": "reg",
    "type": "Høring",
@@ -374,17 +363,6 @@
    "dep": "Kunnskapsdepartementet",
    "desc": "Kunnskapsdepartementet sender med dette på høring forslag til endringer i lov 9. juni 2023 nr. 30 om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova) og lov 4. juli 2003 nr. 84 om private skolar med rett til statstilskot (",
    "frist": "07.01.2027",
-   "firstSeen": "start"
-  },
-  {
-   "id": "reg-3179142",
-   "src": "reg",
-   "type": "Høring",
-   "title": "Høring av Europakommisjonens forslag til ny anskaffelsesforordning",
-   "url": "https://www.regjeringen.no/no/dokumenter/horing-av-europakommisjonens-forslag-til-ny-anskaffelsesforordning/id3179142/",
-   "dep": "Nærings- og fiskeridepartementet",
-   "desc": "Europakommisjonen fremmet 9. september forslag til ny anskaffelsesforordning, COM(2026) 590 Proposal for a regulation on public contracts and concessions. Forslag til forordning er publisert på Europakommisjonen hjemmeside her.",
-   "frist": "02.12.2026",
    "firstSeen": "start"
   },
   {
@@ -692,24 +670,6 @@
    "firstSeen": "start"
   },
   {
-   "id": "sto-10006032",
-   "src": "sto",
-   "type": "Skriftlig høring",
-   "title": "Representantforslag om ei ny retning for barnevernet sitt institusjonstilbod",
-   "ref": "Dokument 8:37 S (2026–2027)",
-   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200498",
-   "dep": "Familie- og kulturkomiteen",
-   "frist": "02.12.2026",
-   "skriftlig": true,
-   "tider": [
-    {
-     "sted": "skriftlig",
-     "tid": "02.12.2026"
-    }
-   ],
-   "firstSeen": "start"
-  },
-  {
    "id": "sto-10006033",
    "src": "sto",
    "type": "Skriftlig høring",
@@ -984,6 +944,17 @@
    "firstSeen": "start"
   },
   {
+   "id": "ec-18853",
+   "src": "ec",
+   "type": "Utkast til rettsakt",
+   "title": "European Health Data Space – Data Quality and Utility Label",
+   "ref": "Ares(2026)7185588",
+   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/18853_en",
+   "dep": "Public health",
+   "frist": "04.01.2027",
+   "firstSeen": "2026-12-03"
+  },
+  {
    "id": "ec-18852",
    "src": "ec",
    "type": "Utkast til rettsakt",
@@ -1123,7 +1094,7 @@
    "ref": "Ares(2022)5375434",
    "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/13535_en",
    "dep": "Consumers",
-   "frist": "27.01.2027",
+   "frist": "28.01.2027",
    "firstSeen": "start"
   },
   {
@@ -1212,17 +1183,6 @@
    "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19419_en",
    "dep": "Digital economy and society",
    "frist": "09.12.2026",
-   "firstSeen": "start"
-  },
-  {
-   "id": "ec-18133",
-   "src": "ec",
-   "type": "Utkast til rettsakt",
-   "title": "Amendments of motor vehicle safety requirements in view of their application to fully automated vehicles",
-   "ref": "Ares(2026)4660865",
-   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/18133_en",
-   "dep": "Single market",
-   "frist": "02.12.2026",
    "firstSeen": "start"
   },
   {
@@ -1332,7 +1292,7 @@
    "ref": "Ares(2025)576265",
    "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14511_en",
    "dep": "Single market",
-   "frist": "27.01.2027",
+   "frist": "28.01.2027",
    "firstSeen": "start"
   },
   {
@@ -1397,6 +1357,23 @@
    "firstSeen": "2026-12-02"
   },
   {
+   "id": "ep-20261202CHE14515",
+   "src": "ep",
+   "type": "Komitéhøring",
+   "title": "Public hearing: Homelessness and anti-poverty strategy",
+   "url": "https://www.europarl.europa.eu/committees/en/public-hearing-homelessness-and-anti-pov/product-details/20261202CHE14515",
+   "dep": "Komité EMPL",
+   "desc": "On 10 December 2026, from 09:00 to 10:30, the Special Committee on the Housing Crisis in the European Union (HOUS), jointly with the Committee on Employment and Social Affairs (EMPL), will hold a public hearing on Homelessness and anti-poverty strategy in the European Parliament in Brussels (ANTALL 4Q1).",
+   "frist": "10.12.2026",
+   "tider": [
+    {
+     "sted": "Brussel",
+     "tid": "10.12.2026 kl. 09:00"
+    }
+   ],
+   "firstSeen": "2026-12-03"
+  },
+  {
    "id": "ep-20261201CHE14513",
    "src": "ep",
    "type": "Komitéhøring",
@@ -1420,7 +1397,7 @@
    "title": "Empowering women with disability in political and public life",
    "url": "https://www.europarl.europa.eu/committees/en/empowering-women-with-disability-in-poli/product-details/20261124CHE14508",
    "dep": "Komité FEMM",
-   "desc": "On Thursday, 3 December 2026, as part of the 4th edition of the European Parliament’s Disability Rights Week, the FEMM Committee will hold a public hearing on “Empowering women with disability in political and public life – how to engage with the Gender Equality Strategy and Strategy for the Rights of Persons with Disabilities”.",
+   "desc": "On Thursday, 3 December 2026, as part of the 4th edition of the European Parliament’s Disability Rights Week, the FEMM Committee held a public hearing on “Empowering women with disability in political and public life – how to engage with the Gender Equality Strategy and Strategy for the Rights of Persons with Disabilities”.",
    "frist": "03.12.2026",
    "tider": [
     {
