@@ -1,30 +1,35 @@
 [
  {
-  "id": "ec-18853",
-  "src": "ec",
-  "type": "Utkast til rettsakt",
-  "title": "European Health Data Space – Data Quality and Utility Label",
-  "ref": "Ares(2026)7185588",
-  "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/18853_en",
-  "dep": "Public health",
-  "frist": "04.01.2027",
-  "firstSeen": "2026-12-03"
+  "id": "reg-3195622",
+  "src": "reg",
+  "type": "Høring",
+  "title": "Høring - forslag om endringer i jernbaneloven",
+  "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-om-endringer-i-jernbaneloven/id3195622/",
+  "dep": "Samferdselsdepartementet",
+  "desc": "Samferdselsdepartementet sender med dette på høring et forslag til endringer i jernbaneloven. Disse lovendringene skal tilrettelegge innføring av ny forordning om fordeling av kapasitet på jernbanen og hjemmel for etablering av en jernbaneklagenemnd.",
+  "frist": "13.01.2027",
+  "firstSeen": "2026-12-04"
  },
  {
-  "id": "ep-20261202CHE14515",
-  "src": "ep",
-  "type": "Komitéhøring",
-  "title": "Public hearing: Homelessness and anti-poverty strategy",
-  "url": "https://www.europarl.europa.eu/committees/en/public-hearing-homelessness-and-anti-pov/product-details/20261202CHE14515",
-  "dep": "Komité EMPL",
-  "desc": "On 10 December 2026, from 09:00 to 10:30, the Special Committee on the Housing Crisis in the European Union (HOUS), jointly with the Committee on Employment and Social Affairs (EMPL), will hold a public hearing on Homelessness and anti-poverty strategy in the European Parliament in Brussels (ANTALL 4Q1).",
-  "frist": "10.12.2026",
-  "tider": [
-   {
-    "sted": "Brussel",
-    "tid": "10.12.2026 kl. 09:00"
-   }
-  ],
-  "firstSeen": "2026-12-03"
+  "id": "reg-3195590",
+  "src": "reg",
+  "type": "Høring",
+  "title": "Høring – Forslag til endringer i gjødselbrukforskriften – fosforbalansegjødsling",
+  "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endringer-i-gjodselbrukforskriften-fosforbalansegjodsling/id3195590/",
+  "dep": "Landbruks- og matdepartementet, Helse- og omsorgsdepartementet, Klima- og miljødepartementet",
+  "desc": "Landbruks- og matdepartementet, Klima- og miljødepartementet og Helse- og omsorgsdepartementet sender med dette forslag til endringer i forskrift 29. januar 2025 nr. 115 om lagring og bruk av gjødsel mv. (gjødselbrukforskriften) på høring.",
+  "frist": "12.02.2027",
+  "firstSeen": "2026-12-04"
+ },
+ {
+  "id": "ec-20037",
+  "src": "ec",
+  "type": "Innspill til initiativ",
+  "title": "Evaluation of the Digital Services Act",
+  "ref": "Ares(2026)11299521",
+  "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/20037_en",
+  "dep": "Digital economy and society",
+  "frist": "22.01.2027",
+  "firstSeen": "2026-12-04"
  }
 ]

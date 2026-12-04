@@ -1,29 +1,51 @@
 {
- "generated": "2026-12-03T18:07+01:00",
+ "generated": "2026-12-04T15:32+01:00",
  "status": {
   "reg": {
    "ok": true,
-   "updated": "2026-12-02T15:45+01:00",
+   "updated": "2026-12-04T06:59+01:00",
    "count": 59,
    "via": "mac"
   },
   "sto": {
    "ok": true,
-   "updated": "2026-12-03T18:07+01:00",
-   "count": 36
+   "updated": "2026-12-04T15:32+01:00",
+   "count": 35
   },
   "ec": {
    "ok": true,
-   "updated": "2026-12-03T18:07+01:00",
+   "updated": "2026-12-04T15:32+01:00",
    "count": 36
   },
   "ep": {
    "ok": true,
-   "updated": "2026-12-03T18:07+01:00",
-   "count": 6
+   "updated": "2026-12-04T15:32+01:00",
+   "count": 3
   }
  },
  "items": [
+  {
+   "id": "reg-3195622",
+   "src": "reg",
+   "type": "Høring",
+   "title": "Høring - forslag om endringer i jernbaneloven",
+   "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-om-endringer-i-jernbaneloven/id3195622/",
+   "dep": "Samferdselsdepartementet",
+   "desc": "Samferdselsdepartementet sender med dette på høring et forslag til endringer i jernbaneloven. Disse lovendringene skal tilrettelegge innføring av ny forordning om fordeling av kapasitet på jernbanen og hjemmel for etablering av en jernbaneklagenemnd.",
+   "frist": "13.01.2027",
+   "firstSeen": "2026-12-04"
+  },
+  {
+   "id": "reg-3195590",
+   "src": "reg",
+   "type": "Høring",
+   "title": "Høring – Forslag til endringer i gjødselbrukforskriften – fosforbalansegjødsling",
+   "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endringer-i-gjodselbrukforskriften-fosforbalansegjodsling/id3195590/",
+   "dep": "Landbruks- og matdepartementet, Helse- og omsorgsdepartementet, Klima- og miljødepartementet",
+   "desc": "Landbruks- og matdepartementet, Klima- og miljødepartementet og Helse- og omsorgsdepartementet sender med dette forslag til endringer i forskrift 29. januar 2025 nr. 115 om lagring og bruk av gjødsel mv. (gjødselbrukforskriften) på høring.",
+   "frist": "12.02.2027",
+   "firstSeen": "2026-12-04"
+  },
   {
    "id": "reg-3195315",
    "src": "reg",
@@ -742,24 +764,6 @@
    "firstSeen": "start"
   },
   {
-   "id": "sto-10006037",
-   "src": "sto",
-   "type": "Skriftlig høring",
-   "title": "Endringer i rettsgebyrloven (nedjustering av gebyret for behandling av begjæringer om tvangssalg etter tvangsfullbyrdelsesloven)",
-   "ref": "Prop. 10 L (2026–2027)",
-   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200518",
-   "dep": "Justiskomiteen",
-   "frist": "03.12.2026",
-   "skriftlig": true,
-   "tider": [
-    {
-     "sted": "skriftlig",
-     "tid": "03.12.2026"
-    }
-   ],
-   "firstSeen": "2026-11-30"
-  },
-  {
    "id": "sto-10006038",
    "src": "sto",
    "type": "Skriftlig høring",
@@ -944,6 +948,17 @@
    "firstSeen": "start"
   },
   {
+   "id": "ec-20037",
+   "src": "ec",
+   "type": "Innspill til initiativ",
+   "title": "Evaluation of the Digital Services Act",
+   "ref": "Ares(2026)11299521",
+   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/20037_en",
+   "dep": "Digital economy and society",
+   "frist": "22.01.2027",
+   "firstSeen": "2026-12-04"
+  },
+  {
    "id": "ec-18853",
    "src": "ec",
    "type": "Utkast til rettsakt",
@@ -1094,7 +1109,7 @@
    "ref": "Ares(2022)5375434",
    "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/13535_en",
    "dep": "Consumers",
-   "frist": "28.01.2027",
+   "frist": "29.01.2027",
    "firstSeen": "start"
   },
   {
@@ -1292,18 +1307,7 @@
    "ref": "Ares(2025)576265",
    "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14511_en",
    "dep": "Single market",
-   "frist": "28.01.2027",
-   "firstSeen": "start"
-  },
-  {
-   "id": "ec-19418",
-   "src": "ec",
-   "type": "Kommisjonens forslag",
-   "title": "Child Safety Online",
-   "ref": "COM(2026)681",
-   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19418_en",
-   "dep": "Digital economy and society",
-   "frist": "03.12.2026",
+   "frist": "29.01.2027",
    "firstSeen": "start"
   },
   {
@@ -1389,57 +1393,6 @@
     }
    ],
    "firstSeen": "2026-12-01"
-  },
-  {
-   "id": "ep-20261124CHE14508",
-   "src": "ep",
-   "type": "Komitéhøring",
-   "title": "Empowering women with disability in political and public life",
-   "url": "https://www.europarl.europa.eu/committees/en/empowering-women-with-disability-in-poli/product-details/20261124CHE14508",
-   "dep": "Komité FEMM",
-   "desc": "On Thursday, 3 December 2026, as part of the 4th edition of the European Parliament’s Disability Rights Week, the FEMM Committee held a public hearing on “Empowering women with disability in political and public life – how to engage with the Gender Equality Strategy and Strategy for the Rights of Persons with Disabilities”.",
-   "frist": "03.12.2026",
-   "tider": [
-    {
-     "sted": "Brussel",
-     "tid": "03.12.2026 kl. 11:00"
-    }
-   ],
-   "firstSeen": "start"
-  },
-  {
-   "id": "ep-20261111CHE14503",
-   "src": "ep",
-   "type": "Komitéhøring",
-   "title": "Public hearing on robotics and artifical intelligence",
-   "url": "https://www.europarl.europa.eu/committees/en/public-hearing-on-robotics-and-artifical/product-details/20261111CHE14503",
-   "dep": "Komité FISC",
-   "desc": "On Thursday 3 December 2026, the FISC Subcommittee will hold a public hearing on “the impact of Robotics and Artificial Intelligence on Tax Systems”.",
-   "frist": "03.12.2026",
-   "tider": [
-    {
-     "sted": "Brussel",
-     "tid": "03.12.2026 kl. 10:15"
-    }
-   ],
-   "firstSeen": "start"
-  },
-  {
-   "id": "ep-20261127CHE14512",
-   "src": "ep",
-   "type": "Komitéhøring",
-   "title": "Hearing on Equal access to justice: removing barriers for persons with disabilities",
-   "url": "https://www.europarl.europa.eu/committees/en/hearing-on-equal-access-to-justice-remov/product-details/20261127CHE14512",
-   "dep": "Komité JURI",
-   "desc": "On 3 December 2026, the Legal Affairs Committee will hold a public hearing on on 'Equal access to justice: removing barriers for persons with disabilities and strengthening supported decision-making' in the framework of the European Parliament's Disability Rights Week.",
-   "frist": "03.12.2026",
-   "tider": [
-    {
-     "sted": "Brussel",
-     "tid": "03.12.2026 kl. 10:00"
-    }
-   ],
-   "firstSeen": "2026-11-27"
   }
  ]
 }
