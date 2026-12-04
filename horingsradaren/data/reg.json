@@ -1,6 +1,26 @@
 {
- "generated": "2026-12-02T15:45+01:00",
+ "generated": "2026-12-04T06:59+01:00",
  "items": [
+  {
+   "id": "reg-3195622",
+   "src": "reg",
+   "type": "Høring",
+   "title": "Høring - forslag om endringer i jernbaneloven",
+   "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-om-endringer-i-jernbaneloven/id3195622/",
+   "dep": "Samferdselsdepartementet",
+   "desc": "Samferdselsdepartementet sender med dette på høring et forslag til endringer i jernbaneloven. Disse lovendringene skal tilrettelegge innføring av ny forordning om fordeling av kapasitet på jernbanen og hjemmel for etablering av en jernbaneklagenemnd.",
+   "frist": "13.01.2027"
+  },
+  {
+   "id": "reg-3195590",
+   "src": "reg",
+   "type": "Høring",
+   "title": "Høring – Forslag til endringer i gjødselbrukforskriften – fosforbalansegjødsling",
+   "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endringer-i-gjodselbrukforskriften-fosforbalansegjodsling/id3195590/",
+   "dep": "Landbruks- og matdepartementet, Helse- og omsorgsdepartementet, Klima- og miljødepartementet",
+   "desc": "Landbruks- og matdepartementet, Klima- og miljødepartementet og Helse- og omsorgsdepartementet sender med dette forslag til endringer i forskrift 29. januar 2025 nr. 115 om lagring og bruk av gjødsel mv. (gjødselbrukforskriften) på høring.",
+   "frist": "12.02.2027"
+  },
   {
    "id": "reg-3195315",
    "src": "reg",
@@ -302,16 +322,6 @@
    "frist": "22.01.2027"
   },
   {
-   "id": "reg-3180079",
-   "src": "reg",
-   "type": "Høring",
-   "title": "Høring om forslag om endringer i CO2-kompensasjonsordningen for fiskeflåten",
-   "url": "https://www.regjeringen.no/no/dokumenter/horing-om-forslag-om-endringer-i-co2-kompensasjonsordningen-for-fiskeflaten/id3180079/",
-   "dep": "Nærings- og fiskeridepartementet",
-   "desc": "Nærings- og fiskeridepartementet sender med dette på høring forslag til endringer i Forskrift om midlertidig tilskudd som kompensasjon for CO2-avgift på drivstoff for fiske og fangst. Endringer i ordningen vil tre i kraft 1. januar 2027, og gjøres",
-   "frist": "02.12.2026"
-  },
-  {
    "id": "reg-3173894",
    "src": "reg",
    "type": "Høring",
@@ -320,16 +330,6 @@
    "dep": "Kunnskapsdepartementet",
    "desc": "Kunnskapsdepartementet sender med dette på høring forslag til endringer i lov 9. juni 2023 nr. 30 om grunnskoleopplæringa og den vidaregåande opplæringa (opplæringslova) og lov 4. juli 2003 nr. 84 om private skolar med rett til statstilskot (",
    "frist": "07.01.2027"
-  },
-  {
-   "id": "reg-3179142",
-   "src": "reg",
-   "type": "Høring",
-   "title": "Høring av Europakommisjonens forslag til ny anskaffelsesforordning",
-   "url": "https://www.regjeringen.no/no/dokumenter/horing-av-europakommisjonens-forslag-til-ny-anskaffelsesforordning/id3179142/",
-   "dep": "Nærings- og fiskeridepartementet",
-   "desc": "Europakommisjonen fremmet 9. september forslag til ny anskaffelsesforordning, COM(2026) 590 Proposal for a regulation on public contracts and concessions. Forslag til forordning er publisert på Europakommisjonen hjemmeside her.",
-   "frist": "02.12.2026"
   },
   {
    "id": "reg-3179072",
