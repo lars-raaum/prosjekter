@@ -1,35 +1,13 @@
 [
  {
-  "id": "reg-3195622",
-  "src": "reg",
-  "type": "Høring",
-  "title": "Høring - forslag om endringer i jernbaneloven",
-  "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-om-endringer-i-jernbaneloven/id3195622/",
-  "dep": "Samferdselsdepartementet",
-  "desc": "Samferdselsdepartementet sender med dette på høring et forslag til endringer i jernbaneloven. Disse lovendringene skal tilrettelegge innføring av ny forordning om fordeling av kapasitet på jernbanen og hjemmel for etablering av en jernbaneklagenemnd.",
-  "frist": "13.01.2027",
-  "firstSeen": "2026-12-04"
- },
- {
-  "id": "reg-3195590",
-  "src": "reg",
-  "type": "Høring",
-  "title": "Høring – Forslag til endringer i gjødselbrukforskriften – fosforbalansegjødsling",
-  "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endringer-i-gjodselbrukforskriften-fosforbalansegjodsling/id3195590/",
-  "dep": "Landbruks- og matdepartementet, Helse- og omsorgsdepartementet, Klima- og miljødepartementet",
-  "desc": "Landbruks- og matdepartementet, Klima- og miljødepartementet og Helse- og omsorgsdepartementet sender med dette forslag til endringer i forskrift 29. januar 2025 nr. 115 om lagring og bruk av gjødsel mv. (gjødselbrukforskriften) på høring.",
-  "frist": "12.02.2027",
-  "firstSeen": "2026-12-04"
- },
- {
-  "id": "ec-20037",
+  "id": "ec-14678",
   "src": "ec",
-  "type": "Innspill til initiativ",
-  "title": "Evaluation of the Digital Services Act",
-  "ref": "Ares(2026)11299521",
-  "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/20037_en",
-  "dep": "Digital economy and society",
-  "frist": "22.01.2027",
+  "type": "Utkast til rettsakt",
+  "title": "Common safety methods for assessing the safety level and performance of railway operators at national and Union level ",
+  "ref": "Ares(2025)3752626",
+  "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14678_en",
+  "dep": "Transport",
+  "frist": "01.01.2027",
   "firstSeen": "2026-12-04"
  }
 ]

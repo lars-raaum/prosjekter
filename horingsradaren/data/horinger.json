@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T15:32+01:00",
+ "generated": "2026-12-04T23:24+01:00",
  "status": {
   "reg": {
    "ok": true,
@@ -9,17 +9,17 @@
   },
   "sto": {
    "ok": true,
-   "updated": "2026-12-04T15:32+01:00",
+   "updated": "2026-12-04T23:24+01:00",
    "count": 35
   },
   "ec": {
    "ok": true,
-   "updated": "2026-12-04T15:32+01:00",
-   "count": 36
+   "updated": "2026-12-04T23:24+01:00",
+   "count": 37
   },
   "ep": {
    "ok": true,
-   "updated": "2026-12-04T15:32+01:00",
+   "updated": "2026-12-04T23:24+01:00",
    "count": 3
   }
  },
@@ -946,6 +946,17 @@
     }
    ],
    "firstSeen": "start"
+  },
+  {
+   "id": "ec-14678",
+   "src": "ec",
+   "type": "Utkast til rettsakt",
+   "title": "Common safety methods for assessing the safety level and performance of railway operators at national and Union level ",
+   "ref": "Ares(2025)3752626",
+   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14678_en",
+   "dep": "Transport",
+   "frist": "01.01.2027",
+   "firstSeen": "2026-12-04"
   },
   {
    "id": "ec-20037",
