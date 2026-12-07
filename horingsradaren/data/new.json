@@ -1,13 +1,57 @@
 [
  {
-  "id": "ec-14678",
+  "id": "reg-3195829",
+  "src": "reg",
+  "type": "Høring",
+  "title": "Høring - forslag til endring i forskrift om forenklet forelegg i vegtrafikk-saker - oppjustering av bøtesatser - lavere bøtesatser for mindreårige mv.",
+  "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endring-i-forskrift-om-forenklet-forelegg-i-vegtrafikk-saker-oppjustering-av-botesatser-lavere-botesatser-for-mindrearige-mv/id3195829/",
+  "dep": "Samferdselsdepartementet",
+  "desc": "Forslaget gjelder ulike endringer i forskrift 29. juni 1990 nr. 492 om forenklet forelegg i vegtrafikksaker.",
+  "frist": "15.01.2027",
+  "firstSeen": "2026-12-07"
+ },
+ {
+  "id": "reg-3195787",
+  "src": "reg",
+  "type": "Høring",
+  "title": "Høring - forslag til endringer i gjeldsinformasjonsloven og gjeldsinformasjonsforskriften",
+  "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endringer-i-gjeldsinformasjonsloven-og-gjeldsinformasjonsforskriften-endringer-i-bruken-av-gjeldsopplysninger/id3195787/",
+  "dep": "Barne- og familiedepartementet",
+  "desc": "Barne- og familiedepartementet sender forslag til endringer i gjeldsinformasjonsloven og gjeldsinformasjonsforskriften på høring.",
+  "frist": "15.01.2027",
+  "firstSeen": "2026-12-07"
+ },
+ {
+  "id": "ec-17992",
   "src": "ec",
-  "type": "Utkast til rettsakt",
-  "title": "Common safety methods for assessing the safety level and performance of railway operators at national and Union level ",
-  "ref": "Ares(2025)3752626",
-  "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14678_en",
-  "dep": "Transport",
-  "frist": "01.01.2027",
-  "firstSeen": "2026-12-04"
+  "type": "Innspill til initiativ",
+  "title": "Evaluation of the EU rules on health technology assessment",
+  "ref": "Ares(2026)4361554",
+  "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/17992_en",
+  "dep": "Public health",
+  "frist": "18.01.2027",
+  "firstSeen": "2026-12-07"
+ },
+ {
+  "id": "ec-20057",
+  "src": "ec",
+  "type": "Innspill til initiativ",
+  "title": "2027 EU Justice Scoreboard",
+  "ref": "Ares(2026)11362455",
+  "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/20057_en",
+  "dep": "Justice and fundamental rights",
+  "frist": "04.01.2027",
+  "firstSeen": "2026-12-07"
+ },
+ {
+  "id": "ec-17752",
+  "src": "ec",
+  "type": "Innspill til initiativ",
+  "title": "Action plan for a competitive organic sector",
+  "ref": "Ares(2026)3857882",
+  "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/17752_en",
+  "dep": "Agriculture and rural development",
+  "frist": "01.02.2027",
+  "firstSeen": "2026-12-07"
  }
 ]

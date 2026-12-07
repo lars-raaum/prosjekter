@@ -1,29 +1,51 @@
 {
- "generated": "2026-12-04T23:24+01:00",
+ "generated": "2026-12-07T19:51+01:00",
  "status": {
   "reg": {
    "ok": true,
-   "updated": "2026-12-04T06:59+01:00",
+   "updated": "2026-12-07T06:51+01:00",
    "count": 59,
    "via": "mac"
   },
   "sto": {
    "ok": true,
-   "updated": "2026-12-04T23:24+01:00",
+   "updated": "2026-12-07T19:51+01:00",
    "count": 35
   },
   "ec": {
    "ok": true,
-   "updated": "2026-12-04T23:24+01:00",
-   "count": 37
+   "updated": "2026-12-07T19:51+01:00",
+   "count": 38
   },
   "ep": {
    "ok": true,
-   "updated": "2026-12-04T23:24+01:00",
+   "updated": "2026-12-07T19:51+01:00",
    "count": 3
   }
  },
  "items": [
+  {
+   "id": "reg-3195829",
+   "src": "reg",
+   "type": "Høring",
+   "title": "Høring - forslag til endring i forskrift om forenklet forelegg i vegtrafikk-saker - oppjustering av bøtesatser - lavere bøtesatser for mindreårige mv.",
+   "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endring-i-forskrift-om-forenklet-forelegg-i-vegtrafikk-saker-oppjustering-av-botesatser-lavere-botesatser-for-mindrearige-mv/id3195829/",
+   "dep": "Samferdselsdepartementet",
+   "desc": "Forslaget gjelder ulike endringer i forskrift 29. juni 1990 nr. 492 om forenklet forelegg i vegtrafikksaker.",
+   "frist": "15.01.2027",
+   "firstSeen": "2026-12-07"
+  },
+  {
+   "id": "reg-3195787",
+   "src": "reg",
+   "type": "Høring",
+   "title": "Høring - forslag til endringer i gjeldsinformasjonsloven og gjeldsinformasjonsforskriften",
+   "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endringer-i-gjeldsinformasjonsloven-og-gjeldsinformasjonsforskriften-endringer-i-bruken-av-gjeldsopplysninger/id3195787/",
+   "dep": "Barne- og familiedepartementet",
+   "desc": "Barne- og familiedepartementet sender forslag til endringer i gjeldsinformasjonsloven og gjeldsinformasjonsforskriften på høring.",
+   "frist": "15.01.2027",
+   "firstSeen": "2026-12-07"
+  },
   {
    "id": "reg-3195622",
    "src": "reg",
@@ -395,7 +417,7 @@
    "url": "https://www.regjeringen.no/no/dokumenter/horing-av-rapporten-likeverdige-spesialisthelsetjenester-til-samene-i-norge/id3179072/",
    "dep": "Helse- og omsorgsdepartementet",
    "desc": "Helse- og omsorgsdepartementet sender på høring rapporten Likeverdige spesialisthelsetjenester til samene i Norge. Ekspertutvalget for samiske spesialisthelsetjenester ble nedsatt 24. juni 2025 for å gjennomføre en utredning for blant annet å",
-   "frist": "19.01.2027",
+   "frist": "19.02.2027",
    "firstSeen": "start"
   },
   {
@@ -451,17 +473,6 @@
    "dep": "Kunnskapsdepartementet",
    "desc": "Kunnskapsdepartementet sender med dette på offentlig høring forslag til endringer i forskrift om utdanningsstøtte med virkning fra studieåret 2027- 2028. Forslagene er basert på regjeringens budsjettforslag for 2027 som omtalt i Prop. 1 S (2026‒2027",
    "frist": "15.01.2027",
-   "firstSeen": "start"
-  },
-  {
-   "id": "reg-3177359",
-   "src": "reg",
-   "type": "Høring",
-   "title": "Høring om forslag til endring i forskrift om tariffer og rapporteringsplikt for omsetningskonsesjonærer - adgang til å begrense størrelsen på energileddet i nettleien",
-   "url": "https://www.regjeringen.no/no/dokumenter/horing-om-forslag-til-endring-i-forskrift-om-tariffer-og-rapporteringsplikt-for-omsetningskonsesjonarer-adgang-til-a-begrense-storrelsen-pa-energileddet-i-nettleien/id3177359/",
-   "dep": "Energidepartementet",
-   "desc": "Energidepartementet sender med dette på høring forslag til endringer i forskrift om tariffer og rapporteringsplikt for omsetningskonsesjonærer.",
-   "frist": "04.12.2026",
    "firstSeen": "start"
   },
   {
@@ -649,17 +660,6 @@
    "dep": "Samferdselsdepartementet",
    "desc": "Samferdselsdepartementet sender i dag en transportfaglig utredning om FOT-rutene i Nord-Norge ut på høring. Utredningen inneholder blant annet vurderinger om ruteføring, kapasitet, frekvens, korrespondanser og andre krav til flytilbudet. Sammen med",
    "frist": "15.12.2026",
-   "firstSeen": "start"
-  },
-  {
-   "id": "reg-3172458",
-   "src": "reg",
-   "type": "Høring",
-   "title": "Høring: Forslag til lov- og forskriftsendringer om nasjonale e-helseløsninger, behandling av helseopplysninger, smittevern m.m",
-   "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-til-lov-og-forskriftsendringer-om-nasjonale-e-helselosninger-behandling-av-helseopplysninger-smittevern-m.m/id3172458/",
-   "dep": "Helse- og omsorgsdepartementet",
-   "desc": "Helse- og omsorgsdepartementet sender på høring forslag til lov- og forskriftsendringer om nasjonale e-helseløsninger, behandling av helseopplysninger, smittevern m.m.",
-   "frist": "04.12.2026",
    "firstSeen": "start"
   },
   {
@@ -948,6 +948,39 @@
    "firstSeen": "start"
   },
   {
+   "id": "ec-17992",
+   "src": "ec",
+   "type": "Innspill til initiativ",
+   "title": "Evaluation of the EU rules on health technology assessment",
+   "ref": "Ares(2026)4361554",
+   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/17992_en",
+   "dep": "Public health",
+   "frist": "18.01.2027",
+   "firstSeen": "2026-12-07"
+  },
+  {
+   "id": "ec-20057",
+   "src": "ec",
+   "type": "Innspill til initiativ",
+   "title": "2027 EU Justice Scoreboard",
+   "ref": "Ares(2026)11362455",
+   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/20057_en",
+   "dep": "Justice and fundamental rights",
+   "frist": "04.01.2027",
+   "firstSeen": "2026-12-07"
+  },
+  {
+   "id": "ec-17752",
+   "src": "ec",
+   "type": "Innspill til initiativ",
+   "title": "Action plan for a competitive organic sector",
+   "ref": "Ares(2026)3857882",
+   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/17752_en",
+   "dep": "Agriculture and rural development",
+   "frist": "01.02.2027",
+   "firstSeen": "2026-12-07"
+  },
+  {
    "id": "ec-14678",
    "src": "ec",
    "type": "Utkast til rettsakt",
@@ -1120,7 +1153,7 @@
    "ref": "Ares(2022)5375434",
    "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/13535_en",
    "dep": "Consumers",
-   "frist": "29.01.2027",
+   "frist": "01.02.2027",
    "firstSeen": "start"
   },
   {
@@ -1176,17 +1209,6 @@
    "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19294_en",
    "dep": "Agriculture and rural development",
    "frist": "09.12.2026",
-   "firstSeen": "start"
-  },
-  {
-   "id": "ec-16733",
-   "src": "ec",
-   "type": "Utkast til rettsakt",
-   "title": "Exclusion of duty-free imports to the outermost regions of the Union from reference quantity for some tariff rate quotas",
-   "ref": "Ares(2026)1255657",
-   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/16733_en",
-   "dep": "Agriculture and rural development",
-   "frist": "04.12.2026",
    "firstSeen": "start"
   },
   {
@@ -1318,7 +1340,7 @@
    "ref": "Ares(2025)576265",
    "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14511_en",
    "dep": "Single market",
-   "frist": "29.01.2027",
+   "frist": "01.02.2027",
    "firstSeen": "start"
   },
   {
@@ -1341,17 +1363,6 @@
    "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/15492_en",
    "dep": "Single market",
    "frist": "24.12.2026",
-   "firstSeen": "start"
-  },
-  {
-   "id": "ec-15252",
-   "src": "ec",
-   "type": "Offentlig konsultasjon",
-   "title": "Tackling unjustified territorial supply constraints in the Single Market",
-   "ref": "Ares(2025)8717916",
-   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/15252_en",
-   "dep": "Single market",
-   "frist": "04.12.2026",
    "firstSeen": "start"
   },
   {
