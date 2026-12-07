@@ -1,6 +1,26 @@
 {
- "generated": "2026-12-04T06:59+01:00",
+ "generated": "2026-12-07T06:51+01:00",
  "items": [
+  {
+   "id": "reg-3195829",
+   "src": "reg",
+   "type": "Høring",
+   "title": "Høring - forslag til endring i forskrift om forenklet forelegg i vegtrafikk-saker - oppjustering av bøtesatser - lavere bøtesatser for mindreårige mv.",
+   "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endring-i-forskrift-om-forenklet-forelegg-i-vegtrafikk-saker-oppjustering-av-botesatser-lavere-botesatser-for-mindrearige-mv/id3195829/",
+   "dep": "Samferdselsdepartementet",
+   "desc": "Forslaget gjelder ulike endringer i forskrift 29. juni 1990 nr. 492 om forenklet forelegg i vegtrafikksaker.",
+   "frist": "15.01.2027"
+  },
+  {
+   "id": "reg-3195787",
+   "src": "reg",
+   "type": "Høring",
+   "title": "Høring - forslag til endringer i gjeldsinformasjonsloven og gjeldsinformasjonsforskriften",
+   "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endringer-i-gjeldsinformasjonsloven-og-gjeldsinformasjonsforskriften-endringer-i-bruken-av-gjeldsopplysninger/id3195787/",
+   "dep": "Barne- og familiedepartementet",
+   "desc": "Barne- og familiedepartementet sender forslag til endringer i gjeldsinformasjonsloven og gjeldsinformasjonsforskriften på høring.",
+   "frist": "15.01.2027"
+  },
   {
    "id": "reg-3195622",
    "src": "reg",
@@ -339,7 +359,7 @@
    "url": "https://www.regjeringen.no/no/dokumenter/horing-av-rapporten-likeverdige-spesialisthelsetjenester-til-samene-i-norge/id3179072/",
    "dep": "Helse- og omsorgsdepartementet",
    "desc": "Helse- og omsorgsdepartementet sender på høring rapporten Likeverdige spesialisthelsetjenester til samene i Norge. Ekspertutvalget for samiske spesialisthelsetjenester ble nedsatt 24. juni 2025 for å gjennomføre en utredning for blant annet å",
-   "frist": "19.01.2027"
+   "frist": "19.02.2027"
   },
   {
    "id": "reg-3178971",
@@ -390,16 +410,6 @@
    "dep": "Kunnskapsdepartementet",
    "desc": "Kunnskapsdepartementet sender med dette på offentlig høring forslag til endringer i forskrift om utdanningsstøtte med virkning fra studieåret 2027- 2028. Forslagene er basert på regjeringens budsjettforslag for 2027 som omtalt i Prop. 1 S (2026‒2027",
    "frist": "15.01.2027"
-  },
-  {
-   "id": "reg-3177359",
-   "src": "reg",
-   "type": "Høring",
-   "title": "Høring om forslag til endring i forskrift om tariffer og rapporteringsplikt for omsetningskonsesjonærer - adgang til å begrense størrelsen på energileddet i nettleien",
-   "url": "https://www.regjeringen.no/no/dokumenter/horing-om-forslag-til-endring-i-forskrift-om-tariffer-og-rapporteringsplikt-for-omsetningskonsesjonarer-adgang-til-a-begrense-storrelsen-pa-energileddet-i-nettleien/id3177359/",
-   "dep": "Energidepartementet",
-   "desc": "Energidepartementet sender med dette på høring forslag til endringer i forskrift om tariffer og rapporteringsplikt for omsetningskonsesjonærer.",
-   "frist": "04.12.2026"
   },
   {
    "id": "reg-3177055",
@@ -570,16 +580,6 @@
    "dep": "Samferdselsdepartementet",
    "desc": "Samferdselsdepartementet sender i dag en transportfaglig utredning om FOT-rutene i Nord-Norge ut på høring. Utredningen inneholder blant annet vurderinger om ruteføring, kapasitet, frekvens, korrespondanser og andre krav til flytilbudet. Sammen med",
    "frist": "15.12.2026"
-  },
-  {
-   "id": "reg-3172458",
-   "src": "reg",
-   "type": "Høring",
-   "title": "Høring: Forslag til lov- og forskriftsendringer om nasjonale e-helseløsninger, behandling av helseopplysninger, smittevern m.m",
-   "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-til-lov-og-forskriftsendringer-om-nasjonale-e-helselosninger-behandling-av-helseopplysninger-smittevern-m.m/id3172458/",
-   "dep": "Helse- og omsorgsdepartementet",
-   "desc": "Helse- og omsorgsdepartementet sender på høring forslag til lov- og forskriftsendringer om nasjonale e-helseløsninger, behandling av helseopplysninger, smittevern m.m.",
-   "frist": "04.12.2026"
   },
   {
    "id": "reg-3172299",
