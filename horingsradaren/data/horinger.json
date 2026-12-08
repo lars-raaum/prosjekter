@@ -1,29 +1,51 @@
 {
- "generated": "2026-12-07T19:51+01:00",
+ "generated": "2026-12-08T18:56+01:00",
  "status": {
   "reg": {
    "ok": true,
-   "updated": "2026-12-07T06:51+01:00",
-   "count": 59,
+   "updated": "2026-12-08T15:45+01:00",
+   "count": 60,
    "via": "mac"
   },
   "sto": {
    "ok": true,
-   "updated": "2026-12-07T19:51+01:00",
-   "count": 35
+   "updated": "2026-12-08T18:56+01:00",
+   "count": 38
   },
   "ec": {
    "ok": true,
-   "updated": "2026-12-07T19:51+01:00",
-   "count": 38
+   "updated": "2026-12-08T18:56+01:00",
+   "count": 37
   },
   "ep": {
    "ok": true,
-   "updated": "2026-12-07T19:51+01:00",
+   "updated": "2026-12-08T18:56+01:00",
    "count": 3
   }
  },
  "items": [
+  {
+   "id": "reg-3196194",
+   "src": "reg",
+   "type": "Høring",
+   "title": "Høring - Forslag til endringer i utlendingsloven for å gjennomføre returforordningen i norsk rett (del I)",
+   "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endringer-i-utlendingsloven-for-a-gjennomfore-returforordningen-i-norsk-rett-del-i/id3196194/",
+   "dep": "Justis- og beredskapsdepartementet",
+   "desc": "Justis- og beredskapsdepartementet sender med dette på høring forslag til endringer i utlendingsloven for å gjennomføre returforordningen, som ble vedtatt i EU 7. oktober d.å, i norsk rett. Formålet med forordningen er å bidra til et mer helhetlig",
+   "frist": "12.01.2027",
+   "firstSeen": "2026-12-08"
+  },
+  {
+   "id": "reg-3196042",
+   "src": "reg",
+   "type": "Høring",
+   "title": "Høring - forslag til revidert forordning om Den europeiske grense- og kystvakt (Frontex)",
+   "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-til-revidert-forordning-om-den-europeiske-grense-og-kystvakt-frontex/id3196042/",
+   "dep": "Justis- og beredskapsdepartementet",
+   "desc": "EU-Kommisjonen la 27.10.2026 frem forslag til revidert forordning om Den europeiske grense- og kystvakt (Frontex). Justis- og beredskapsdepartementet sender med dette forslaget på høring",
+   "frist": "12.01.2027",
+   "firstSeen": "2026-12-08"
+  },
   {
    "id": "reg-3195829",
    "src": "reg",
@@ -476,17 +498,6 @@
    "firstSeen": "start"
   },
   {
-   "id": "reg-3177055",
-   "src": "reg",
-   "type": "Høring",
-   "title": "Høring - adgang til valutasikring av verdipapirfonds investeringer på andelsklassenivå",
-   "url": "https://www.regjeringen.no/no/dokumenter/horing-adgang-til-valutasikring-av-verdipapirfonds-investeringer-pa-andelsklasseniva/id3177055/",
-   "dep": "Finansdepartementet",
-   "desc": "Finansdepartementet sender med dette på høring et høringsnotat utarbeidet av Finanstilsynet om adgang til valutasikring av verdipapirfonds investeringer på andelsklassenivå.",
-   "frist": "07.12.2026",
-   "firstSeen": "start"
-  },
-  {
    "id": "reg-3176704",
    "src": "reg",
    "type": "Høring",
@@ -692,24 +703,6 @@
    "firstSeen": "start"
   },
   {
-   "id": "sto-10006033",
-   "src": "sto",
-   "type": "Skriftlig høring",
-   "title": "Representantforslag om bedre offentlige anbudskonkurranser med lett tilgjengelig konkurransegrunnlag",
-   "ref": "Dokument 8:48 S (2026–2027)",
-   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200522",
-   "dep": "Næringskomiteen",
-   "frist": "07.12.2026",
-   "skriftlig": true,
-   "tider": [
-    {
-     "sted": "skriftlig",
-     "tid": "07.12.2026"
-    }
-   ],
-   "firstSeen": "start"
-  },
-  {
    "id": "sto-10006034",
    "src": "sto",
    "type": "Skriftlig høring",
@@ -762,24 +755,6 @@
     }
    ],
    "firstSeen": "start"
-  },
-  {
-   "id": "sto-10006038",
-   "src": "sto",
-   "type": "Skriftlig høring",
-   "title": "Representantforslag om å styrke nasjonal kapasitet til å oppdage og stanse uautorisert droneaktivitet",
-   "ref": "Dokument 8:47 S (2026–2027)",
-   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200521",
-   "dep": "Samferdselskomiteen",
-   "frist": "07.12.2026",
-   "skriftlig": true,
-   "tider": [
-    {
-     "sted": "skriftlig",
-     "tid": "07.12.2026"
-    }
-   ],
-   "firstSeen": "2026-12-02"
   },
   {
    "id": "sto-10006039",
@@ -926,6 +901,96 @@
    "firstSeen": "2026-12-02"
   },
   {
+   "id": "sto-10006047",
+   "src": "sto",
+   "type": "Skriftlig høring",
+   "title": "Endringer i vassdragsreguleringsloven og vannfallrettighetsloven (felles konsesjonskraftpris)",
+   "ref": "Prop. 30 L (2026–2027)",
+   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200569",
+   "dep": "Energi- og miljøkomiteen",
+   "frist": "22.12.2026",
+   "skriftlig": true,
+   "tider": [
+    {
+     "sted": "skriftlig",
+     "tid": "22.12.2026"
+    }
+   ],
+   "firstSeen": "2026-12-08"
+  },
+  {
+   "id": "sto-10006048",
+   "src": "sto",
+   "type": "Skriftlig høring",
+   "title": "Representantforslag om å sikre fremtiden til Kystruten",
+   "ref": "Dokument 8:64 S (2026–2027)",
+   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200561",
+   "dep": "Samferdselskomiteen",
+   "frist": "05.01.2027",
+   "skriftlig": true,
+   "tider": [
+    {
+     "sted": "skriftlig",
+     "tid": "05.01.2027"
+    }
+   ],
+   "firstSeen": "2026-12-08"
+  },
+  {
+   "id": "sto-10006049",
+   "src": "sto",
+   "type": "Skriftlig høring",
+   "title": "Representantforslag om å gjenreise tilliten til jernbanen",
+   "ref": "Dokument 8:65 S (2026–2027)",
+   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200562",
+   "dep": "Samferdselskomiteen",
+   "frist": "05.01.2027",
+   "skriftlig": true,
+   "tider": [
+    {
+     "sted": "skriftlig",
+     "tid": "05.01.2027"
+    }
+   ],
+   "firstSeen": "2026-12-08"
+  },
+  {
+   "id": "sto-10006050",
+   "src": "sto",
+   "type": "Skriftlig høring",
+   "title": "Representantforslag om å sikre pendlerparkering ved nye Moss stasjon og ved jernbanestasjoner i hele landet",
+   "ref": "Dokument 8:66 S (2026–2027)",
+   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200564",
+   "dep": "Samferdselskomiteen",
+   "frist": "05.01.2027",
+   "skriftlig": true,
+   "tider": [
+    {
+     "sted": "skriftlig",
+     "tid": "05.01.2027"
+    }
+   ],
+   "firstSeen": "2026-12-08"
+  },
+  {
+   "id": "sto-10006051",
+   "src": "sto",
+   "type": "Muntlig høring",
+   "title": "Ein likestillingspolitikk i takt med tida. Likestilling for gutar og menn",
+   "ref": "Meld. St. 5 (2026–2027)",
+   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200538",
+   "dep": "Familie- og kulturkomiteen",
+   "frist": "08.01.2027",
+   "skriftlig": false,
+   "tider": [
+    {
+     "sted": "Stortingets komitéhus, Akersgt. 18 Høringssal 1",
+     "tid": "12.01.2027"
+    }
+   ],
+   "firstSeen": "2026-12-08"
+  },
+  {
    "id": "sto-10005877",
    "src": "sto",
    "type": "Muntlig høring",
@@ -988,7 +1053,7 @@
    "ref": "Ares(2025)3752626",
    "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14678_en",
    "dep": "Transport",
-   "frist": "01.01.2027",
+   "frist": "12.01.2027",
    "firstSeen": "2026-12-04"
   },
   {
@@ -1153,7 +1218,7 @@
    "ref": "Ares(2022)5375434",
    "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/13535_en",
    "dep": "Consumers",
-   "frist": "01.02.2027",
+   "frist": "02.02.2027",
    "firstSeen": "start"
   },
   {
@@ -1322,17 +1387,6 @@
    "firstSeen": "start"
   },
   {
-   "id": "ec-14593",
-   "src": "ec",
-   "type": "Kommisjonens forslag",
-   "title": "European Innovation Act ",
-   "ref": "Ares(2025)2279254",
-   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14593_en",
-   "dep": "Research and innovation",
-   "frist": "07.12.2026",
-   "firstSeen": "start"
-  },
-  {
    "id": "ec-14511",
    "src": "ec",
    "type": "Kommisjonens forslag",
@@ -1340,7 +1394,7 @@
    "ref": "Ares(2025)576265",
    "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14511_en",
    "dep": "Single market",
-   "frist": "01.02.2027",
+   "frist": "02.02.2027",
    "firstSeen": "start"
   },
   {
@@ -1400,21 +1454,21 @@
    "firstSeen": "2026-12-03"
   },
   {
-   "id": "ep-20261201CHE14513",
+   "id": "ep-20261208CHE14516",
    "src": "ep",
    "type": "Komitéhøring",
-   "title": "Platform power and political visibility: impacts on democratic discourse",
-   "url": "https://www.europarl.europa.eu/committees/en/platform-power-and-political-visibility-/product-details/20261201CHE14513",
-   "dep": "Komité IMCO EUDS",
-   "desc": "On 7 December, the EUDS and IMCO Committees will hold a joint public hearing on “Platform power and political visibility” examining the impacts of algorithmic systems and platform design choices on democratic discourse.",
-   "frist": "07.12.2026",
+   "title": "Public hearing on Homelessness and anti-poverty strategy",
+   "url": "https://www.europarl.europa.eu/committees/en/public-hearing-on-homelessness-and-anti-/product-details/20261208CHE14516",
+   "dep": "Komité HOUS",
+   "desc": "On 10 December 2026, from 09:00 to 10:30, the Special Committee on the Housing Crisis in the European Union (HOUS), jointly with the Committee on Employment and Social Affairs (EMPL), will hold a public hearing on Homelessness and anti-poverty strategy in the European Parliament in Brussels (ANTALL 4Q1).",
+   "frist": "10.12.2026",
    "tider": [
     {
      "sted": "Brussel",
-     "tid": "07.12.2026 kl. 15:00"
+     "tid": "10.12.2026 kl. 09:00"
     }
    ],
-   "firstSeen": "2026-12-01"
+   "firstSeen": "2026-12-08"
   }
  ]
 }
