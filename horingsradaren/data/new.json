@@ -1,131 +1,42 @@
 [
  {
-  "id": "reg-3196194",
+  "id": "reg-3196242",
   "src": "reg",
   "type": "Høring",
-  "title": "Høring - Forslag til endringer i utlendingsloven for å gjennomføre returforordningen i norsk rett (del I)",
-  "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endringer-i-utlendingsloven-for-a-gjennomfore-returforordningen-i-norsk-rett-del-i/id3196194/",
-  "dep": "Justis- og beredskapsdepartementet",
-  "desc": "Justis- og beredskapsdepartementet sender med dette på høring forslag til endringer i utlendingsloven for å gjennomføre returforordningen, som ble vedtatt i EU 7. oktober d.å, i norsk rett. Formålet med forordningen er å bidra til et mer helhetlig",
-  "frist": "12.01.2027",
-  "firstSeen": "2026-12-08"
+  "title": "Høring om ny familievernforskrift og endringer i familievernkontorloven mv.",
+  "url": "https://www.regjeringen.no/no/dokumenter/horing-om-ny-familievernforskrift-og-endringer-i-familievernkontorloven-mv/id3196242/",
+  "dep": "Barne- og familiedepartementet",
+  "desc": "Barne- og familiedepartementet sender med dette på høring forslag om ny familievernforskrift, forslag til forskrift om overgangsregler til ny barnelov, endringer i familievernkontorloven og endringer i ny barnelov.",
+  "frist": "28.02.2027",
+  "firstSeen": "2026-12-09"
  },
  {
-  "id": "reg-3196042",
-  "src": "reg",
-  "type": "Høring",
-  "title": "Høring - forslag til revidert forordning om Den europeiske grense- og kystvakt (Frontex)",
-  "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-til-revidert-forordning-om-den-europeiske-grense-og-kystvakt-frontex/id3196042/",
-  "dep": "Justis- og beredskapsdepartementet",
-  "desc": "EU-Kommisjonen la 27.10.2026 frem forslag til revidert forordning om Den europeiske grense- og kystvakt (Frontex). Justis- og beredskapsdepartementet sender med dette forslaget på høring",
-  "frist": "12.01.2027",
-  "firstSeen": "2026-12-08"
- },
- {
-  "id": "sto-10006047",
+  "id": "sto-10006052",
   "src": "sto",
   "type": "Skriftlig høring",
-  "title": "Endringer i vassdragsreguleringsloven og vannfallrettighetsloven (felles konsesjonskraftpris)",
-  "ref": "Prop. 30 L (2026–2027)",
-  "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200569",
-  "dep": "Energi- og miljøkomiteen",
-  "frist": "22.12.2026",
+  "title": "Endringer i utlendingsloven (utvidet adgang til frihetsberøvelse mv. i saker som berører grunnleggende nasjonale interesser)",
+  "ref": "Prop. 29 L (2026–2027)",
+  "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200542",
+  "dep": "Kommunal- og forvaltningskomiteen",
+  "frist": "14.01.2027",
   "skriftlig": true,
   "tider": [
    {
     "sted": "skriftlig",
-    "tid": "22.12.2026"
+    "tid": "14.01.2027"
    }
   ],
-  "firstSeen": "2026-12-08"
+  "firstSeen": "2026-12-09"
  },
  {
-  "id": "sto-10006048",
-  "src": "sto",
-  "type": "Skriftlig høring",
-  "title": "Representantforslag om å sikre fremtiden til Kystruten",
-  "ref": "Dokument 8:64 S (2026–2027)",
-  "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200561",
-  "dep": "Samferdselskomiteen",
-  "frist": "05.01.2027",
-  "skriftlig": true,
-  "tider": [
-   {
-    "sted": "skriftlig",
-    "tid": "05.01.2027"
-   }
-  ],
-  "firstSeen": "2026-12-08"
- },
- {
-  "id": "sto-10006049",
-  "src": "sto",
-  "type": "Skriftlig høring",
-  "title": "Representantforslag om å gjenreise tilliten til jernbanen",
-  "ref": "Dokument 8:65 S (2026–2027)",
-  "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200562",
-  "dep": "Samferdselskomiteen",
-  "frist": "05.01.2027",
-  "skriftlig": true,
-  "tider": [
-   {
-    "sted": "skriftlig",
-    "tid": "05.01.2027"
-   }
-  ],
-  "firstSeen": "2026-12-08"
- },
- {
-  "id": "sto-10006050",
-  "src": "sto",
-  "type": "Skriftlig høring",
-  "title": "Representantforslag om å sikre pendlerparkering ved nye Moss stasjon og ved jernbanestasjoner i hele landet",
-  "ref": "Dokument 8:66 S (2026–2027)",
-  "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200564",
-  "dep": "Samferdselskomiteen",
-  "frist": "05.01.2027",
-  "skriftlig": true,
-  "tider": [
-   {
-    "sted": "skriftlig",
-    "tid": "05.01.2027"
-   }
-  ],
-  "firstSeen": "2026-12-08"
- },
- {
-  "id": "sto-10006051",
-  "src": "sto",
-  "type": "Muntlig høring",
-  "title": "Ein likestillingspolitikk i takt med tida. Likestilling for gutar og menn",
-  "ref": "Meld. St. 5 (2026–2027)",
-  "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200538",
-  "dep": "Familie- og kulturkomiteen",
-  "frist": "08.01.2027",
-  "skriftlig": false,
-  "tider": [
-   {
-    "sted": "Stortingets komitéhus, Akersgt. 18 Høringssal 1",
-    "tid": "12.01.2027"
-   }
-  ],
-  "firstSeen": "2026-12-08"
- },
- {
-  "id": "ep-20261208CHE14516",
-  "src": "ep",
-  "type": "Komitéhøring",
-  "title": "Public hearing on Homelessness and anti-poverty strategy",
-  "url": "https://www.europarl.europa.eu/committees/en/public-hearing-on-homelessness-and-anti-/product-details/20261208CHE14516",
-  "dep": "Komité HOUS",
-  "desc": "On 10 December 2026, from 09:00 to 10:30, the Special Committee on the Housing Crisis in the European Union (HOUS), jointly with the Committee on Employment and Social Affairs (EMPL), will hold a public hearing on Homelessness and anti-poverty strategy in the European Parliament in Brussels (ANTALL 4Q1).",
-  "frist": "10.12.2026",
-  "tider": [
-   {
-    "sted": "Brussel",
-    "tid": "10.12.2026 kl. 09:00"
-   }
-  ],
-  "firstSeen": "2026-12-08"
+  "id": "ec-18579",
+  "src": "ec",
+  "type": "Utkast til rettsakt",
+  "title": "European Health Data Space – common specifications for the harmonised software components of EHR systems",
+  "ref": "Ares(2026)6383199",
+  "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/18579_en",
+  "dep": "Public health",
+  "frist": "20.01.2027",
+  "firstSeen": "2026-12-09"
  }
 ]

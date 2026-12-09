@@ -1,29 +1,40 @@
 {
- "generated": "2026-12-08T18:56+01:00",
+ "generated": "2026-12-09T21:19+01:00",
  "status": {
   "reg": {
    "ok": true,
-   "updated": "2026-12-08T15:45+01:00",
+   "updated": "2026-12-09T15:45+01:00",
    "count": 60,
    "via": "mac"
   },
   "sto": {
    "ok": true,
-   "updated": "2026-12-08T18:56+01:00",
-   "count": 38
+   "updated": "2026-12-09T21:19+01:00",
+   "count": 37
   },
   "ec": {
    "ok": true,
-   "updated": "2026-12-08T18:56+01:00",
-   "count": 37
+   "updated": "2026-12-09T21:19+01:00",
+   "count": 38
   },
   "ep": {
    "ok": true,
-   "updated": "2026-12-08T18:56+01:00",
+   "updated": "2026-12-09T21:19+01:00",
    "count": 3
   }
  },
  "items": [
+  {
+   "id": "reg-3196242",
+   "src": "reg",
+   "type": "Høring",
+   "title": "Høring om ny familievernforskrift og endringer i familievernkontorloven mv.",
+   "url": "https://www.regjeringen.no/no/dokumenter/horing-om-ny-familievernforskrift-og-endringer-i-familievernkontorloven-mv/id3196242/",
+   "dep": "Barne- og familiedepartementet",
+   "desc": "Barne- og familiedepartementet sender med dette på høring forslag om ny familievernforskrift, forslag til forskrift om overgangsregler til ny barnelov, endringer i familievernkontorloven og endringer i ny barnelov.",
+   "frist": "28.02.2027",
+   "firstSeen": "2026-12-09"
+  },
   {
    "id": "reg-3196194",
    "src": "reg",
@@ -509,17 +520,6 @@
    "firstSeen": "start"
   },
   {
-   "id": "reg-3176605",
-   "src": "reg",
-   "type": "Høring",
-   "title": "Høring av forslag til endringer i energiloven og energilovforskriften om prisregulering av fjernvarme med mer",
-   "url": "https://www.regjeringen.no/no/dokumenter/horing-av-forslag-til-endringer-i-energiloven-og-energilovforskriften-om-prisregulering-av-fjernvarme-med-mer/id3176605/",
-   "dep": "Energidepartementet",
-   "desc": "Energidepartementet foreslår endringer i energiloven og energilovforskriften om prisregulering av fjernvarme med mer, se vedlagt høringsnotat",
-   "frist": "08.12.2026",
-   "firstSeen": "start"
-  },
-  {
    "id": "reg-3170886",
    "src": "reg",
    "type": "Høring",
@@ -703,42 +703,6 @@
    "firstSeen": "start"
   },
   {
-   "id": "sto-10006034",
-   "src": "sto",
-   "type": "Skriftlig høring",
-   "title": "Representantforslag om strømstøtte til næringslivet",
-   "ref": "Dokument 8:41 S (2026–2027)",
-   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200510",
-   "dep": "Energi- og miljøkomiteen",
-   "frist": "08.12.2026",
-   "skriftlig": true,
-   "tider": [
-    {
-     "sted": "skriftlig",
-     "tid": "08.12.2026"
-    }
-   ],
-   "firstSeen": "start"
-  },
-  {
-   "id": "sto-10006035",
-   "src": "sto",
-   "type": "Skriftlig høring",
-   "title": "Representantforslag om å nå og forstå Norges klimamål",
-   "ref": "Dokument 8:55 S (2026–2027)",
-   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200529",
-   "dep": "Energi- og miljøkomiteen",
-   "frist": "08.12.2026",
-   "skriftlig": true,
-   "tider": [
-    {
-     "sted": "skriftlig",
-     "tid": "08.12.2026"
-    }
-   ],
-   "firstSeen": "start"
-  },
-  {
    "id": "sto-10006036",
    "src": "sto",
    "type": "Skriftlig høring",
@@ -872,12 +836,12 @@
    "ref": "Dokument 8:58 S (2026–2027)",
    "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200531",
    "dep": "Helse- og omsorgskomiteen",
-   "frist": "01.01.2027",
+   "frist": "07.01.2027",
    "skriftlig": true,
    "tider": [
     {
      "sted": "skriftlig",
-     "tid": "01.01.2027"
+     "tid": "07.01.2027"
     }
    ],
    "firstSeen": "2026-12-02"
@@ -890,12 +854,12 @@
    "ref": "Dokument 8:63 S (2026–2027)",
    "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200556",
    "dep": "Helse- og omsorgskomiteen",
-   "frist": "01.01.2027",
+   "frist": "07.01.2027",
    "skriftlig": true,
    "tider": [
     {
      "sted": "skriftlig",
-     "tid": "01.01.2027"
+     "tid": "07.01.2027"
     }
    ],
    "firstSeen": "2026-12-02"
@@ -991,6 +955,24 @@
    "firstSeen": "2026-12-08"
   },
   {
+   "id": "sto-10006052",
+   "src": "sto",
+   "type": "Skriftlig høring",
+   "title": "Endringer i utlendingsloven (utvidet adgang til frihetsberøvelse mv. i saker som berører grunnleggende nasjonale interesser)",
+   "ref": "Prop. 29 L (2026–2027)",
+   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200542",
+   "dep": "Kommunal- og forvaltningskomiteen",
+   "frist": "14.01.2027",
+   "skriftlig": true,
+   "tider": [
+    {
+     "sted": "skriftlig",
+     "tid": "14.01.2027"
+    }
+   ],
+   "firstSeen": "2026-12-09"
+  },
+  {
    "id": "sto-10005877",
    "src": "sto",
    "type": "Muntlig høring",
@@ -1011,6 +993,17 @@
     }
    ],
    "firstSeen": "start"
+  },
+  {
+   "id": "ec-18579",
+   "src": "ec",
+   "type": "Utkast til rettsakt",
+   "title": "European Health Data Space – common specifications for the harmonised software components of EHR systems",
+   "ref": "Ares(2026)6383199",
+   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/18579_en",
+   "dep": "Public health",
+   "frist": "20.01.2027",
+   "firstSeen": "2026-12-09"
   },
   {
    "id": "ec-17992",
@@ -1218,7 +1211,7 @@
    "ref": "Ares(2022)5375434",
    "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/13535_en",
    "dep": "Consumers",
-   "frist": "02.02.2027",
+   "frist": "03.02.2027",
    "firstSeen": "start"
   },
   {
@@ -1394,7 +1387,7 @@
    "ref": "Ares(2025)576265",
    "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14511_en",
    "dep": "Single market",
-   "frist": "02.02.2027",
+   "frist": "03.02.2027",
    "firstSeen": "start"
   },
   {
