@@ -1,6 +1,16 @@
 {
- "generated": "2026-12-09T06:47+01:00",
+ "generated": "2026-12-09T11:45+01:00",
  "items": [
+  {
+   "id": "reg-3196242",
+   "src": "reg",
+   "type": "Høring",
+   "title": "Høring om ny familievernforskrift og endringer i familievernkontorloven mv.",
+   "url": "https://www.regjeringen.no/no/dokumenter/horing-om-ny-familievernforskrift-og-endringer-i-familievernkontorloven-mv/id3196242/",
+   "dep": "Barne- og familiedepartementet",
+   "desc": "Barne- og familiedepartementet sender med dette på høring forslag om ny familievernforskrift, forslag til forskrift om overgangsregler til ny barnelov, endringer i familievernkontorloven og endringer i ny barnelov.",
+   "frist": "28.02.2027"
+  },
   {
    "id": "reg-3196194",
    "src": "reg",
