@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-09T21:19+01:00",
+ "generated": "2026-12-10T23:13+01:00",
  "status": {
   "reg": {
    "ok": true,
-   "updated": "2026-12-09T15:45+01:00",
+   "updated": "2026-12-10T06:54+01:00",
    "count": 60,
    "via": "mac"
   },
   "sto": {
    "ok": true,
-   "updated": "2026-12-09T21:19+01:00",
-   "count": 37
+   "updated": "2026-12-10T23:13+01:00",
+   "count": 39
   },
   "ec": {
    "ok": true,
-   "updated": "2026-12-09T21:19+01:00",
-   "count": 38
+   "updated": "2026-12-10T23:13+01:00",
+   "count": 37
   },
   "ep": {
    "ok": true,
-   "updated": "2026-12-09T21:19+01:00",
+   "updated": "2026-12-10T23:13+01:00",
    "count": 3
   }
  },
@@ -973,6 +973,42 @@
    "firstSeen": "2026-12-09"
   },
   {
+   "id": "sto-10006053",
+   "src": "sto",
+   "type": "Muntlig høring",
+   "title": "Representantforslag om å bekjempe vold og trusler i norsk skole",
+   "ref": "Dokument 8:56 S (2026–2027)",
+   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200528",
+   "dep": "Utdannings- og forskningskomiteen",
+   "frist": "17.12.2026",
+   "skriftlig": false,
+   "tider": [
+    {
+     "sted": "Stortingets komitéhus, Akersgt. 18 Høringssal 1",
+     "tid": "05.01.2027"
+    }
+   ],
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "sto-10006054",
+   "src": "sto",
+   "type": "Skriftlig høring",
+   "title": "Representantforslag om å bekjempe vold og trusler i norsk skole",
+   "ref": "Dokument 8:56 S (2026–2027)",
+   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200528",
+   "dep": "Utdannings- og forskningskomiteen",
+   "frist": "12.01.2027",
+   "skriftlig": true,
+   "tider": [
+    {
+     "sted": "skriftlig",
+     "tid": "12.01.2027"
+    }
+   ],
+   "firstSeen": "2026-12-10"
+  },
+  {
    "id": "sto-10005877",
    "src": "sto",
    "type": "Muntlig høring",
@@ -993,6 +1029,28 @@
     }
    ],
    "firstSeen": "start"
+  },
+  {
+   "id": "ec-20097",
+   "src": "ec",
+   "type": "Innspill til initiativ",
+   "title": "Digitalisation of asylum and reception case management systems",
+   "ref": "Ares(2026)11465874",
+   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/20097_en",
+   "dep": "Migration and asylum, Home affairs",
+   "frist": "07.01.2027",
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "ec-16918",
+   "src": "ec",
+   "type": "Utkast til rettsakt",
+   "title": "Update and transposition into EU law of international rules (OIV) on oenological practice and developments in the sector",
+   "ref": "Ares(2026)1605312",
+   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/16918_en",
+   "dep": "Agriculture and rural development",
+   "frist": "07.01.2027",
+   "firstSeen": "2026-12-10"
   },
   {
    "id": "ec-18579",
@@ -1211,7 +1269,7 @@
    "ref": "Ares(2022)5375434",
    "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/13535_en",
    "dep": "Consumers",
-   "frist": "03.02.2027",
+   "frist": "04.02.2027",
    "firstSeen": "start"
   },
   {
@@ -1248,28 +1306,6 @@
    "firstSeen": "start"
   },
   {
-   "id": "ec-19295",
-   "src": "ec",
-   "type": "Utkast til rettsakt",
-   "title": "Revision of olive oil conformity checks",
-   "ref": "Ares(2026)8740131",
-   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19295_en",
-   "dep": "Agriculture and rural development",
-   "frist": "09.12.2026",
-   "firstSeen": "start"
-  },
-  {
-   "id": "ec-19294",
-   "src": "ec",
-   "type": "Utkast til rettsakt",
-   "title": "Revision of olive oil marketing standards",
-   "ref": "Ares(2026)8740112",
-   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19294_en",
-   "dep": "Agriculture and rural development",
-   "frist": "09.12.2026",
-   "firstSeen": "start"
-  },
-  {
    "id": "ec-14770",
    "src": "ec",
    "type": "Kommisjonens forslag",
@@ -1278,17 +1314,6 @@
    "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14770_en",
    "dep": "Climate action",
    "frist": "25.01.2027",
-   "firstSeen": "start"
-  },
-  {
-   "id": "ec-19419",
-   "src": "ec",
-   "type": "Innspill til initiativ",
-   "title": "Digital Services Act - Advertising Repository Guidelines ",
-   "ref": "Ares(2026)9303193",
-   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19419_en",
-   "dep": "Digital economy and society",
-   "frist": "09.12.2026",
    "firstSeen": "start"
   },
   {
@@ -1387,7 +1412,7 @@
    "ref": "Ares(2025)576265",
    "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14511_en",
    "dep": "Single market",
-   "frist": "03.02.2027",
+   "frist": "04.02.2027",
    "firstSeen": "start"
   },
   {

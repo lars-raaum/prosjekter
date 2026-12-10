@@ -1,42 +1,60 @@
 [
  {
-  "id": "reg-3196242",
-  "src": "reg",
-  "type": "Høring",
-  "title": "Høring om ny familievernforskrift og endringer i familievernkontorloven mv.",
-  "url": "https://www.regjeringen.no/no/dokumenter/horing-om-ny-familievernforskrift-og-endringer-i-familievernkontorloven-mv/id3196242/",
-  "dep": "Barne- og familiedepartementet",
-  "desc": "Barne- og familiedepartementet sender med dette på høring forslag om ny familievernforskrift, forslag til forskrift om overgangsregler til ny barnelov, endringer i familievernkontorloven og endringer i ny barnelov.",
-  "frist": "28.02.2027",
-  "firstSeen": "2026-12-09"
+  "id": "sto-10006053",
+  "src": "sto",
+  "type": "Muntlig høring",
+  "title": "Representantforslag om å bekjempe vold og trusler i norsk skole",
+  "ref": "Dokument 8:56 S (2026–2027)",
+  "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200528",
+  "dep": "Utdannings- og forskningskomiteen",
+  "frist": "17.12.2026",
+  "skriftlig": false,
+  "tider": [
+   {
+    "sted": "Stortingets komitéhus, Akersgt. 18 Høringssal 1",
+    "tid": "05.01.2027"
+   }
+  ],
+  "firstSeen": "2026-12-10"
  },
  {
-  "id": "sto-10006052",
+  "id": "sto-10006054",
   "src": "sto",
   "type": "Skriftlig høring",
-  "title": "Endringer i utlendingsloven (utvidet adgang til frihetsberøvelse mv. i saker som berører grunnleggende nasjonale interesser)",
-  "ref": "Prop. 29 L (2026–2027)",
-  "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200542",
-  "dep": "Kommunal- og forvaltningskomiteen",
-  "frist": "14.01.2027",
+  "title": "Representantforslag om å bekjempe vold og trusler i norsk skole",
+  "ref": "Dokument 8:56 S (2026–2027)",
+  "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200528",
+  "dep": "Utdannings- og forskningskomiteen",
+  "frist": "12.01.2027",
   "skriftlig": true,
   "tider": [
    {
     "sted": "skriftlig",
-    "tid": "14.01.2027"
+    "tid": "12.01.2027"
    }
   ],
-  "firstSeen": "2026-12-09"
+  "firstSeen": "2026-12-10"
  },
  {
-  "id": "ec-18579",
+  "id": "ec-20097",
+  "src": "ec",
+  "type": "Innspill til initiativ",
+  "title": "Digitalisation of asylum and reception case management systems",
+  "ref": "Ares(2026)11465874",
+  "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/20097_en",
+  "dep": "Migration and asylum, Home affairs",
+  "frist": "07.01.2027",
+  "firstSeen": "2026-12-10"
+ },
+ {
+  "id": "ec-16918",
   "src": "ec",
   "type": "Utkast til rettsakt",
-  "title": "European Health Data Space – common specifications for the harmonised software components of EHR systems",
-  "ref": "Ares(2026)6383199",
-  "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/18579_en",
-  "dep": "Public health",
-  "frist": "20.01.2027",
-  "firstSeen": "2026-12-09"
+  "title": "Update and transposition into EU law of international rules (OIV) on oenological practice and developments in the sector",
+  "ref": "Ares(2026)1605312",
+  "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/16918_en",
+  "dep": "Agriculture and rural development",
+  "frist": "07.01.2027",
+  "firstSeen": "2026-12-10"
  }
 ]
