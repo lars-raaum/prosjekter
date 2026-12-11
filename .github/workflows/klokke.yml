@@ -1,0 +1,29 @@
+name: klokke
+
+# Startes av cron-job.org hver hele og halve time, fordi GitHubs egen planlegger
+# forsinker kjøringer med opptil et døgn. Hvilke jobber som startes når, står i
+# felles/klokke.py (norsk tid).
+on:
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: klokke
+  cancel-in-progress: false
+
+jobs:
+  tikk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: felles
+      - name: Start jobbene for denne halvtimen
+        run: python3 felles/klokke.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}

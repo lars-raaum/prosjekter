@@ -1,13 +1,9 @@
 name: cabin-checkers
 
 on:
-  schedule:
-    # UTC. Om vinteren er Oslo UTC+1, om sommeren UTC+2.
-    - cron: '0 5 * * 0,1,3,4,5,6'  # Lågøya, alle datoer (06/07 Oslo)
-    - cron: '0 5 * * 2'            # Lågøya, avbestillingsvindu tirsdag morgen
-    - cron: '0 11 * * 2'           # Lågøya, avbestillingsvindu tirsdag midt på dagen
-    - cron: '0 4 * * 0,2'          # DNT søndag og tirsdag morgen (05/06 Oslo)
-    - cron: '0 12 * * 2'           # DNT tirsdag ettermiddag
+  # Startes av klokke.yml (som cron-job.org starter) til faste tider norsk tid.
+  # Tidene står i felles/klokke.py. GitHubs egen planlegger brukes ikke, fordi den
+  # forsinker kjøringer med mange timer og ville gitt samme e-post flere ganger.
   workflow_dispatch:
     inputs:
       site:
@@ -43,16 +39,10 @@ jobs:
         id: pick
         working-directory: .
         run: |
-          case "${{ github.event.schedule }}" in
-            '0 5 * * 0,1,3,4,5,6') echo "args=lagoya" >> $GITHUB_OUTPUT ;;
-            '0 5 * * 2'|'0 11 * * 2') echo "args=lagoya --cancellation-window" >> $GITHUB_OUTPUT ;;
-            '0 4 * * 0,2'|'0 12 * * 2') echo "args=dnt" >> $GITHUB_OUTPUT ;;
-            *)
-              a="${{ inputs.site }}"
-              [ "${{ inputs.cancellation_window }}" = "true" ] && a="$a --cancellation-window"
-              [ "${{ inputs.dry_run }}" = "true" ] && a="$a --dry-run"
-              echo "args=$a" >> $GITHUB_OUTPUT ;;
-          esac
+          a="${{ inputs.site }}"
+          [ "${{ inputs.cancellation_window }}" = "true" ] && a="$a --cancellation-window"
+          [ "${{ inputs.dry_run }}" = "true" ] && a="$a --dry-run"
+          echo "args=$a" >> $GITHUB_OUTPUT
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:

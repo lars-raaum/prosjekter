@@ -1,16 +1,29 @@
 name: weather-bot
 
 on:
+  # Startes kl. 07.00 norsk tid av klokke.yml (som cron-job.org starter).
+  # GitHubs egen planlegger er bare reserve: den forsinker ofte kjøringer med
+  # mange timer, så sperren under hindrer både dobbel og altfor sen utsending.
   schedule:
-    # GitHub bruker UTC: 05:00 UTC = 06:00 vinter / 07:00 sommer i Oslo.
-    # Kjøringer kan bli forsinket 5–30 minutter.
-    - cron: '0 5 * * *'
+    - cron: '7 6 * * *'
   workflow_dispatch:
     inputs:
       dry_run:
         description: 'Ikke send e-post, bare test'
         type: boolean
         default: false
+      kilde:
+        description: 'Hvem startet jobben (klokke = automatisk, manuell = send uansett)'
+        type: choice
+        options: [manuell, klokke]
+        default: manuell
+
+permissions:
+  contents: write
+
+concurrency:
+  group: weather-bot
+  cancel-in-progress: false
 
 jobs:
   run:
@@ -21,13 +34,39 @@ jobs:
         working-directory: weather-bot
     steps:
       - uses: actions/checkout@v4
+
+      - name: Sperre (én gang per dag, ikke etter kl. 10)
+        id: sperre
+        env:
+          KILDE: ${{ github.event_name == 'schedule' && 'github-plan' || inputs.kilde }}
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          I_DAG=$(TZ=Europe/Oslo date +%F)
+          TIME=$(TZ=Europe/Oslo date +%-H)
+          SIST=$(cat state/sist-sendt.txt 2>/dev/null || true)
+          echo "Kilde: $KILDE, i dag: $I_DAG, kl. $TIME, sist sendt: ${SIST:-aldri}"
+          if [ "$KILDE" = "manuell" ] || [ "$DRY_RUN" = "true" ]; then
+            echo "kjor=true" >> "$GITHUB_OUTPUT"
+          elif [ "$SIST" = "$I_DAG" ]; then
+            echo "Allerede sendt i dag – hopper over."
+            echo "kjor=false" >> "$GITHUB_OUTPUT"
+          elif [ "$TIME" -ge 10 ]; then
+            echo "For sent for et morgenvarsel – hopper over."
+            echo "kjor=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "kjor=true" >> "$GITHUB_OUTPUT"
+          fi
+
       - uses: actions/setup-node@v4
+        if: steps.sperre.outputs.kjor == 'true'
         with:
           node-version: 22
           cache: npm
           cache-dependency-path: weather-bot/package-lock.json
       - run: npm ci
+        if: steps.sperre.outputs.kjor == 'true'
       - run: node index.js ${{ inputs.dry_run && '--dry-run' || '' }}
+        if: steps.sperre.outputs.kjor == 'true'
         env:
           MAILJET_API_KEY: ${{ secrets.MAILJET_API_KEY }}
           MAILJET_API_SECRET: ${{ secrets.MAILJET_API_SECRET }}
@@ -38,3 +77,16 @@ jobs:
           LATITUDE: '59.91'
           LONGITUDE: '10.75'
           TIMEZONE: Europe/Oslo
+
+      - name: Lagre at varselet er sendt
+        if: steps.sperre.outputs.kjor == 'true' && inputs.dry_run != true
+        run: |
+          mkdir -p state
+          TZ=Europe/Oslo date +%F > state/sist-sendt.txt
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state/sist-sendt.txt
+          git diff --cached --quiet && exit 0
+          git commit -m "weather-bot: sendt $(TZ=Europe/Oslo date +%F)"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
+          exit 1
