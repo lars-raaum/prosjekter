@@ -1,6 +1,16 @@
 {
- "generated": "2026-12-10T06:54+01:00",
+ "generated": "2026-12-11T06:45+01:00",
  "items": [
+  {
+   "id": "reg-3196573",
+   "src": "reg",
+   "type": "Høring",
+   "title": "Høring – forslag til endringer i straffeprosessloven og straffeloven mv. (styrking av avdøde barns rettssikkerhet)",
+   "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endringer-i-straffeprosessloven-og-straffeloven-mv.-styrking-av-avdode-barns-rettssikkerhet/id3196573/",
+   "dep": "Justis- og beredskapsdepartementet",
+   "desc": "Justis- og beredskapsdepartementet sender på høring forslag til endringer i straffeprosessloven og straffeloven mv. Formålet med endringene er å styrke avdøde barns rettssikkerhet",
+   "frist": "10.03.2027"
+  },
   {
    "id": "reg-3196242",
    "src": "reg",
@@ -332,26 +342,6 @@
    "frist": "11.12.2026"
   },
   {
-   "id": "reg-3186497",
-   "src": "reg",
-   "type": "Høring",
-   "title": "Høring - fire EU-forordninger som utfyller og endrer lov om infrastruktur for alternativt drivstoff (AFIR)",
-   "url": "https://www.regjeringen.no/no/dokumenter/horing-fire-eu-forordninger-som-utfyller-og-endrer-lov-om-infrastruktur-for-alternativt-drivstoff-afir/id3186497/",
-   "dep": "Samferdselsdepartementet",
-   "desc": "Samferdselsdepartementet sender med dette på høring forslag til ny forskrift for gjennomføring av fire forordninger med utfyllende bestemmelser til lov om infrastruktur for alternativt drivstoff (AFIR).",
-   "frist": "10.12.2026"
-  },
-  {
-   "id": "reg-3183537",
-   "src": "reg",
-   "type": "Høring",
-   "title": "Høyring - forslag om endring i forskrift om opptak til høgare utdanning - ny omrekningstabell for International Baccalaureate",
-   "url": "https://www.regjeringen.no/no/dokumenter/holring-om/id3183537/",
-   "dep": "Kunnskapsdepartementet",
-   "desc": "Kunnskapsdepartementet sender med dette ut ei høyring med forslag til endringar i vedlegg II i opptaksforskrifta. Departementet foreslår å innføre ein ny omrekningstabell for International Baccalaureate frå og med opptak til studieåret 2030-2031.",
-   "frist": "10.12.2026"
-  },
-  {
    "id": "reg-3184403",
    "src": "reg",
    "type": "Høring",
@@ -590,16 +580,6 @@
    "dep": "Samferdselsdepartementet",
    "desc": "Samferdselsdepartementet sender i dag en transportfaglig utredning om FOT-rutene i Nord-Norge ut på høring. Utredningen inneholder blant annet vurderinger om ruteføring, kapasitet, frekvens, korrespondanser og andre krav til flytilbudet. Sammen med",
    "frist": "15.12.2026"
-  },
-  {
-   "id": "reg-3172299",
-   "src": "reg",
-   "type": "Høring",
-   "title": "Høring -  Kartleggingssystem for selvmord - forslag til lov- og forskriftsendringer",
-   "url": "https://www.regjeringen.no/no/dokumenter/horing-kartleggingssystem-for-selvmord-forslag-til-lov-og-forskriftsendringer/id3172299/",
-   "dep": "Helse- og omsorgsdepartementet",
-   "desc": "Helse- og omsorgsdepartementet sender på høring forslag til lov- og forskriftsendringer for å få en varig hjemmel for det nasjonale kartleggingssystemet for selvmord i psykisk helsevern og tverrfaglig spesialisert rusbehandling.",
-   "frist": "10.12.2026"
   }
  ]
 }
