@@ -5,9 +5,9 @@ on:
   push:
     branches: [main]
     paths: ['nou-podcast/inbox/**']
-  # Plukker opp NOU-er som ventet (maks én per kjøring)
-  schedule:
-    - cron: '30 6 * * *'
+  # Plukker opp NOU-er som ventet (maks én per kjøring) kl. 07.30 hver dag.
+  # Startes av klokke.yml (felles/klokke.py), ikke GitHubs planlegger, som
+  # forsinker kjøringer med mange timer.
   workflow_dispatch:
     inputs:
       dry_run:

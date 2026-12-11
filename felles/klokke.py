@@ -33,6 +33,8 @@ PLAN = [
     (["tir"], "12:30", "cabin-checkers.yml", {"site": "lagoya", "cancellation_window": "true"}),
     # Morgenvarsel etter hyttesjekkene, så det får med ferske resultater
     (ALLE, "07:00", "weather-bot.yml", {"kilde": "klokke"}),
+    # NOU-podcast: plukker opp ventende NOU-er (maks én per kjøring)
+    (ALLE, "07:30", "nou-podcast.yml", {}),
     # Muntlig spørretime: hver halvtime onsdag ettermiddag (jobben sender bare én gang)
     *[(["ons"], f"{t:02d}:{m:02d}", "sporretime-oppsummering.yml", {})
       for t in range(11, 20) for m in (0, 30)],
