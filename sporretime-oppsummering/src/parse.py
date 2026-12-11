@@ -27,8 +27,7 @@ REGJ_RE = re.compile(r"^(?P<tittel>Statsråd|Statsminister)\s+(?P<navn>.+)$")
 # Presidentens avslutning av spørretimen (bokmål og nynorsk)
 AVSLUTNING_RE = re.compile(
     r"(ikk(?:j)?e\s+(?:meir|mer)\s+taletid)"
-    r"|(sp(?:ø|ø)r(?:re|je)time[n]?\s+(?:er\s+)?(?:omme|slutt|avslutt\w*|ferdig))"
-    r"|((?:munnlege|muntlige)\s+sp(?:ø)r(?:re|je)timen\s+er\s+(?:omme|slutt|avslutt\w*|ferdig))",
+    r"|(sp(?:ø|ø)r(?:re|je)time[n]?\s+(?:er\s+)?(?:n(?:å|o)\s+)?(?:omme|slutt|over|avslutt\w*|ferdig))",
     re.I,
 )
 

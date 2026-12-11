@@ -85,3 +85,25 @@ def test_html_tegnsett():
     h = til_html("Spørsmål om æ, ø og å")
     assert '<meta charset="utf-8">' in h
     assert "æ, ø og å" in h
+
+
+@pytest.mark.parametrize("tekst", [
+    "Det er ikkje meir taletid igjen i den munnlege spørjetimen, så den munnlege spørjetimen er dessverre omme.",
+    "Med det er den muntlige spørretimen omme.",
+    "Den muntlige spørretimen er nå over.",
+])
+def test_avslutning_gjenkjennes(tekst):
+    from src.parse import AVSLUTNING_RE
+    assert AVSLUTNING_RE.search(tekst)
+
+
+def test_avslutning_ikke_ved_overgang():
+    from src.parse import AVSLUTNING_RE
+    assert not AVSLUTNING_RE.search("Vi går videre til neste hovedspørsmål.")
+
+
+def test_datoer_å_sjekke():
+    from datetime import date
+    from src.main import datoer_å_sjekke
+    d = datoer_å_sjekke(date(2026, 12, 10))
+    assert d[0] == date(2026, 12, 4) and d[-1] == date(2026, 12, 10) and len(d) == 7

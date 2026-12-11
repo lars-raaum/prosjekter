@@ -1,7 +1,7 @@
 """Én kjøring: sjekk kalender → hent referat → oppsummer → send → lagre status.
 
 Bruk:
-  python -m src.main                     # i dag (Oslo-tid), slik cron kjører
+  python -m src.main                     # i dag og de 6 foregående dagene (Oslo-tid), slik cron kjører
   python -m src.main --dato 2026-11-25   # en bestemt dato (ignorerer tidsvinduet)
   python -m src.main --dato 2026-11-25 --tving   # send selv om den allerede er sendt
   python -m src.main --dato 2026-11-25 --tørrkjøring  # skriv mailen til fil, ikke send
@@ -12,7 +12,7 @@ import argparse
 import json
 import sys
 import traceback
-from datetime import date, datetime, time
+from datetime import date, datetime, time, timedelta
 from pathlib import Path
 
 from . import epost
@@ -26,6 +26,7 @@ FEIL = ROT / "state" / "feil"
 DATA = ROT / "state" / "data"
 KONTROLL = ROT / "state" / "kontroll"
 FRIST = time(18, 0)
+TILBAKE_DAGER = 6  # GitHub forsinker og hopper over planlagte kjøringer, så vi tar igjen det som mangler
 
 
 def _skriv(sti: Path, innhold: dict) -> None:
@@ -50,7 +51,7 @@ def kjør(dato: date, nå: datetime, tving: bool, tørr: bool, cron: bool) -> in
     print(f"Komplett: {h.komplett} ({h.grunn})")
 
     if not h.komplett:
-        if cron and nå.time() >= FRIST and not (FORSINKET / f"{nøkkel}.json").exists():
+        if cron and dato == nå.date() and nå.time() >= FRIST and not (FORSINKET / f"{nøkkel}.json").exists():
             tekst = (f"Referatet fra den muntlige spørretimen {dato.strftime('%d.%m')} var ikke ferdig "
                      f"klokken {FRIST.strftime('%H.%M')} ({h.grunn}).\n\nJobben prøver igjen neste gang "
                      f"den kjører. Referatet: {url}")
@@ -83,6 +84,8 @@ def kjør(dato: date, nå: datetime, tving: bool, tørr: bool, cron: bool) -> in
         print(f"Tørrkjøring: skrev utkast.md og utkast.html ({o.emne})")
         return 0
 
+    if cron and dato < nå.date():
+        o.emne += " (forsinket utsending)"
     epost.send(o.emne, o.markdown)
     _skriv(SENDT / f"{nøkkel}.json", {
         "tid": datetime.now(OSLO).isoformat(), "emne": o.emne, "moteid": md.moteid,
@@ -90,6 +93,28 @@ def kjør(dato: date, nå: datetime, tving: bool, tørr: bool, cron: bool) -> in
     })
     print(f"Sendt: {o.emne}")
     return 0
+
+
+def _kjør_trygt(dato: date, nå: datetime, tving: bool, tørr: bool, cron: bool) -> int:
+    try:
+        return kjør(dato, nå, tving, tørr, cron)
+    except Exception as e:  # noqa: BLE001 — feil skal gi mail, ikke stillhet
+        spor = traceback.format_exc()
+        print(spor, file=sys.stderr)
+        nøkkel = dato.isoformat()
+        if not tørr and not (FEIL / f"{nøkkel}.json").exists():
+            try:
+                epost.send(f"Spørretimen {dato.strftime('%d.%m')}: feil i jobben",
+                           f"Jobben feilet:\n\n```\n{spor[-3000:]}\n```")
+                _skriv(FEIL / f"{nøkkel}.json", {"tid": nå.isoformat(), "feil": repr(e)})
+            except Exception:  # noqa: BLE001
+                traceback.print_exc()
+        return 1
+
+
+def datoer_å_sjekke(i_dag: date) -> list:
+    """Eldste først, så en etterslept spørretime sendes før dagens."""
+    return [i_dag - timedelta(days=k) for k in range(TILBAKE_DAGER, -1, -1)]
 
 
 def main() -> int:
@@ -101,22 +126,12 @@ def main() -> int:
     a = p.parse_args()
 
     nå = datetime.now(OSLO)
-    dato = a.dato or nå.date()
-    cron = a.dato is None
-    try:
-        return kjør(dato, nå, a.tving, a.tørr, cron)
-    except Exception as e:  # noqa: BLE001 — feil skal gi mail, ikke stillhet
-        spor = traceback.format_exc()
-        print(spor, file=sys.stderr)
-        nøkkel = dato.isoformat()
-        if not a.tørr and not (FEIL / f"{nøkkel}.json").exists():
-            try:
-                epost.send(f"Spørretimen {dato.strftime('%d.%m')}: feil i jobben",
-                           f"Jobben feilet:\n\n```\n{spor[-3000:]}\n```")
-                _skriv(FEIL / f"{nøkkel}.json", {"tid": nå.isoformat(), "feil": repr(e)})
-            except Exception:  # noqa: BLE001
-                traceback.print_exc()
-        return 1
+    if a.dato:
+        return _kjør_trygt(a.dato, nå, a.tving, a.tørr, cron=False)
+    status = 0
+    for d in datoer_å_sjekke(nå.date()):
+        status |= _kjør_trygt(d, nå, False, a.tørr, cron=True)
+    return status
 
 
 if __name__ == "__main__":

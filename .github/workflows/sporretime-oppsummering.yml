@@ -2,9 +2,11 @@ name: sporretime-oppsummering
 
 on:
   schedule:
-    # UTC. Onsdager hvert 10. minutt 09–17 UTC (ca. 11–18.50 Oslo, sommer og vinter).
-    # Jobben avslutter med en gang hvis det ikke er muntlig spørretime eller mailen er sendt.
-    - cron: '*/10 9-17 * * 3'
+    # UTC. GitHub hopper over og forsinker mange planlagte kjøringer (særlig på hele og halve
+    # timer), så hver kjøring tar igjen spørretimer fra de siste 7 dagene som ikke er sendt.
+    # Onsdager to ganger i timen 10–17 UTC, ellers tre ganger daglig som sikkerhetsnett.
+    - cron: '13,43 10-17 * * 3'
+    - cron: '37 6,12,19 * * *'
   workflow_dispatch:
     inputs:
       dato:
