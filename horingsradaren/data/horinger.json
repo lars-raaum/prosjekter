@@ -1,29 +1,40 @@
 {
- "generated": "2026-12-10T23:13+01:00",
+ "generated": "2026-12-12T00:05+01:00",
  "status": {
   "reg": {
    "ok": true,
-   "updated": "2026-12-10T06:54+01:00",
-   "count": 60,
+   "updated": "2026-12-11T15:46+01:00",
+   "count": 58,
    "via": "mac"
   },
   "sto": {
    "ok": true,
-   "updated": "2026-12-10T23:13+01:00",
+   "updated": "2026-12-12T00:05+01:00",
    "count": 39
   },
   "ec": {
    "ok": true,
-   "updated": "2026-12-10T23:13+01:00",
-   "count": 37
+   "updated": "2026-12-12T00:05+01:00",
+   "count": 32
   },
   "ep": {
    "ok": true,
-   "updated": "2026-12-10T23:13+01:00",
-   "count": 3
+   "updated": "2026-12-12T00:05+01:00",
+   "count": 0
   }
  },
  "items": [
+  {
+   "id": "reg-3196573",
+   "src": "reg",
+   "type": "Høring",
+   "title": "Høring – forslag til endringer i straffeprosessloven og straffeloven mv. (styrking av avdøde barns rettssikkerhet)",
+   "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endringer-i-straffeprosessloven-og-straffeloven-mv.-styrking-av-avdode-barns-rettssikkerhet/id3196573/",
+   "dep": "Justis- og beredskapsdepartementet",
+   "desc": "Justis- og beredskapsdepartementet sender på høring forslag til endringer i straffeprosessloven og straffeloven mv. Formålet med endringene er å styrke avdøde barns rettssikkerhet",
+   "frist": "10.03.2027",
+   "firstSeen": "2026-12-12"
+  },
   {
    "id": "reg-3196242",
    "src": "reg",
@@ -366,50 +377,6 @@
    "firstSeen": "start"
   },
   {
-   "id": "reg-3179022",
-   "src": "reg",
-   "type": "Høring",
-   "title": "Høring av forlengelse av midlertidig ordning for bruk av flaskehalsinntekter",
-   "url": "https://www.regjeringen.no/no/dokumenter/ny-side/id3179022/",
-   "dep": "Energidepartementet",
-   "desc": "Energidepartementet sender på høring et forslag om å forlenge midlertidig forskrift 27. oktober 2022 nr. 1806 om bruk av flaskehalsinntekter.",
-   "frist": "11.12.2026",
-   "firstSeen": "start"
-  },
-  {
-   "id": "reg-3181463",
-   "src": "reg",
-   "type": "Høring",
-   "title": "Høring - EUs KI-omnibus",
-   "url": "https://www.regjeringen.no/no/dokumenter/horing-eus-ki-omnibus/id3181463/",
-   "dep": "Digitaliserings- og forvaltningsdepartementet",
-   "desc": "Digitaliserings- og forvaltningsdepartementet (DFD) sender med dette den digitale omnibusen om KI (forordning (EU) 2026/1744) på nasjonal høring.",
-   "frist": "11.12.2026",
-   "firstSeen": "start"
-  },
-  {
-   "id": "reg-3186497",
-   "src": "reg",
-   "type": "Høring",
-   "title": "Høring - fire EU-forordninger som utfyller og endrer lov om infrastruktur for alternativt drivstoff (AFIR)",
-   "url": "https://www.regjeringen.no/no/dokumenter/horing-fire-eu-forordninger-som-utfyller-og-endrer-lov-om-infrastruktur-for-alternativt-drivstoff-afir/id3186497/",
-   "dep": "Samferdselsdepartementet",
-   "desc": "Samferdselsdepartementet sender med dette på høring forslag til ny forskrift for gjennomføring av fire forordninger med utfyllende bestemmelser til lov om infrastruktur for alternativt drivstoff (AFIR).",
-   "frist": "10.12.2026",
-   "firstSeen": "start"
-  },
-  {
-   "id": "reg-3183537",
-   "src": "reg",
-   "type": "Høring",
-   "title": "Høyring - forslag om endring i forskrift om opptak til høgare utdanning - ny omrekningstabell for International Baccalaureate",
-   "url": "https://www.regjeringen.no/no/dokumenter/holring-om/id3183537/",
-   "dep": "Kunnskapsdepartementet",
-   "desc": "Kunnskapsdepartementet sender med dette ut ei høyring med forslag til endringar i vedlegg II i opptaksforskrifta. Departementet foreslår å innføre ein ny omrekningstabell for International Baccalaureate frå og med opptak til studieåret 2030-2031.",
-   "frist": "10.12.2026",
-   "firstSeen": "start"
-  },
-  {
    "id": "reg-3184403",
    "src": "reg",
    "type": "Høring",
@@ -652,17 +619,6 @@
    "firstSeen": "start"
   },
   {
-   "id": "reg-3173109",
-   "src": "reg",
-   "type": "Høring",
-   "title": "Høring - Forslag om endringer i vilkårene for utvidet barnetrygd – fjerning av muligheten for dobbelt mottak",
-   "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-om-endringer-i-vilkarene-for-utvidet-barnetrygd-fjerning-av-muligheten-for-dobbelt-mottak/id3173109/",
-   "dep": "Barne- og familiedepartementet",
-   "desc": "Barne- og familiedepartementet sender med dette på høring forslag til endringer i barnetrygdlovens vilkår for mottak av utvidet barnetrygd.",
-   "frist": "11.12.2026",
-   "firstSeen": "start"
-  },
-  {
    "id": "reg-3172071",
    "src": "reg",
    "type": "Høring",
@@ -671,17 +627,6 @@
    "dep": "Samferdselsdepartementet",
    "desc": "Samferdselsdepartementet sender i dag en transportfaglig utredning om FOT-rutene i Nord-Norge ut på høring. Utredningen inneholder blant annet vurderinger om ruteføring, kapasitet, frekvens, korrespondanser og andre krav til flytilbudet. Sammen med",
    "frist": "15.12.2026",
-   "firstSeen": "start"
-  },
-  {
-   "id": "reg-3172299",
-   "src": "reg",
-   "type": "Høring",
-   "title": "Høring -  Kartleggingssystem for selvmord - forslag til lov- og forskriftsendringer",
-   "url": "https://www.regjeringen.no/no/dokumenter/horing-kartleggingssystem-for-selvmord-forslag-til-lov-og-forskriftsendringer/id3172299/",
-   "dep": "Helse- og omsorgsdepartementet",
-   "desc": "Helse- og omsorgsdepartementet sender på høring forslag til lov- og forskriftsendringer for å få en varig hjemmel for det nasjonale kartleggingssystemet for selvmord i psykisk helsevern og tverrfaglig spesialisert rusbehandling.",
-   "frist": "10.12.2026",
    "firstSeen": "start"
   },
   {
@@ -984,7 +929,7 @@
    "skriftlig": false,
    "tider": [
     {
-     "sted": "Stortingets komitéhus, Akersgt. 18 Høringssal 1",
+     "sted": "Stortinget, Prinsens gate 26 N-202",
      "tid": "05.01.2027"
     }
    ],
@@ -1269,7 +1214,7 @@
    "ref": "Ares(2022)5375434",
    "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/13535_en",
    "dep": "Consumers",
-   "frist": "04.02.2027",
+   "frist": "06.02.2027",
    "firstSeen": "start"
   },
   {
@@ -1281,17 +1226,6 @@
    "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/18953_en",
    "dep": "Transport",
    "frist": "08.01.2027",
-   "firstSeen": "start"
-  },
-  {
-   "id": "ec-16414",
-   "src": "ec",
-   "type": "Utkast til rettsakt",
-   "title": "Certification methodologies for carbon storage in long-lasting products",
-   "ref": "Ares(2026)433232",
-   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/16414_en",
-   "dep": "Climate action",
-   "frist": "10.12.2026",
    "firstSeen": "start"
   },
   {
@@ -1339,17 +1273,6 @@
    "firstSeen": "start"
   },
   {
-   "id": "ec-19032",
-   "src": "ec",
-   "type": "Innspill til initiativ",
-   "title": "Strengthening and modernising the European Training Foundation",
-   "ref": "Ares(2026)7687804",
-   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19032_en",
-   "dep": "Employment and social affairs",
-   "frist": "11.12.2026",
-   "firstSeen": "start"
-  },
-  {
    "id": "ec-14532",
    "src": "ec",
    "type": "Kommisjonens forslag",
@@ -1372,39 +1295,6 @@
    "firstSeen": "start"
   },
   {
-   "id": "ec-18352",
-   "src": "ec",
-   "type": "Kommisjonens forslag",
-   "title": "Amendment of the European maritime, fisheries and aquaculture fund for simplification and transposition of WTO agreement",
-   "ref": "Ares(2026)5585825",
-   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/18352_en",
-   "dep": "Maritime affairs and fisheries",
-   "frist": "10.12.2026",
-   "firstSeen": "start"
-  },
-  {
-   "id": "ec-15912",
-   "src": "ec",
-   "type": "Kommisjonens forslag",
-   "title": "Fair labour mobility package: European social security pass",
-   "ref": "Ares(2025)10430476",
-   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/15912_en",
-   "dep": "Employment and social affairs",
-   "frist": "10.12.2026",
-   "firstSeen": "start"
-  },
-  {
-   "id": "ec-17214",
-   "src": "ec",
-   "type": "Kommisjonens forslag",
-   "title": "Affordable housing Act",
-   "ref": "Ares(2026)2383488",
-   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/17214_en",
-   "dep": "Single market",
-   "frist": "10.12.2026",
-   "firstSeen": "start"
-  },
-  {
    "id": "ec-14511",
    "src": "ec",
    "type": "Kommisjonens forslag",
@@ -1412,7 +1302,7 @@
    "ref": "Ares(2025)576265",
    "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14511_en",
    "dep": "Single market",
-   "frist": "04.02.2027",
+   "frist": "06.02.2027",
    "firstSeen": "start"
   },
   {
@@ -1436,57 +1326,6 @@
    "dep": "Single market",
    "frist": "24.12.2026",
    "firstSeen": "start"
-  },
-  {
-   "id": "ep-20261202CHE14514",
-   "src": "ep",
-   "type": "Komitéhøring",
-   "title": "AFET hearing on EU–US strategic relations",
-   "url": "https://www.europarl.europa.eu/committees/en/afet-hearing-on-eu-us-strategic-relation/product-details/20261202CHE14514",
-   "dep": "Komité AFET",
-   "desc": "On Thursday 10 December, the Committee on Foreign Affairs will hold a public hearing on EU–US strategic relations. Members will have the opportunity to exchange views with a panel of three distinguished experts on the current state of transatlantic relations and prospects for future cooperation.",
-   "frist": "10.12.2026",
-   "tider": [
-    {
-     "sted": "Brussel",
-     "tid": "10.12.2026 kl. 13:24"
-    }
-   ],
-   "firstSeen": "2026-12-02"
-  },
-  {
-   "id": "ep-20261202CHE14515",
-   "src": "ep",
-   "type": "Komitéhøring",
-   "title": "Public hearing: Homelessness and anti-poverty strategy",
-   "url": "https://www.europarl.europa.eu/committees/en/public-hearing-homelessness-and-anti-pov/product-details/20261202CHE14515",
-   "dep": "Komité EMPL",
-   "desc": "On 10 December 2026, from 09:00 to 10:30, the Special Committee on the Housing Crisis in the European Union (HOUS), jointly with the Committee on Employment and Social Affairs (EMPL), will hold a public hearing on Homelessness and anti-poverty strategy in the European Parliament in Brussels (ANTALL 4Q1).",
-   "frist": "10.12.2026",
-   "tider": [
-    {
-     "sted": "Brussel",
-     "tid": "10.12.2026 kl. 09:00"
-    }
-   ],
-   "firstSeen": "2026-12-03"
-  },
-  {
-   "id": "ep-20261208CHE14516",
-   "src": "ep",
-   "type": "Komitéhøring",
-   "title": "Public hearing on Homelessness and anti-poverty strategy",
-   "url": "https://www.europarl.europa.eu/committees/en/public-hearing-on-homelessness-and-anti-/product-details/20261208CHE14516",
-   "dep": "Komité HOUS",
-   "desc": "On 10 December 2026, from 09:00 to 10:30, the Special Committee on the Housing Crisis in the European Union (HOUS), jointly with the Committee on Employment and Social Affairs (EMPL), will hold a public hearing on Homelessness and anti-poverty strategy in the European Parliament in Brussels (ANTALL 4Q1).",
-   "frist": "10.12.2026",
-   "tider": [
-    {
-     "sted": "Brussel",
-     "tid": "10.12.2026 kl. 09:00"
-    }
-   ],
-   "firstSeen": "2026-12-08"
   }
  ]
 }

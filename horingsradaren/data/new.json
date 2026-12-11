@@ -1,60 +1,13 @@
 [
  {
-  "id": "sto-10006053",
-  "src": "sto",
-  "type": "Muntlig høring",
-  "title": "Representantforslag om å bekjempe vold og trusler i norsk skole",
-  "ref": "Dokument 8:56 S (2026–2027)",
-  "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200528",
-  "dep": "Utdannings- og forskningskomiteen",
-  "frist": "17.12.2026",
-  "skriftlig": false,
-  "tider": [
-   {
-    "sted": "Stortingets komitéhus, Akersgt. 18 Høringssal 1",
-    "tid": "05.01.2027"
-   }
-  ],
-  "firstSeen": "2026-12-10"
- },
- {
-  "id": "sto-10006054",
-  "src": "sto",
-  "type": "Skriftlig høring",
-  "title": "Representantforslag om å bekjempe vold og trusler i norsk skole",
-  "ref": "Dokument 8:56 S (2026–2027)",
-  "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200528",
-  "dep": "Utdannings- og forskningskomiteen",
-  "frist": "12.01.2027",
-  "skriftlig": true,
-  "tider": [
-   {
-    "sted": "skriftlig",
-    "tid": "12.01.2027"
-   }
-  ],
-  "firstSeen": "2026-12-10"
- },
- {
-  "id": "ec-20097",
-  "src": "ec",
-  "type": "Innspill til initiativ",
-  "title": "Digitalisation of asylum and reception case management systems",
-  "ref": "Ares(2026)11465874",
-  "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/20097_en",
-  "dep": "Migration and asylum, Home affairs",
-  "frist": "07.01.2027",
-  "firstSeen": "2026-12-10"
- },
- {
-  "id": "ec-16918",
-  "src": "ec",
-  "type": "Utkast til rettsakt",
-  "title": "Update and transposition into EU law of international rules (OIV) on oenological practice and developments in the sector",
-  "ref": "Ares(2026)1605312",
-  "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/16918_en",
-  "dep": "Agriculture and rural development",
-  "frist": "07.01.2027",
-  "firstSeen": "2026-12-10"
+  "id": "reg-3196573",
+  "src": "reg",
+  "type": "Høring",
+  "title": "Høring – forslag til endringer i straffeprosessloven og straffeloven mv. (styrking av avdøde barns rettssikkerhet)",
+  "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endringer-i-straffeprosessloven-og-straffeloven-mv.-styrking-av-avdode-barns-rettssikkerhet/id3196573/",
+  "dep": "Justis- og beredskapsdepartementet",
+  "desc": "Justis- og beredskapsdepartementet sender på høring forslag til endringer i straffeprosessloven og straffeloven mv. Formålet med endringene er å styrke avdøde barns rettssikkerhet",
+  "frist": "10.03.2027",
+  "firstSeen": "2026-12-12"
  }
 ]
