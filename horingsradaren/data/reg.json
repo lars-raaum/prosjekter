@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T15:46+01:00",
+ "generated": "2026-12-14T06:47+01:00",
  "items": [
   {
    "id": "reg-3196573",
@@ -322,26 +322,6 @@
    "frist": "02.02.2027"
   },
   {
-   "id": "reg-3179022",
-   "src": "reg",
-   "type": "Høring",
-   "title": "Høring av forlengelse av midlertidig ordning for bruk av flaskehalsinntekter",
-   "url": "https://www.regjeringen.no/no/dokumenter/ny-side/id3179022/",
-   "dep": "Energidepartementet",
-   "desc": "Energidepartementet sender på høring et forslag om å forlenge midlertidig forskrift 27. oktober 2022 nr. 1806 om bruk av flaskehalsinntekter.",
-   "frist": "11.12.2026"
-  },
-  {
-   "id": "reg-3181463",
-   "src": "reg",
-   "type": "Høring",
-   "title": "Høring - EUs KI-omnibus",
-   "url": "https://www.regjeringen.no/no/dokumenter/horing-eus-ki-omnibus/id3181463/",
-   "dep": "Digitaliserings- og forvaltningsdepartementet",
-   "desc": "Digitaliserings- og forvaltningsdepartementet (DFD) sender med dette den digitale omnibusen om KI (forordning (EU) 2026/1744) på nasjonal høring.",
-   "frist": "11.12.2026"
-  },
-  {
    "id": "reg-3184403",
    "src": "reg",
    "type": "Høring",
@@ -560,16 +540,6 @@
    "dep": "Nærings- og fiskeridepartementet",
    "desc": "Nærings- og fiskeridepartementet sender med dette forslag til forskrift om fullsortimentsgrossister i dagligvarebransjen på offentlig høring.",
    "frist": "18.01.2027"
-  },
-  {
-   "id": "reg-3173109",
-   "src": "reg",
-   "type": "Høring",
-   "title": "Høring - Forslag om endringer i vilkårene for utvidet barnetrygd – fjerning av muligheten for dobbelt mottak",
-   "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-om-endringer-i-vilkarene-for-utvidet-barnetrygd-fjerning-av-muligheten-for-dobbelt-mottak/id3173109/",
-   "dep": "Barne- og familiedepartementet",
-   "desc": "Barne- og familiedepartementet sender med dette på høring forslag til endringer i barnetrygdlovens vilkår for mottak av utvidet barnetrygd.",
-   "frist": "11.12.2026"
   },
   {
    "id": "reg-3172071",
