@@ -1,6 +1,16 @@
 {
- "generated": "2026-12-14T06:47+01:00",
+ "generated": "2026-12-14T15:45+01:00",
  "items": [
+  {
+   "id": "reg-3196181",
+   "src": "reg",
+   "type": "Høring",
+   "title": "Høyring med forslag om endringar i spesielle opptakskrav i opptaksforskrifta",
+   "url": "https://www.regjeringen.no/no/dokumenter/horing-hfi/id3196181/",
+   "dep": "Kunnskapsdepartementet",
+   "desc": "I samband med innføring av dei to nye faga statistikk og matematikk for økonomi i vidaregåande opplæring, sender departementet ut ei høyring med forslag om endring i to ulike spesielle opptakskrav. Departementet foreslår at dei to nye faga blir ein",
+   "frist": "29.01.2027"
+  },
   {
    "id": "reg-3196573",
    "src": "reg",
