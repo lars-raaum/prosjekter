@@ -1,13 +1,53 @@
 [
  {
-  "id": "reg-3196573",
+  "id": "reg-3196181",
   "src": "reg",
   "type": "Høring",
-  "title": "Høring – forslag til endringer i straffeprosessloven og straffeloven mv. (styrking av avdøde barns rettssikkerhet)",
-  "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endringer-i-straffeprosessloven-og-straffeloven-mv.-styrking-av-avdode-barns-rettssikkerhet/id3196573/",
-  "dep": "Justis- og beredskapsdepartementet",
-  "desc": "Justis- og beredskapsdepartementet sender på høring forslag til endringer i straffeprosessloven og straffeloven mv. Formålet med endringene er å styrke avdøde barns rettssikkerhet",
-  "frist": "10.03.2027",
-  "firstSeen": "2026-12-12"
+  "title": "Høyring med forslag om endringar i spesielle opptakskrav i opptaksforskrifta",
+  "url": "https://www.regjeringen.no/no/dokumenter/horing-hfi/id3196181/",
+  "dep": "Kunnskapsdepartementet",
+  "desc": "I samband med innføring av dei to nye faga statistikk og matematikk for økonomi i vidaregåande opplæring, sender departementet ut ei høyring med forslag om endring i to ulike spesielle opptakskrav. Departementet foreslår at dei to nye faga blir ein",
+  "frist": "29.01.2027",
+  "firstSeen": "2026-12-15"
+ },
+ {
+  "id": "sto-10006055",
+  "src": "sto",
+  "type": "Skriftlig høring",
+  "title": "Representantforslag om trygge barneboliger",
+  "ref": "Dokument 8:68 S (2026–2027)",
+  "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200568",
+  "dep": "Helse- og omsorgskomiteen",
+  "frist": "11.01.2027",
+  "skriftlig": true,
+  "tider": [
+   {
+    "sted": "skriftlig",
+    "tid": "11.01.2027"
+   }
+  ],
+  "firstSeen": "2026-12-15"
+ },
+ {
+  "id": "ec-19792",
+  "src": "ec",
+  "type": "Utkast til rettsakt",
+  "title": "EU emissions trading system (ETS2) - verification simplification for regulated entities with low emissions ",
+  "ref": "Ares(2026)10534919",
+  "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19792_en",
+  "dep": "Climate action",
+  "frist": "11.01.2027",
+  "firstSeen": "2026-12-15"
+ },
+ {
+  "id": "ec-19074",
+  "src": "ec",
+  "type": "Innspill til initiativ",
+  "title": "Environmental Footprint methods – 2026 update",
+  "ref": "Ares(2026)7983512",
+  "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19074_en",
+  "dep": "Environment",
+  "frist": "11.01.2027",
+  "firstSeen": "2026-12-15"
  }
 ]

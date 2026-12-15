@@ -1,29 +1,40 @@
 {
- "generated": "2026-12-12T00:05+01:00",
+ "generated": "2026-12-15T02:04+01:00",
  "status": {
   "reg": {
    "ok": true,
-   "updated": "2026-12-11T15:46+01:00",
-   "count": 58,
+   "updated": "2026-12-14T15:45+01:00",
+   "count": 56,
    "via": "mac"
   },
   "sto": {
    "ok": true,
-   "updated": "2026-12-12T00:05+01:00",
-   "count": 39
+   "updated": "2026-12-15T02:04+01:00",
+   "count": 38
   },
   "ec": {
    "ok": true,
-   "updated": "2026-12-12T00:05+01:00",
-   "count": 32
+   "updated": "2026-12-15T02:04+01:00",
+   "count": 33
   },
   "ep": {
    "ok": true,
-   "updated": "2026-12-12T00:05+01:00",
+   "updated": "2026-12-15T02:04+01:00",
    "count": 0
   }
  },
  "items": [
+  {
+   "id": "reg-3196181",
+   "src": "reg",
+   "type": "Høring",
+   "title": "Høyring med forslag om endringar i spesielle opptakskrav i opptaksforskrifta",
+   "url": "https://www.regjeringen.no/no/dokumenter/horing-hfi/id3196181/",
+   "dep": "Kunnskapsdepartementet",
+   "desc": "I samband med innføring av dei to nye faga statistikk og matematikk for økonomi i vidaregåande opplæring, sender departementet ut ei høyring med forslag om endring i to ulike spesielle opptakskrav. Departementet foreslår at dei to nye faga blir ein",
+   "frist": "29.01.2027",
+   "firstSeen": "2026-12-15"
+  },
   {
    "id": "reg-3196573",
    "src": "reg",
@@ -187,17 +198,6 @@
    "dep": "Helse- og omsorgsdepartementet",
    "desc": "Helse- og omsorgsdepartementet sender med dette på høring forslag til endringer i lov 19. juni 1931 nr. 18 om Aktieselskapet Vinmonopolet (vinmonopolloven).",
    "frist": "03.02.2027",
-   "firstSeen": "start"
-  },
-  {
-   "id": "reg-3192418",
-   "src": "reg",
-   "type": "Høring",
-   "title": "Høring – Endringer i vareomfang og tilskuddssatser i RÅK-tilskuddsordningene",
-   "url": "https://www.regjeringen.no/no/dokumenter/horing-endring-i-tilskuddssatser-i-rak-ordningen-for-2027/id3192418/",
-   "dep": "Landbruks- og matdepartementet",
-   "desc": "",
-   "frist": "14.12.2026",
    "firstSeen": "start"
   },
   {
@@ -542,17 +542,6 @@
    "firstSeen": "start"
   },
   {
-   "id": "reg-3173614",
-   "src": "reg",
-   "type": "Høring",
-   "title": "Forslag til endringer i integreringsloven m.m. (permanente beredskapshjemler for å håndtere ev. fremtidige høye ankomster av asylsøkere)",
-   "url": "https://www.regjeringen.no/no/dokumenter/forslag-til-endringer-i-integreringsloven-m.m.-permanente-beredskapshjemler-for-a-handtere-ev.-fremtidige-hoye-ankomster-av-asylsokere/id3173614/",
-   "dep": "Arbeids- og inkluderingsdepartementet",
-   "desc": "Arbeids- og inkluderingsdepartementet sender på høring forslag til permanente beredskapshjemler i integreringsloven, barnehageloven, opplæringsloven, plan- og bygningsloven og husleieloven for å håndtere en eventuell fremtidig situasjon med høye",
-   "frist": "14.12.2026",
-   "firstSeen": "start"
-  },
-  {
    "id": "reg-3173007",
    "src": "reg",
    "type": "Høring",
@@ -627,24 +616,6 @@
    "dep": "Samferdselsdepartementet",
    "desc": "Samferdselsdepartementet sender i dag en transportfaglig utredning om FOT-rutene i Nord-Norge ut på høring. Utredningen inneholder blant annet vurderinger om ruteføring, kapasitet, frekvens, korrespondanser og andre krav til flytilbudet. Sammen med",
    "frist": "15.12.2026",
-   "firstSeen": "start"
-  },
-  {
-   "id": "sto-10005933",
-   "src": "sto",
-   "type": "Muntlig høring",
-   "title": "Kontroll og kultur i utenrikstjenesten",
-   "ref": "Innst. 107 S (2026-2027)",
-   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=107272",
-   "dep": "Kontroll- og konstitusjonskomiteen",
-   "frist": "",
-   "skriftlig": false,
-   "tider": [
-    {
-     "sted": "Stortingets komitéhus, Akersgt. 18 Høringssal 1",
-     "tid": "01.10.2026"
-    }
-   ],
    "firstSeen": "start"
   },
   {
@@ -954,6 +925,24 @@
    "firstSeen": "2026-12-10"
   },
   {
+   "id": "sto-10006055",
+   "src": "sto",
+   "type": "Skriftlig høring",
+   "title": "Representantforslag om trygge barneboliger",
+   "ref": "Dokument 8:68 S (2026–2027)",
+   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200568",
+   "dep": "Helse- og omsorgskomiteen",
+   "frist": "11.01.2027",
+   "skriftlig": true,
+   "tider": [
+    {
+     "sted": "skriftlig",
+     "tid": "11.01.2027"
+    }
+   ],
+   "firstSeen": "2026-12-15"
+  },
+  {
    "id": "sto-10005877",
    "src": "sto",
    "type": "Muntlig høring",
@@ -974,6 +963,28 @@
     }
    ],
    "firstSeen": "start"
+  },
+  {
+   "id": "ec-19792",
+   "src": "ec",
+   "type": "Utkast til rettsakt",
+   "title": "EU emissions trading system (ETS2) - verification simplification for regulated entities with low emissions ",
+   "ref": "Ares(2026)10534919",
+   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19792_en",
+   "dep": "Climate action",
+   "frist": "11.01.2027",
+   "firstSeen": "2026-12-15"
+  },
+  {
+   "id": "ec-19074",
+   "src": "ec",
+   "type": "Innspill til initiativ",
+   "title": "Environmental Footprint methods – 2026 update",
+   "ref": "Ares(2026)7983512",
+   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19074_en",
+   "dep": "Environment",
+   "frist": "11.01.2027",
+   "firstSeen": "2026-12-15"
   },
   {
    "id": "ec-20097",
@@ -1214,7 +1225,7 @@
    "ref": "Ares(2022)5375434",
    "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/13535_en",
    "dep": "Consumers",
-   "frist": "06.02.2027",
+   "frist": "09.02.2027",
    "firstSeen": "start"
   },
   {
@@ -1302,18 +1313,7 @@
    "ref": "Ares(2025)576265",
    "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14511_en",
    "dep": "Single market",
-   "frist": "06.02.2027",
-   "firstSeen": "start"
-  },
-  {
-   "id": "ec-19293",
-   "src": "ec",
-   "type": "Innspill til initiativ",
-   "title": "Minimum performance standards for data centres in Europe",
-   "ref": "Ares(2026)8738685",
-   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19293_en",
-   "dep": "Energy",
-   "frist": "14.12.2026",
+   "frist": "09.02.2027",
    "firstSeen": "start"
   },
   {
