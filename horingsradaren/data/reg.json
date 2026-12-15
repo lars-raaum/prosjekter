@@ -1,6 +1,36 @@
 {
- "generated": "2026-12-14T15:45+01:00",
+ "generated": "2026-12-15T15:45+01:00",
  "items": [
+  {
+   "id": "reg-3197111",
+   "src": "reg",
+   "type": "Høring",
+   "title": "Høring - Forslag om endringer i havenergilova - kraftforsyningssikkerhet- og beredskap",
+   "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-om-endringer-i-havenergilova-kraftforsyningssikkerhet-og-beredskap/id3197111/",
+   "dep": "Energidepartementet",
+   "desc": "Energidepartementet sender med dette på høring forslag til endringer i lov 4. juni 2010 nr. 21 om fornybar energiproduksjon til havs (havenergilova).",
+   "frist": "01.02.2027"
+  },
+  {
+   "id": "reg-3196018",
+   "src": "reg",
+   "type": "Høring",
+   "title": "Høring av rapporten Med andre ord Videreutvikling av Nasjonalt kvalifikasjonsrammeverk for livslang læring",
+   "url": "https://www.regjeringen.no/no/dokumenter/med-andre-ord-videreutvikling-av-nasjonalt-kvalifikasjonsrammeverk-for-livslang-laring/id3196018/",
+   "dep": "Kunnskapsdepartementet",
+   "desc": "Kunnskapsdepartementet sender med dette på høring rapporten «Med andre ord - Videreutvikling av Nasjonalt kvalifikasjonsrammeverk for livslang læring». Rapporten er utarbeidet av Direktoratet for høyere utdanning og kompetanse (HK-dir) i samarbeid",
+   "frist": "12.02.2027"
+  },
+  {
+   "id": "reg-3196485",
+   "src": "reg",
+   "type": "Høring",
+   "title": "Forslag til endringer i integreringsloven mv. (regulere sekundærflytting blant flyktninger)",
+   "url": "https://www.regjeringen.no/no/dokumenter/ny-side2/id3196485/",
+   "dep": "Arbeids- og inkluderingsdepartementet",
+   "desc": "",
+   "frist": "15.03.2027"
+  },
   {
    "id": "reg-3196181",
    "src": "reg",
@@ -160,16 +190,6 @@
    "dep": "Helse- og omsorgsdepartementet",
    "desc": "Helse- og omsorgsdepartementet sender med dette på høring forslag til endringer i lov 19. juni 1931 nr. 18 om Aktieselskapet Vinmonopolet (vinmonopolloven).",
    "frist": "03.02.2027"
-  },
-  {
-   "id": "reg-3192418",
-   "src": "reg",
-   "type": "Høring",
-   "title": "Høring – Endringer i vareomfang og tilskuddssatser i RÅK-tilskuddsordningene",
-   "url": "https://www.regjeringen.no/no/dokumenter/horing-endring-i-tilskuddssatser-i-rak-ordningen-for-2027/id3192418/",
-   "dep": "Landbruks- og matdepartementet",
-   "desc": "",
-   "frist": "14.12.2026"
   },
   {
    "id": "reg-3193969",
@@ -480,16 +500,6 @@
    "dep": "Kunnskapsdepartementet",
    "desc": "Kunnskapsdepartementet sender med dette på høring forslag til endringer i opplæringsloven § 14-5 om å presisere at skolene kan tilby elevene å være med på gudstjenester og andre seremonier knyttet til religioner og livssyn",
    "frist": "06.01.2027"
-  },
-  {
-   "id": "reg-3173614",
-   "src": "reg",
-   "type": "Høring",
-   "title": "Forslag til endringer i integreringsloven m.m. (permanente beredskapshjemler for å håndtere ev. fremtidige høye ankomster av asylsøkere)",
-   "url": "https://www.regjeringen.no/no/dokumenter/forslag-til-endringer-i-integreringsloven-m.m.-permanente-beredskapshjemler-for-a-handtere-ev.-fremtidige-hoye-ankomster-av-asylsokere/id3173614/",
-   "dep": "Arbeids- og inkluderingsdepartementet",
-   "desc": "Arbeids- og inkluderingsdepartementet sender på høring forslag til permanente beredskapshjemler i integreringsloven, barnehageloven, opplæringsloven, plan- og bygningsloven og husleieloven for å håndtere en eventuell fremtidig situasjon med høye",
-   "frist": "14.12.2026"
   },
   {
    "id": "reg-3173007",
