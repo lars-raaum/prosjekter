@@ -1,28 +1,72 @@
 {
- "generated": "2026-12-16T03:05+01:00",
+ "generated": "2026-12-16T17:54+01:00",
  "status": {
   "reg": {
    "ok": true,
-   "updated": "2026-12-16T03:05+01:00",
-   "count": 55
+   "updated": "2026-12-16T17:54+01:00",
+   "count": 59
   },
   "sto": {
    "ok": true,
-   "updated": "2026-12-16T03:05+01:00",
-   "count": 43
+   "updated": "2026-12-16T17:54+01:00",
+   "count": 46
   },
   "ec": {
    "ok": true,
-   "updated": "2026-12-16T03:05+01:00",
-   "count": 36
+   "updated": "2026-12-16T17:54+01:00",
+   "count": 37
   },
   "ep": {
    "ok": true,
-   "updated": "2026-12-16T03:05+01:00",
+   "updated": "2026-12-16T17:54+01:00",
    "count": 1
   }
  },
  "items": [
+  {
+   "id": "reg-3196565",
+   "src": "reg",
+   "type": "Høring",
+   "title": "Forslag til endring av forskrift om sikring av havner og forskrift om sikring av havneanlegg – høring",
+   "url": "https://www.regjeringen.no/no/dokumenter/forslag-til-endring-av-forskrift-om-sikring-av-havner-og-forskrift-om-sikring-av-havneanlegg-horing/id3196565/",
+   "dep": "Nærings- og fiskeridepartementet",
+   "desc": "Nærings- og fiskeridepartementet sender med dette forslag til endring av forskrift om sikring av havner og forskrift om sikring av havneanlegg på høring. Forslaget gjelder regler om å stille krav om uttømmende og utvidet politiattest for personer",
+   "frist": "01.04.2027",
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "reg-3197313",
+   "src": "reg",
+   "type": "Høring",
+   "title": "Høring av lov om kontroll med utenlandske investeringer",
+   "url": "https://www.regjeringen.no/no/dokumenter/horing-av-lov-om-kontroll-med-utenlandske-investeringer/id3197313/",
+   "dep": "Nærings- og fiskeridepartementet",
+   "desc": "Nærings- og fiskeridepartementet sender med dette forslag til ny lov om kontroll med utenlandske investeringer på høring. Det foreslåtte regelverket skal gi norske myndigheter mulighet til å kontrollere utenlandske investeringer i norske foretak og",
+   "frist": "16.03.2027",
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "reg-3197264",
+   "src": "reg",
+   "type": "Høring",
+   "title": "Høring – NOU 2026: 16 En mer treffsikker bostøtte",
+   "url": "https://www.regjeringen.no/no/dokumenter/horing-nou-bostotte/id3197264/",
+   "dep": "Kommunal- og distriktsdepartementet",
+   "desc": "Kommunal- og distriktsdepartementet sender med dette bostøtteutvalgets NOU 2026: 16 En mer treffsikker bostøtte på høring. Bostøtteutvalget har utredet bostøttens rolle og formål som ledd i bolig- og sosialpolitikken i dag og om det er behov for",
+   "frist": "15.03.2027",
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "reg-3197485",
+   "src": "reg",
+   "type": "Høring",
+   "title": "Høring – Utvidelse av innholdet i barneomsorgsattesten etter politiregisterloven § 39 og politiattester etter helse- og omsorgstjenesteloven § 5-4 m.m.",
+   "url": "https://www.regjeringen.no/no/dokumenter/horing-utvidelse-av-innholdet-i-barneomsorgsattesten-etter-politiregisterloven-39-og-politiattester-etter-helse-og-omsorgstjenesteloven-5-4-m.m/id3197485/",
+   "dep": "Justis- og beredskapsdepartementet",
+   "desc": "Justis- og beredskapsdepartementet sender med dette på høring forslag til utvidelse av hvilke lovbrudd som skal anmerkes på barneomsorgsattester og på politiattester som kreves av personer som utfører kommunale helse- og omsorgstjenester.",
+   "frist": "20.03.2027",
+   "firstSeen": "2026-12-16"
+  },
   {
    "id": "reg-3197111",
    "src": "reg",
@@ -591,8 +635,8 @@
    "title": "Høring om den uavhengige evalueringen av lov om Etterretningstjenesten",
    "url": "https://www.regjeringen.no/no/dokumenter/horing-om-den-uavhengige-evalueringen-av-lov-om-etterretningstjenesten/id3171315/",
    "dep": "Forsvarsdepartementet",
-   "desc": "Forsvarsdepartementet sender med dette rapport fra utvalget for evaluering av lov om \nEtterretningstjenestens virke på høring.",
-   "frist": "21.12.2026",
+   "desc": "Forsvarsdepartementet sender med dette rapport fra utvalget for evaluering av lov om \nEtterretningstjenestens virke på høring. Forsvarsdepartementet har besluttet å utsette fristen til høringen om rapport fra utvalget for evaluering av lov om",
+   "frist": "15.01.2027",
    "firstSeen": "start"
   },
   {
@@ -888,12 +932,12 @@
    "ref": "Dokument 8:56 S (2026–2027)",
    "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200528",
    "dep": "Utdannings- og forskningskomiteen",
-   "frist": "17.12.2026",
+   "frist": "15.01.2027",
    "skriftlig": false,
    "tider": [
     {
-     "sted": "Stortinget, Prinsens gate 26 N-202",
-     "tid": "05.01.2027"
+     "sted": "Stortingets komitéhus, Akersgata 18 Høringssal 2",
+     "tid": "19.01.2027"
     }
    ],
    "firstSeen": "2026-12-10"
@@ -960,12 +1004,12 @@
    "ref": "Dokument 8:70 L (2026-2027)",
    "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200575",
    "dep": "Utdannings- og forskningskomiteen",
-   "frist": "19.01.2027",
+   "frist": "25.01.2027",
    "skriftlig": true,
    "tider": [
     {
      "sted": "skriftlig",
-     "tid": "19.01.2027"
+     "tid": "25.01.2027"
     }
    ],
    "firstSeen": "2026-12-16"
@@ -1043,6 +1087,60 @@
    "firstSeen": "2026-12-16"
   },
   {
+   "id": "sto-10006062",
+   "src": "sto",
+   "type": "Skriftlig høring",
+   "title": "Representantforslag om å redde Amandaprisen",
+   "ref": "Dokument 8:69 S (2026–2027)",
+   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200573",
+   "dep": "Familie- og kulturkomiteen",
+   "frist": "11.01.2027",
+   "skriftlig": true,
+   "tider": [
+    {
+     "sted": "skriftlig",
+     "tid": "11.01.2027"
+    }
+   ],
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "sto-10006063",
+   "src": "sto",
+   "type": "Skriftlig høring",
+   "title": "Endringer i lov om helligdager og helligdagsfred  (unntak for kinoforestillinger)",
+   "ref": "Prop. 34 L (2026-2027)",
+   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200585",
+   "dep": "Familie- og kulturkomiteen",
+   "frist": "15.01.2027",
+   "skriftlig": true,
+   "tider": [
+    {
+     "sted": "skriftlig",
+     "tid": "15.01.2027"
+    }
+   ],
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "sto-10006064",
+   "src": "sto",
+   "type": "Muntlig høring",
+   "title": "Representantforslag om at staten må bidra i spleiselaget for å sikre nitrogenrensing av norsk avløpsvann",
+   "ref": "Dokument 8:39 S (2026–2027)",
+   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200506",
+   "dep": "Kommunal- og forvaltningskomiteen",
+   "frist": "14.01.2027",
+   "skriftlig": false,
+   "tider": [
+    {
+     "sted": "Stortinget, Prinsens gate 26 N-202",
+     "tid": "21.01.2027"
+    }
+   ],
+   "firstSeen": "2026-12-16"
+  },
+  {
    "id": "sto-10005877",
    "src": "sto",
    "type": "Muntlig høring",
@@ -1063,6 +1161,17 @@
     }
    ],
    "firstSeen": "start"
+  },
+  {
+   "id": "ec-19352",
+   "src": "ec",
+   "type": "Utkast til rettsakt",
+   "title": "Addition of four further unacceptable co-formulants to Annex III to the Plant Protection Products Regulation",
+   "ref": "Ares(2026)8967577",
+   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19352_en",
+   "dep": "Food safety",
+   "frist": "13.01.2027",
+   "firstSeen": "2026-12-16"
   },
   {
    "id": "ec-18052",

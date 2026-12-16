@@ -1,193 +1,111 @@
 [
  {
-  "id": "reg-3197111",
+  "id": "reg-3196565",
   "src": "reg",
   "type": "Høring",
-  "title": "Høring - Forslag om endringer i havenergilova - kraftforsyningssikkerhet- og beredskap",
-  "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-om-endringer-i-havenergilova-kraftforsyningssikkerhet-og-beredskap/id3197111/",
-  "dep": "Energidepartementet",
-  "desc": "Energidepartementet sender med dette på høring forslag til endringer i lov 4. juni 2010 nr. 21 om fornybar energiproduksjon til havs (havenergilova).",
-  "frist": "01.02.2027",
+  "title": "Forslag til endring av forskrift om sikring av havner og forskrift om sikring av havneanlegg – høring",
+  "url": "https://www.regjeringen.no/no/dokumenter/forslag-til-endring-av-forskrift-om-sikring-av-havner-og-forskrift-om-sikring-av-havneanlegg-horing/id3196565/",
+  "dep": "Nærings- og fiskeridepartementet",
+  "desc": "Nærings- og fiskeridepartementet sender med dette forslag til endring av forskrift om sikring av havner og forskrift om sikring av havneanlegg på høring. Forslaget gjelder regler om å stille krav om uttømmende og utvidet politiattest for personer",
+  "frist": "01.04.2027",
   "firstSeen": "2026-12-16"
  },
  {
-  "id": "reg-3196018",
+  "id": "reg-3197313",
   "src": "reg",
   "type": "Høring",
-  "title": "Høring av rapporten Med andre ord Videreutvikling av Nasjonalt kvalifikasjonsrammeverk for livslang læring",
-  "url": "https://www.regjeringen.no/no/dokumenter/med-andre-ord-videreutvikling-av-nasjonalt-kvalifikasjonsrammeverk-for-livslang-laring/id3196018/",
-  "dep": "Kunnskapsdepartementet",
-  "desc": "Kunnskapsdepartementet sender med dette på høring rapporten «Med andre ord - Videreutvikling av Nasjonalt kvalifikasjonsrammeverk for livslang læring». Rapporten er utarbeidet av Direktoratet for høyere utdanning og kompetanse (HK-dir) i samarbeid",
-  "frist": "12.02.2027",
+  "title": "Høring av lov om kontroll med utenlandske investeringer",
+  "url": "https://www.regjeringen.no/no/dokumenter/horing-av-lov-om-kontroll-med-utenlandske-investeringer/id3197313/",
+  "dep": "Nærings- og fiskeridepartementet",
+  "desc": "Nærings- og fiskeridepartementet sender med dette forslag til ny lov om kontroll med utenlandske investeringer på høring. Det foreslåtte regelverket skal gi norske myndigheter mulighet til å kontrollere utenlandske investeringer i norske foretak og",
+  "frist": "16.03.2027",
   "firstSeen": "2026-12-16"
  },
  {
-  "id": "reg-3196485",
+  "id": "reg-3197264",
   "src": "reg",
   "type": "Høring",
-  "title": "Forslag til endringer i integreringsloven mv. (regulere sekundærflytting blant flyktninger)",
-  "url": "https://www.regjeringen.no/no/dokumenter/ny-side2/id3196485/",
-  "dep": "Arbeids- og inkluderingsdepartementet",
-  "desc": "",
+  "title": "Høring – NOU 2026: 16 En mer treffsikker bostøtte",
+  "url": "https://www.regjeringen.no/no/dokumenter/horing-nou-bostotte/id3197264/",
+  "dep": "Kommunal- og distriktsdepartementet",
+  "desc": "Kommunal- og distriktsdepartementet sender med dette bostøtteutvalgets NOU 2026: 16 En mer treffsikker bostøtte på høring. Bostøtteutvalget har utredet bostøttens rolle og formål som ledd i bolig- og sosialpolitikken i dag og om det er behov for",
   "frist": "15.03.2027",
   "firstSeen": "2026-12-16"
  },
  {
-  "id": "sto-10006056",
+  "id": "reg-3197485",
+  "src": "reg",
+  "type": "Høring",
+  "title": "Høring – Utvidelse av innholdet i barneomsorgsattesten etter politiregisterloven § 39 og politiattester etter helse- og omsorgstjenesteloven § 5-4 m.m.",
+  "url": "https://www.regjeringen.no/no/dokumenter/horing-utvidelse-av-innholdet-i-barneomsorgsattesten-etter-politiregisterloven-39-og-politiattester-etter-helse-og-omsorgstjenesteloven-5-4-m.m/id3197485/",
+  "dep": "Justis- og beredskapsdepartementet",
+  "desc": "Justis- og beredskapsdepartementet sender med dette på høring forslag til utvidelse av hvilke lovbrudd som skal anmerkes på barneomsorgsattester og på politiattester som kreves av personer som utfører kommunale helse- og omsorgstjenester.",
+  "frist": "20.03.2027",
+  "firstSeen": "2026-12-16"
+ },
+ {
+  "id": "sto-10006062",
   "src": "sto",
   "type": "Skriftlig høring",
-  "title": "Representantforslag om å oppheve aldersgrense for kjøreseddel",
-  "ref": "Dokument 8:72 S (2026-2027)",
-  "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200577",
-  "dep": "Samferdselskomiteen",
-  "frist": "05.01.2027",
+  "title": "Representantforslag om å redde Amandaprisen",
+  "ref": "Dokument 8:69 S (2026–2027)",
+  "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200573",
+  "dep": "Familie- og kulturkomiteen",
+  "frist": "11.01.2027",
   "skriftlig": true,
   "tider": [
    {
     "sted": "skriftlig",
-    "tid": "05.01.2027"
+    "tid": "11.01.2027"
    }
   ],
   "firstSeen": "2026-12-16"
  },
  {
-  "id": "sto-10006057",
+  "id": "sto-10006063",
   "src": "sto",
   "type": "Skriftlig høring",
-  "title": "Representantforslag om lovfestet rett til barnehageplass for barn født i desember",
-  "ref": "Dokument 8:70 L (2026-2027)",
-  "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200575",
-  "dep": "Utdannings- og forskningskomiteen",
-  "frist": "19.01.2027",
+  "title": "Endringer i lov om helligdager og helligdagsfred  (unntak for kinoforestillinger)",
+  "ref": "Prop. 34 L (2026-2027)",
+  "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200585",
+  "dep": "Familie- og kulturkomiteen",
+  "frist": "15.01.2027",
   "skriftlig": true,
   "tider": [
    {
     "sted": "skriftlig",
-    "tid": "19.01.2027"
+    "tid": "15.01.2027"
    }
   ],
   "firstSeen": "2026-12-16"
  },
  {
-  "id": "sto-10006058",
-  "src": "sto",
-  "type": "Skriftlig høring",
-  "title": "Representantforslag om ei styrking av praktisk-estetiske fag for at fleire elevar skal kunna oppleva meistring",
-  "ref": "Dokument 8:73 S (2026-2027)",
-  "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200578",
-  "dep": "Utdannings- og forskningskomiteen",
-  "frist": "19.01.2027",
-  "skriftlig": true,
-  "tider": [
-   {
-    "sted": "skriftlig",
-    "tid": "19.01.2027"
-   }
-  ],
-  "firstSeen": "2026-12-16"
- },
- {
-  "id": "sto-10006059",
-  "src": "sto",
-  "type": "Skriftlig høring",
-  "title": "Representantforslag om et nasjonalt tilsyn av eldreomsorgen",
-  "ref": "Dokument 8:67 S (2026–2027)",
-  "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200567",
-  "dep": "Helse- og omsorgskomiteen",
-  "frist": "12.01.2027",
-  "skriftlig": true,
-  "tider": [
-   {
-    "sted": "skriftlig",
-    "tid": "12.01.2027"
-   }
-  ],
-  "firstSeen": "2026-12-16"
- },
- {
-  "id": "sto-10006060",
-  "src": "sto",
-  "type": "Skriftlig høring",
-  "title": "Representantforslag om tid og omsorg til barselkvinnene",
-  "ref": "Dokument 8:76 S (2026-2027)",
-  "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200581",
-  "dep": "Helse- og omsorgskomiteen",
-  "frist": "12.01.2027",
-  "skriftlig": true,
-  "tider": [
-   {
-    "sted": "skriftlig",
-    "tid": "12.01.2027"
-   }
-  ],
-  "firstSeen": "2026-12-16"
- },
- {
-  "id": "sto-10006061",
+  "id": "sto-10006064",
   "src": "sto",
   "type": "Muntlig høring",
-  "title": "Representantforslag om strengere regulering av kosmetiske inngrep og injeksjoner",
-  "ref": "Dokument 8:57 S (2026–2027)",
-  "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200532",
-  "dep": "Helse- og omsorgskomiteen",
-  "frist": "07.01.2027",
+  "title": "Representantforslag om at staten må bidra i spleiselaget for å sikre nitrogenrensing av norsk avløpsvann",
+  "ref": "Dokument 8:39 S (2026–2027)",
+  "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200506",
+  "dep": "Kommunal- og forvaltningskomiteen",
+  "frist": "14.01.2027",
   "skriftlig": false,
   "tider": [
    {
-    "sted": "Stortingets komitéhus, Akersgt. 18 Høringssal 1",
-    "tid": "19.01.2027"
+    "sted": "Stortinget, Prinsens gate 26 N-202",
+    "tid": "21.01.2027"
    }
   ],
   "firstSeen": "2026-12-16"
  },
  {
-  "id": "ec-18052",
+  "id": "ec-19352",
   "src": "ec",
-  "type": "Innspill til initiativ",
-  "title": "Evaluation of the Clean Vehicles Directive",
-  "ref": "Ares(2026)4546733",
-  "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/18052_en",
-  "dep": "Transport",
-  "frist": "12.01.2027",
-  "firstSeen": "2026-12-16"
- },
- {
-  "id": "ec-16352",
-  "src": "ec",
-  "type": "Offentlig konsultasjon",
-  "title": "Training and certification standards of fishers on EU vessels",
-  "ref": "Ares(2026)183062",
-  "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/16352_en",
-  "dep": "Maritime affairs and fisheries",
-  "frist": "24.03.2027",
-  "firstSeen": "2026-12-16"
- },
- {
-  "id": "ec-16116",
-  "src": "ec",
-  "type": "Innspill til initiativ",
-  "title": "Ecodesign requirements for sustainable and circular apparel textiles",
-  "ref": "Ares(2025)11080809",
-  "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/16116_en",
-  "dep": "Environment",
-  "frist": "09.03.2027",
-  "firstSeen": "2026-12-16"
- },
- {
-  "id": "ep-20261209CHE14517",
-  "src": "ep",
-  "type": "Komitéhøring",
-  "title": "Public Hearing on Harmful Tax Practices for Individuals",
-  "url": "https://www.europarl.europa.eu/committees/en/public-hearing-on-harmful-tax-practices-/product-details/20261209CHE14517",
-  "dep": "Komité FISC",
-  "desc": "On Monday 11 January 2027, the FISC Subcommittee will organise a hearing on \"Harmful Tax Practices in the field of taxation of individuals\".",
-  "frist": "11.01.2027",
-  "tider": [
-   {
-    "sted": "Brussel",
-    "tid": "11.01.2027 kl. 16:00"
-   }
-  ],
+  "type": "Utkast til rettsakt",
+  "title": "Addition of four further unacceptable co-formulants to Annex III to the Plant Protection Products Regulation",
+  "ref": "Ares(2026)8967577",
+  "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19352_en",
+  "dep": "Food safety",
+  "frist": "13.01.2027",
   "firstSeen": "2026-12-16"
  }
 ]
