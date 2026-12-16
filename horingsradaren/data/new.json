@@ -1,53 +1,193 @@
 [
  {
-  "id": "reg-3196181",
+  "id": "reg-3197111",
   "src": "reg",
   "type": "Høring",
-  "title": "Høyring med forslag om endringar i spesielle opptakskrav i opptaksforskrifta",
-  "url": "https://www.regjeringen.no/no/dokumenter/horing-hfi/id3196181/",
-  "dep": "Kunnskapsdepartementet",
-  "desc": "I samband med innføring av dei to nye faga statistikk og matematikk for økonomi i vidaregåande opplæring, sender departementet ut ei høyring med forslag om endring i to ulike spesielle opptakskrav. Departementet foreslår at dei to nye faga blir ein",
-  "frist": "29.01.2027",
-  "firstSeen": "2026-12-15"
+  "title": "Høring - Forslag om endringer i havenergilova - kraftforsyningssikkerhet- og beredskap",
+  "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-om-endringer-i-havenergilova-kraftforsyningssikkerhet-og-beredskap/id3197111/",
+  "dep": "Energidepartementet",
+  "desc": "Energidepartementet sender med dette på høring forslag til endringer i lov 4. juni 2010 nr. 21 om fornybar energiproduksjon til havs (havenergilova).",
+  "frist": "01.02.2027",
+  "firstSeen": "2026-12-16"
  },
  {
-  "id": "sto-10006055",
+  "id": "reg-3196018",
+  "src": "reg",
+  "type": "Høring",
+  "title": "Høring av rapporten Med andre ord Videreutvikling av Nasjonalt kvalifikasjonsrammeverk for livslang læring",
+  "url": "https://www.regjeringen.no/no/dokumenter/med-andre-ord-videreutvikling-av-nasjonalt-kvalifikasjonsrammeverk-for-livslang-laring/id3196018/",
+  "dep": "Kunnskapsdepartementet",
+  "desc": "Kunnskapsdepartementet sender med dette på høring rapporten «Med andre ord - Videreutvikling av Nasjonalt kvalifikasjonsrammeverk for livslang læring». Rapporten er utarbeidet av Direktoratet for høyere utdanning og kompetanse (HK-dir) i samarbeid",
+  "frist": "12.02.2027",
+  "firstSeen": "2026-12-16"
+ },
+ {
+  "id": "reg-3196485",
+  "src": "reg",
+  "type": "Høring",
+  "title": "Forslag til endringer i integreringsloven mv. (regulere sekundærflytting blant flyktninger)",
+  "url": "https://www.regjeringen.no/no/dokumenter/ny-side2/id3196485/",
+  "dep": "Arbeids- og inkluderingsdepartementet",
+  "desc": "",
+  "frist": "15.03.2027",
+  "firstSeen": "2026-12-16"
+ },
+ {
+  "id": "sto-10006056",
   "src": "sto",
   "type": "Skriftlig høring",
-  "title": "Representantforslag om trygge barneboliger",
-  "ref": "Dokument 8:68 S (2026–2027)",
-  "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200568",
-  "dep": "Helse- og omsorgskomiteen",
-  "frist": "11.01.2027",
+  "title": "Representantforslag om å oppheve aldersgrense for kjøreseddel",
+  "ref": "Dokument 8:72 S (2026-2027)",
+  "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200577",
+  "dep": "Samferdselskomiteen",
+  "frist": "05.01.2027",
   "skriftlig": true,
   "tider": [
    {
     "sted": "skriftlig",
-    "tid": "11.01.2027"
+    "tid": "05.01.2027"
    }
   ],
-  "firstSeen": "2026-12-15"
+  "firstSeen": "2026-12-16"
  },
  {
-  "id": "ec-19792",
-  "src": "ec",
-  "type": "Utkast til rettsakt",
-  "title": "EU emissions trading system (ETS2) - verification simplification for regulated entities with low emissions ",
-  "ref": "Ares(2026)10534919",
-  "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19792_en",
-  "dep": "Climate action",
-  "frist": "11.01.2027",
-  "firstSeen": "2026-12-15"
+  "id": "sto-10006057",
+  "src": "sto",
+  "type": "Skriftlig høring",
+  "title": "Representantforslag om lovfestet rett til barnehageplass for barn født i desember",
+  "ref": "Dokument 8:70 L (2026-2027)",
+  "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200575",
+  "dep": "Utdannings- og forskningskomiteen",
+  "frist": "19.01.2027",
+  "skriftlig": true,
+  "tider": [
+   {
+    "sted": "skriftlig",
+    "tid": "19.01.2027"
+   }
+  ],
+  "firstSeen": "2026-12-16"
  },
  {
-  "id": "ec-19074",
+  "id": "sto-10006058",
+  "src": "sto",
+  "type": "Skriftlig høring",
+  "title": "Representantforslag om ei styrking av praktisk-estetiske fag for at fleire elevar skal kunna oppleva meistring",
+  "ref": "Dokument 8:73 S (2026-2027)",
+  "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200578",
+  "dep": "Utdannings- og forskningskomiteen",
+  "frist": "19.01.2027",
+  "skriftlig": true,
+  "tider": [
+   {
+    "sted": "skriftlig",
+    "tid": "19.01.2027"
+   }
+  ],
+  "firstSeen": "2026-12-16"
+ },
+ {
+  "id": "sto-10006059",
+  "src": "sto",
+  "type": "Skriftlig høring",
+  "title": "Representantforslag om et nasjonalt tilsyn av eldreomsorgen",
+  "ref": "Dokument 8:67 S (2026–2027)",
+  "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200567",
+  "dep": "Helse- og omsorgskomiteen",
+  "frist": "12.01.2027",
+  "skriftlig": true,
+  "tider": [
+   {
+    "sted": "skriftlig",
+    "tid": "12.01.2027"
+   }
+  ],
+  "firstSeen": "2026-12-16"
+ },
+ {
+  "id": "sto-10006060",
+  "src": "sto",
+  "type": "Skriftlig høring",
+  "title": "Representantforslag om tid og omsorg til barselkvinnene",
+  "ref": "Dokument 8:76 S (2026-2027)",
+  "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200581",
+  "dep": "Helse- og omsorgskomiteen",
+  "frist": "12.01.2027",
+  "skriftlig": true,
+  "tider": [
+   {
+    "sted": "skriftlig",
+    "tid": "12.01.2027"
+   }
+  ],
+  "firstSeen": "2026-12-16"
+ },
+ {
+  "id": "sto-10006061",
+  "src": "sto",
+  "type": "Muntlig høring",
+  "title": "Representantforslag om strengere regulering av kosmetiske inngrep og injeksjoner",
+  "ref": "Dokument 8:57 S (2026–2027)",
+  "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200532",
+  "dep": "Helse- og omsorgskomiteen",
+  "frist": "07.01.2027",
+  "skriftlig": false,
+  "tider": [
+   {
+    "sted": "Stortingets komitéhus, Akersgt. 18 Høringssal 1",
+    "tid": "19.01.2027"
+   }
+  ],
+  "firstSeen": "2026-12-16"
+ },
+ {
+  "id": "ec-18052",
   "src": "ec",
   "type": "Innspill til initiativ",
-  "title": "Environmental Footprint methods – 2026 update",
-  "ref": "Ares(2026)7983512",
-  "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19074_en",
+  "title": "Evaluation of the Clean Vehicles Directive",
+  "ref": "Ares(2026)4546733",
+  "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/18052_en",
+  "dep": "Transport",
+  "frist": "12.01.2027",
+  "firstSeen": "2026-12-16"
+ },
+ {
+  "id": "ec-16352",
+  "src": "ec",
+  "type": "Offentlig konsultasjon",
+  "title": "Training and certification standards of fishers on EU vessels",
+  "ref": "Ares(2026)183062",
+  "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/16352_en",
+  "dep": "Maritime affairs and fisheries",
+  "frist": "24.03.2027",
+  "firstSeen": "2026-12-16"
+ },
+ {
+  "id": "ec-16116",
+  "src": "ec",
+  "type": "Innspill til initiativ",
+  "title": "Ecodesign requirements for sustainable and circular apparel textiles",
+  "ref": "Ares(2025)11080809",
+  "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/16116_en",
   "dep": "Environment",
+  "frist": "09.03.2027",
+  "firstSeen": "2026-12-16"
+ },
+ {
+  "id": "ep-20261209CHE14517",
+  "src": "ep",
+  "type": "Komitéhøring",
+  "title": "Public Hearing on Harmful Tax Practices for Individuals",
+  "url": "https://www.europarl.europa.eu/committees/en/public-hearing-on-harmful-tax-practices-/product-details/20261209CHE14517",
+  "dep": "Komité FISC",
+  "desc": "On Monday 11 January 2027, the FISC Subcommittee will organise a hearing on \"Harmful Tax Practices in the field of taxation of individuals\".",
   "frist": "11.01.2027",
-  "firstSeen": "2026-12-15"
+  "tider": [
+   {
+    "sted": "Brussel",
+    "tid": "11.01.2027 kl. 16:00"
+   }
+  ],
+  "firstSeen": "2026-12-16"
  }
 ]
