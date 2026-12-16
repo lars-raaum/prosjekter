@@ -1,6 +1,46 @@
 {
- "generated": "2026-12-15T15:45+01:00",
+ "generated": "2026-12-16T15:45+01:00",
  "items": [
+  {
+   "id": "reg-3196565",
+   "src": "reg",
+   "type": "Høring",
+   "title": "Forslag til endring av forskrift om sikring av havner og forskrift om sikring av havneanlegg – høring",
+   "url": "https://www.regjeringen.no/no/dokumenter/forslag-til-endring-av-forskrift-om-sikring-av-havner-og-forskrift-om-sikring-av-havneanlegg-horing/id3196565/",
+   "dep": "Nærings- og fiskeridepartementet",
+   "desc": "Nærings- og fiskeridepartementet sender med dette forslag til endring av forskrift om sikring av havner og forskrift om sikring av havneanlegg på høring. Forslaget gjelder regler om å stille krav om uttømmende og utvidet politiattest for personer",
+   "frist": "01.04.2027"
+  },
+  {
+   "id": "reg-3197313",
+   "src": "reg",
+   "type": "Høring",
+   "title": "Høring av lov om kontroll med utenlandske investeringer",
+   "url": "https://www.regjeringen.no/no/dokumenter/horing-av-lov-om-kontroll-med-utenlandske-investeringer/id3197313/",
+   "dep": "Nærings- og fiskeridepartementet",
+   "desc": "Nærings- og fiskeridepartementet sender med dette forslag til ny lov om kontroll med utenlandske investeringer på høring. Det foreslåtte regelverket skal gi norske myndigheter mulighet til å kontrollere utenlandske investeringer i norske foretak og",
+   "frist": "16.03.2027"
+  },
+  {
+   "id": "reg-3197264",
+   "src": "reg",
+   "type": "Høring",
+   "title": "Høring – NOU 2026: 16 En mer treffsikker bostøtte",
+   "url": "https://www.regjeringen.no/no/dokumenter/horing-nou-bostotte/id3197264/",
+   "dep": "Kommunal- og distriktsdepartementet",
+   "desc": "Kommunal- og distriktsdepartementet sender med dette bostøtteutvalgets NOU 2026: 16 En mer treffsikker bostøtte på høring. Bostøtteutvalget har utredet bostøttens rolle og formål som ledd i bolig- og sosialpolitikken i dag og om det er behov for",
+   "frist": "15.03.2027"
+  },
+  {
+   "id": "reg-3197485",
+   "src": "reg",
+   "type": "Høring",
+   "title": "Høring – Utvidelse av innholdet i barneomsorgsattesten etter politiregisterloven § 39 og politiattester etter helse- og omsorgstjenesteloven § 5-4 m.m.",
+   "url": "https://www.regjeringen.no/no/dokumenter/horing-utvidelse-av-innholdet-i-barneomsorgsattesten-etter-politiregisterloven-39-og-politiattester-etter-helse-og-omsorgstjenesteloven-5-4-m.m/id3197485/",
+   "dep": "Justis- og beredskapsdepartementet",
+   "desc": "Justis- og beredskapsdepartementet sender med dette på høring forslag til utvidelse av hvilke lovbrudd som skal anmerkes på barneomsorgsattester og på politiattester som kreves av personer som utfører kommunale helse- og omsorgstjenester.",
+   "frist": "20.03.2027"
+  },
   {
    "id": "reg-3197111",
    "src": "reg",
@@ -302,16 +342,6 @@
    "frist": "15.01.2027"
   },
   {
-   "id": "reg-3191243",
-   "src": "reg",
-   "type": "Høring",
-   "title": "Høring - Utredning av pilotordning for beboerrabatt i Lofoten og Vesterålen",
-   "url": "https://www.regjeringen.no/no/dokumenter/horing-utredning-av-pilotordning-for-beboerrabatt-i-lofoten-og-vesteralen/id3191243/",
-   "dep": "Samferdselsdepartementet",
-   "desc": "Samferdselsdepartementet sender med dette Transportøkonomisk institutts utredning av en pilotordning for beboerrabatt på FOT-ruter i Lofoten og Vesterålen på høring.",
-   "frist": "15.12.2026"
-  },
-  {
    "id": "reg-3191049",
    "src": "reg",
    "type": "Høring",
@@ -560,16 +590,6 @@
    "dep": "Nærings- og fiskeridepartementet",
    "desc": "Nærings- og fiskeridepartementet sender med dette forslag til forskrift om fullsortimentsgrossister i dagligvarebransjen på offentlig høring.",
    "frist": "18.01.2027"
-  },
-  {
-   "id": "reg-3172071",
-   "src": "reg",
-   "type": "Høring",
-   "title": "Høring - Ny konkurranse om regionale ruteflyginger i Nord-Norge fra 1. november 2028",
-   "url": "https://www.regjeringen.no/no/dokumenter/horing-ny-konkurranse-om-regionale-ruteflyginger-i-nord-norge-fra-1.-november-2028/id3172071/",
-   "dep": "Samferdselsdepartementet",
-   "desc": "Samferdselsdepartementet sender i dag en transportfaglig utredning om FOT-rutene i Nord-Norge ut på høring. Utredningen inneholder blant annet vurderinger om ruteføring, kapasitet, frekvens, korrespondanser og andre krav til flytilbudet. Sammen med",
-   "frist": "15.12.2026"
   }
  ]
 }
