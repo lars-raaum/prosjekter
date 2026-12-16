@@ -399,6 +399,12 @@
     "nou-2022-3": {
       "status": "seeded",
       "title": "NOU 2022: 3 - På trygg grunn&#xD;"
+    },
+    "nou-2026-16": {
+      "status": "fetch-failed",
+      "title": "NOU 2026: 16 - En mer treffsikker bostøtte",
+      "error": "HTTP Error 403: Forbidden",
+      "updatedAt": "2026-12-16T10:49:07.573Z"
     }
   },
   "monthlyChars": {},
