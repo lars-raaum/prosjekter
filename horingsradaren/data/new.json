@@ -1,111 +1,100 @@
 [
  {
-  "id": "reg-3196565",
+  "id": "reg-3195313",
   "src": "reg",
   "type": "Høring",
-  "title": "Forslag til endring av forskrift om sikring av havner og forskrift om sikring av havneanlegg – høring",
-  "url": "https://www.regjeringen.no/no/dokumenter/forslag-til-endring-av-forskrift-om-sikring-av-havner-og-forskrift-om-sikring-av-havneanlegg-horing/id3196565/",
-  "dep": "Nærings- og fiskeridepartementet",
-  "desc": "Nærings- og fiskeridepartementet sender med dette forslag til endring av forskrift om sikring av havner og forskrift om sikring av havneanlegg på høring. Forslaget gjelder regler om å stille krav om uttømmende og utvidet politiattest for personer",
-  "frist": "01.04.2027",
-  "firstSeen": "2026-12-16"
+  "title": "Høring - Forslag til endringer i karanteneloven",
+  "url": "https://www.regjeringen.no/no/dokumenter/forslag-til-endringer-i-karanteneloven/id3195313/",
+  "dep": "Digitaliserings- og forvaltningsdepartementet",
+  "desc": "Digitaliserings- og forvaltningsdepartementet sender på høring forslag til endringer i karanteneloven.",
+  "frist": "29.01.2027",
+  "firstSeen": "2026-12-17"
  },
  {
-  "id": "reg-3197313",
-  "src": "reg",
-  "type": "Høring",
-  "title": "Høring av lov om kontroll med utenlandske investeringer",
-  "url": "https://www.regjeringen.no/no/dokumenter/horing-av-lov-om-kontroll-med-utenlandske-investeringer/id3197313/",
-  "dep": "Nærings- og fiskeridepartementet",
-  "desc": "Nærings- og fiskeridepartementet sender med dette forslag til ny lov om kontroll med utenlandske investeringer på høring. Det foreslåtte regelverket skal gi norske myndigheter mulighet til å kontrollere utenlandske investeringer i norske foretak og",
-  "frist": "16.03.2027",
-  "firstSeen": "2026-12-16"
- },
- {
-  "id": "reg-3197264",
-  "src": "reg",
-  "type": "Høring",
-  "title": "Høring – NOU 2026: 16 En mer treffsikker bostøtte",
-  "url": "https://www.regjeringen.no/no/dokumenter/horing-nou-bostotte/id3197264/",
-  "dep": "Kommunal- og distriktsdepartementet",
-  "desc": "Kommunal- og distriktsdepartementet sender med dette bostøtteutvalgets NOU 2026: 16 En mer treffsikker bostøtte på høring. Bostøtteutvalget har utredet bostøttens rolle og formål som ledd i bolig- og sosialpolitikken i dag og om det er behov for",
-  "frist": "15.03.2027",
-  "firstSeen": "2026-12-16"
- },
- {
-  "id": "reg-3197485",
-  "src": "reg",
-  "type": "Høring",
-  "title": "Høring – Utvidelse av innholdet i barneomsorgsattesten etter politiregisterloven § 39 og politiattester etter helse- og omsorgstjenesteloven § 5-4 m.m.",
-  "url": "https://www.regjeringen.no/no/dokumenter/horing-utvidelse-av-innholdet-i-barneomsorgsattesten-etter-politiregisterloven-39-og-politiattester-etter-helse-og-omsorgstjenesteloven-5-4-m.m/id3197485/",
-  "dep": "Justis- og beredskapsdepartementet",
-  "desc": "Justis- og beredskapsdepartementet sender med dette på høring forslag til utvidelse av hvilke lovbrudd som skal anmerkes på barneomsorgsattester og på politiattester som kreves av personer som utfører kommunale helse- og omsorgstjenester.",
-  "frist": "20.03.2027",
-  "firstSeen": "2026-12-16"
- },
- {
-  "id": "sto-10006062",
+  "id": "sto-10006065",
   "src": "sto",
   "type": "Skriftlig høring",
-  "title": "Representantforslag om å redde Amandaprisen",
-  "ref": "Dokument 8:69 S (2026–2027)",
-  "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200573",
-  "dep": "Familie- og kulturkomiteen",
-  "frist": "11.01.2027",
-  "skriftlig": true,
-  "tider": [
-   {
-    "sted": "skriftlig",
-    "tid": "11.01.2027"
-   }
-  ],
-  "firstSeen": "2026-12-16"
- },
- {
-  "id": "sto-10006063",
-  "src": "sto",
-  "type": "Skriftlig høring",
-  "title": "Endringer i lov om helligdager og helligdagsfred  (unntak for kinoforestillinger)",
-  "ref": "Prop. 34 L (2026-2027)",
-  "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200585",
-  "dep": "Familie- og kulturkomiteen",
-  "frist": "15.01.2027",
-  "skriftlig": true,
-  "tider": [
-   {
-    "sted": "skriftlig",
-    "tid": "15.01.2027"
-   }
-  ],
-  "firstSeen": "2026-12-16"
- },
- {
-  "id": "sto-10006064",
-  "src": "sto",
-  "type": "Muntlig høring",
-  "title": "Representantforslag om at staten må bidra i spleiselaget for å sikre nitrogenrensing av norsk avløpsvann",
-  "ref": "Dokument 8:39 S (2026–2027)",
-  "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200506",
-  "dep": "Kommunal- og forvaltningskomiteen",
+  "title": "Representantforslag om å sikre at integrering fører til arbeid, ikke stønadsavhengighet",
+  "ref": "Dokument 8:83 S (2026-2027)",
+  "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200595",
+  "dep": "Arbeids- og sosialkomiteen",
   "frist": "14.01.2027",
-  "skriftlig": false,
+  "skriftlig": true,
   "tider": [
    {
-    "sted": "Stortinget, Prinsens gate 26 N-202",
-    "tid": "21.01.2027"
+    "sted": "skriftlig",
+    "tid": "14.01.2027"
    }
   ],
-  "firstSeen": "2026-12-16"
+  "firstSeen": "2026-12-17"
  },
  {
-  "id": "ec-19352",
+  "id": "sto-10006066",
+  "src": "sto",
+  "type": "Skriftlig høring",
+  "title": "Representantforslag om å sikre togpendlerne tog fremfor buss for tog",
+  "ref": "Dokument 8:81 S (2026-2027)",
+  "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200593",
+  "dep": "Samferdselskomiteen",
+  "frist": "06.01.2027",
+  "skriftlig": true,
+  "tider": [
+   {
+    "sted": "skriftlig",
+    "tid": "06.01.2027"
+   }
+  ],
+  "firstSeen": "2026-12-17"
+ },
+ {
+  "id": "sto-10006067",
+  "src": "sto",
+  "type": "Skriftlig høring",
+  "title": "Representantforslag om hastetiltak for togkapasiteten",
+  "ref": "Dokument 8:82 S (2026-2027)",
+  "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200594",
+  "dep": "Samferdselskomiteen",
+  "frist": "06.01.2027",
+  "skriftlig": true,
+  "tider": [
+   {
+    "sted": "skriftlig",
+    "tid": "06.01.2027"
+   }
+  ],
+  "firstSeen": "2026-12-17"
+ },
+ {
+  "id": "ec-20156",
+  "src": "ec",
+  "type": "Innspill til initiativ",
+  "title": "Guidelines for implementing the rules on restrictions of packaging formats",
+  "ref": "Ares(2026)11615827",
+  "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/20156_en",
+  "dep": "Environment",
+  "frist": "14.01.2027",
+  "firstSeen": "2026-12-17"
+ },
+ {
+  "id": "ec-20259",
+  "src": "ec",
+  "type": "Kommisjonens forslag",
+  "title": "EU-Australia Free Trade Agreement - agricultural products (proposal)",
+  "ref": "COM(2026)692",
+  "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/20259_en",
+  "dep": "Trade",
+  "frist": "14.01.2027",
+  "firstSeen": "2026-12-17"
+ },
+ {
+  "id": "ec-14364",
   "src": "ec",
   "type": "Utkast til rettsakt",
-  "title": "Addition of four further unacceptable co-formulants to Annex III to the Plant Protection Products Regulation",
-  "ref": "Ares(2026)8967577",
-  "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19352_en",
-  "dep": "Food safety",
-  "frist": "13.01.2027",
-  "firstSeen": "2026-12-16"
+  "title": "Revision of the Implementing Regulation on sustainability certification ",
+  "ref": "Ares(2024)5309493",
+  "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14364_en",
+  "dep": "Energy",
+  "frist": "28.01.2027",
+  "firstSeen": "2026-12-17"
  }
 ]

@@ -1,28 +1,40 @@
 {
- "generated": "2026-12-16T17:54+01:00",
+ "generated": "2026-12-17T13:40+01:00",
  "status": {
   "reg": {
    "ok": true,
-   "updated": "2026-12-16T17:54+01:00",
-   "count": 59
+   "updated": "2026-12-17T11:45+01:00",
+   "count": 60,
+   "via": "mac"
   },
   "sto": {
    "ok": true,
-   "updated": "2026-12-16T17:54+01:00",
-   "count": 46
+   "updated": "2026-12-17T13:40+01:00",
+   "count": 48
   },
   "ec": {
    "ok": true,
-   "updated": "2026-12-16T17:54+01:00",
-   "count": 37
+   "updated": "2026-12-17T13:40+01:00",
+   "count": 40
   },
   "ep": {
    "ok": true,
-   "updated": "2026-12-16T17:54+01:00",
+   "updated": "2026-12-17T13:40+01:00",
    "count": 1
   }
  },
  "items": [
+  {
+   "id": "reg-3195313",
+   "src": "reg",
+   "type": "Høring",
+   "title": "Høring - Forslag til endringer i karanteneloven",
+   "url": "https://www.regjeringen.no/no/dokumenter/forslag-til-endringer-i-karanteneloven/id3195313/",
+   "dep": "Digitaliserings- og forvaltningsdepartementet",
+   "desc": "Digitaliserings- og forvaltningsdepartementet sender på høring forslag til endringer i karanteneloven.",
+   "frist": "29.01.2027",
+   "firstSeen": "2026-12-17"
+  },
   {
    "id": "reg-3196565",
    "src": "reg",
@@ -745,24 +757,6 @@
    "firstSeen": "2026-12-02"
   },
   {
-   "id": "sto-10006043",
-   "src": "sto",
-   "type": "Skriftlig høring",
-   "title": "Endringer i arbeids- og velferdsforvaltningsloven (behandlingsansvar i arbeids- og velferdsforvaltningen)",
-   "ref": "Prop. 32 L (2026–2027)",
-   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200558",
-   "dep": "Arbeids- og sosialkomiteen",
-   "frist": "16.12.2026",
-   "skriftlig": true,
-   "tider": [
-    {
-     "sted": "skriftlig",
-     "tid": "16.12.2026"
-    }
-   ],
-   "firstSeen": "2026-12-02"
-  },
-  {
    "id": "sto-10006044",
    "src": "sto",
    "type": "Skriftlig høring",
@@ -950,12 +944,12 @@
    "ref": "Dokument 8:56 S (2026–2027)",
    "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200528",
    "dep": "Utdannings- og forskningskomiteen",
-   "frist": "12.01.2027",
+   "frist": "25.01.2027",
    "skriftlig": true,
    "tider": [
     {
      "sted": "skriftlig",
-     "tid": "12.01.2027"
+     "tid": "25.01.2027"
     }
    ],
    "firstSeen": "2026-12-10"
@@ -1004,12 +998,12 @@
    "ref": "Dokument 8:70 L (2026-2027)",
    "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200575",
    "dep": "Utdannings- og forskningskomiteen",
-   "frist": "25.01.2027",
+   "frist": "19.01.2027",
    "skriftlig": true,
    "tider": [
     {
      "sted": "skriftlig",
-     "tid": "25.01.2027"
+     "tid": "19.01.2027"
     }
    ],
    "firstSeen": "2026-12-16"
@@ -1076,7 +1070,7 @@
    "ref": "Dokument 8:57 S (2026–2027)",
    "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200532",
    "dep": "Helse- og omsorgskomiteen",
-   "frist": "07.01.2027",
+   "frist": "14.01.2027",
    "skriftlig": false,
    "tider": [
     {
@@ -1141,6 +1135,60 @@
    "firstSeen": "2026-12-16"
   },
   {
+   "id": "sto-10006065",
+   "src": "sto",
+   "type": "Skriftlig høring",
+   "title": "Representantforslag om å sikre at integrering fører til arbeid, ikke stønadsavhengighet",
+   "ref": "Dokument 8:83 S (2026-2027)",
+   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200595",
+   "dep": "Arbeids- og sosialkomiteen",
+   "frist": "14.01.2027",
+   "skriftlig": true,
+   "tider": [
+    {
+     "sted": "skriftlig",
+     "tid": "14.01.2027"
+    }
+   ],
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "sto-10006066",
+   "src": "sto",
+   "type": "Skriftlig høring",
+   "title": "Representantforslag om å sikre togpendlerne tog fremfor buss for tog",
+   "ref": "Dokument 8:81 S (2026-2027)",
+   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200593",
+   "dep": "Samferdselskomiteen",
+   "frist": "06.01.2027",
+   "skriftlig": true,
+   "tider": [
+    {
+     "sted": "skriftlig",
+     "tid": "06.01.2027"
+    }
+   ],
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "sto-10006067",
+   "src": "sto",
+   "type": "Skriftlig høring",
+   "title": "Representantforslag om hastetiltak for togkapasiteten",
+   "ref": "Dokument 8:82 S (2026-2027)",
+   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200594",
+   "dep": "Samferdselskomiteen",
+   "frist": "06.01.2027",
+   "skriftlig": true,
+   "tider": [
+    {
+     "sted": "skriftlig",
+     "tid": "06.01.2027"
+    }
+   ],
+   "firstSeen": "2026-12-17"
+  },
+  {
    "id": "sto-10005877",
    "src": "sto",
    "type": "Muntlig høring",
@@ -1161,6 +1209,39 @@
     }
    ],
    "firstSeen": "start"
+  },
+  {
+   "id": "ec-20156",
+   "src": "ec",
+   "type": "Innspill til initiativ",
+   "title": "Guidelines for implementing the rules on restrictions of packaging formats",
+   "ref": "Ares(2026)11615827",
+   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/20156_en",
+   "dep": "Environment",
+   "frist": "14.01.2027",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "ec-20259",
+   "src": "ec",
+   "type": "Kommisjonens forslag",
+   "title": "EU-Australia Free Trade Agreement - agricultural products (proposal)",
+   "ref": "COM(2026)692",
+   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/20259_en",
+   "dep": "Trade",
+   "frist": "14.01.2027",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "ec-14364",
+   "src": "ec",
+   "type": "Utkast til rettsakt",
+   "title": "Revision of the Implementing Regulation on sustainability certification ",
+   "ref": "Ares(2024)5309493",
+   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14364_en",
+   "dep": "Energy",
+   "frist": "28.01.2027",
+   "firstSeen": "2026-12-17"
   },
   {
    "id": "ec-19352",
@@ -1467,7 +1548,7 @@
    "ref": "Ares(2022)5375434",
    "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/13535_en",
    "dep": "Consumers",
-   "frist": "10.02.2027",
+   "frist": "11.02.2027",
    "firstSeen": "start"
   },
   {
@@ -1555,7 +1636,7 @@
    "ref": "Ares(2025)576265",
    "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14511_en",
    "dep": "Single market",
-   "frist": "10.02.2027",
+   "frist": "11.02.2027",
    "firstSeen": "start"
   },
   {
