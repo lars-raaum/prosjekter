@@ -1,6 +1,16 @@
 {
- "generated": "2026-12-17T06:45+01:00",
+ "generated": "2026-12-17T11:45+01:00",
  "items": [
+  {
+   "id": "reg-3195313",
+   "src": "reg",
+   "type": "Høring",
+   "title": "Høring - Forslag til endringer i karanteneloven",
+   "url": "https://www.regjeringen.no/no/dokumenter/forslag-til-endringer-i-karanteneloven/id3195313/",
+   "dep": "Digitaliserings- og forvaltningsdepartementet",
+   "desc": "Digitaliserings- og forvaltningsdepartementet sender på høring forslag til endringer i karanteneloven.",
+   "frist": "29.01.2027"
+  },
   {
    "id": "reg-3196565",
    "src": "reg",
