@@ -1,100 +1,13 @@
 [
  {
-  "id": "reg-3195313",
+  "id": "reg-3197711",
   "src": "reg",
   "type": "Høring",
-  "title": "Høring - Forslag til endringer i karanteneloven",
-  "url": "https://www.regjeringen.no/no/dokumenter/forslag-til-endringer-i-karanteneloven/id3195313/",
-  "dep": "Digitaliserings- og forvaltningsdepartementet",
-  "desc": "Digitaliserings- og forvaltningsdepartementet sender på høring forslag til endringer i karanteneloven.",
-  "frist": "29.01.2027",
-  "firstSeen": "2026-12-17"
- },
- {
-  "id": "sto-10006065",
-  "src": "sto",
-  "type": "Skriftlig høring",
-  "title": "Representantforslag om å sikre at integrering fører til arbeid, ikke stønadsavhengighet",
-  "ref": "Dokument 8:83 S (2026-2027)",
-  "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200595",
-  "dep": "Arbeids- og sosialkomiteen",
-  "frist": "14.01.2027",
-  "skriftlig": true,
-  "tider": [
-   {
-    "sted": "skriftlig",
-    "tid": "14.01.2027"
-   }
-  ],
-  "firstSeen": "2026-12-17"
- },
- {
-  "id": "sto-10006066",
-  "src": "sto",
-  "type": "Skriftlig høring",
-  "title": "Representantforslag om å sikre togpendlerne tog fremfor buss for tog",
-  "ref": "Dokument 8:81 S (2026-2027)",
-  "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200593",
-  "dep": "Samferdselskomiteen",
-  "frist": "06.01.2027",
-  "skriftlig": true,
-  "tider": [
-   {
-    "sted": "skriftlig",
-    "tid": "06.01.2027"
-   }
-  ],
-  "firstSeen": "2026-12-17"
- },
- {
-  "id": "sto-10006067",
-  "src": "sto",
-  "type": "Skriftlig høring",
-  "title": "Representantforslag om hastetiltak for togkapasiteten",
-  "ref": "Dokument 8:82 S (2026-2027)",
-  "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200594",
-  "dep": "Samferdselskomiteen",
-  "frist": "06.01.2027",
-  "skriftlig": true,
-  "tider": [
-   {
-    "sted": "skriftlig",
-    "tid": "06.01.2027"
-   }
-  ],
-  "firstSeen": "2026-12-17"
- },
- {
-  "id": "ec-20156",
-  "src": "ec",
-  "type": "Innspill til initiativ",
-  "title": "Guidelines for implementing the rules on restrictions of packaging formats",
-  "ref": "Ares(2026)11615827",
-  "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/20156_en",
-  "dep": "Environment",
-  "frist": "14.01.2027",
-  "firstSeen": "2026-12-17"
- },
- {
-  "id": "ec-20259",
-  "src": "ec",
-  "type": "Kommisjonens forslag",
-  "title": "EU-Australia Free Trade Agreement - agricultural products (proposal)",
-  "ref": "COM(2026)692",
-  "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/20259_en",
-  "dep": "Trade",
-  "frist": "14.01.2027",
-  "firstSeen": "2026-12-17"
- },
- {
-  "id": "ec-14364",
-  "src": "ec",
-  "type": "Utkast til rettsakt",
-  "title": "Revision of the Implementing Regulation on sustainability certification ",
-  "ref": "Ares(2024)5309493",
-  "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14364_en",
-  "dep": "Energy",
-  "frist": "28.01.2027",
+  "title": "Høring av utredningen av operapensjonsordningen",
+  "url": "https://www.regjeringen.no/no/dokumenter/horing-av-utredningen-av-operapensjonsordningen/id3197711/",
+  "dep": "Kultur- og likestillingsdepartementet",
+  "desc": "Kultur- og likestillingsdepartementet sender med dette på høring en ekstern utredning av operapensjonsordningen for de kunstnerisk ansatte ved Den Norske Opera & Ballett, som er omfattet av operapensjonsloven. Utredningen er utarbeidet av Menon",
+  "frist": "30.03.2027",
   "firstSeen": "2026-12-17"
  }
 ]
