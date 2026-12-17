@@ -401,12 +401,17 @@
       "title": "NOU 2022: 3 - På trygg grunn&#xD;"
     },
     "nou-2026-16": {
-      "status": "fetch-failed",
+      "status": "published",
       "title": "NOU 2026: 16 - En mer treffsikker bostøtte",
-      "error": "HTTP Error 403: Forbidden",
-      "updatedAt": "2026-12-16T10:49:07.573Z"
+      "chars": 29840,
+      "heading": "Kapittel 1 Innledning og sammendrag",
+      "source": "pdf",
+      "updatedAt": "2026-12-17T06:32:10.628Z",
+      "episodeUrl": "https://kilesersammendrag.podbean.com/e/nou-2026-16-%e2%80%93-en-mer-treffsikker-bost%c3%b8tte/"
     }
   },
-  "monthlyChars": {},
+  "monthlyChars": {
+    "2026-12": 29840
+  },
   "_info": "seeded = fantes i RSS-feeden da prosjektet startet 2026-11-29, leses ikke inn"
 }
