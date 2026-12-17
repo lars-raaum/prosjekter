@@ -1,6 +1,16 @@
 {
- "generated": "2026-12-17T11:45+01:00",
+ "generated": "2026-12-17T15:45+01:00",
  "items": [
+  {
+   "id": "reg-3197711",
+   "src": "reg",
+   "type": "Høring",
+   "title": "Høring av utredningen av operapensjonsordningen",
+   "url": "https://www.regjeringen.no/no/dokumenter/horing-av-utredningen-av-operapensjonsordningen/id3197711/",
+   "dep": "Kultur- og likestillingsdepartementet",
+   "desc": "Kultur- og likestillingsdepartementet sender med dette på høring en ekstern utredning av operapensjonsordningen for de kunstnerisk ansatte ved Den Norske Opera & Ballett, som er omfattet av operapensjonsloven. Utredningen er utarbeidet av Menon",
+   "frist": "30.03.2027"
+  },
   {
    "id": "reg-3195313",
    "src": "reg",
