@@ -1,29 +1,84 @@
 {
- "generated": "2026-12-17T20:37+01:00",
+ "generated": "2026-12-18T13:17+01:00",
  "status": {
   "reg": {
    "ok": true,
-   "updated": "2026-12-17T15:45+01:00",
-   "count": 61,
+   "updated": "2026-12-18T11:45+01:00",
+   "count": 66,
    "via": "mac"
   },
   "sto": {
    "ok": true,
-   "updated": "2026-12-17T20:37+01:00",
+   "updated": "2026-12-18T13:17+01:00",
    "count": 48
   },
   "ec": {
    "ok": true,
-   "updated": "2026-12-17T20:37+01:00",
-   "count": 40
+   "updated": "2026-12-18T13:17+01:00",
+   "count": 38
   },
   "ep": {
-   "ok": true,
+   "ok": false,
    "updated": "2026-12-17T20:37+01:00",
-   "count": 1
+   "error": "TimeoutError: Page.wait_for_selector: Timeout 30000ms exceeded.\nCall log:\nwaiting for locator(\".es_product\") to be visible\n"
   }
  },
  "items": [
+  {
+   "id": "reg-3194206",
+   "src": "reg",
+   "type": "Høring",
+   "title": "Høring – Forslag til forskrifter om tildeling av tilskudd fra Fondet for forskningsavgift på landbruksprodukter og FoU-midler over jordbruksavtalen",
+   "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-til-forskrifter-om-tildeling-av-tilskudd-fra-fondet-for-forskningsavgift-pa-landbruksprodukter-og-fou-midler-over-jordbruksavtalen/id3194206/",
+   "dep": "Landbruks- og matdepartementet",
+   "desc": "Landbruks- og matdepartementet sender med dette på høring forslag til forskrift om tilskudd fra Fondet for forskningsavgift på landbruksprodukter og forskrift om tilskudd fra ordning med FoU-midler over jordbruksavtalen.",
+   "frist": "15.02.2027",
+   "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "reg-3197696",
+   "src": "reg",
+   "type": "Høring",
+   "title": "Høring - Endringer i valutaregisterloven - Utlendingsmyndighetenes tilgang til og bruk av opplysninger fra valutaregisteret",
+   "url": "https://www.regjeringen.no/no/dokumenter/horing-endringer-i-valutaregisterloven-utlendingsmyndighetenes-tilgang-til-og-bruk-av-opplysninger-fra-valutaregisteret/id3197696/",
+   "dep": "Justis- og beredskapsdepartementet",
+   "desc": "Justis- og beredskapsdepartementet sender med dette på høring forslag til endringer i valutaregisterloven om utlendingsmyndighetenes tilgang til og bruk av opplysninger fra valutaregisteret",
+   "frist": "18.03.2027",
+   "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "reg-3197713",
+   "src": "reg",
+   "type": "Høring",
+   "title": "Høring – forslag om at vindkraftverk unntas fra naturskadeforsikringsordningen, mv.",
+   "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-om-at-vindkraftverk-unntas-fra-naturskadeforsikringsordningen-mv/id3197713/",
+   "dep": "Justis- og beredskapsdepartementet",
+   "desc": "Justis- og beredskapsdepartementet sender på høring et forslag om at vindkraftverk unntas fra naturskadeforsikringsordningen, mv.",
+   "frist": "18.03.2027",
+   "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "reg-3197947",
+   "src": "reg",
+   "type": "Høring",
+   "title": "Høring – Endringer i forvaltningsloven og sektorlovgivningen i forbindelse med ikraftsetting av ny forvaltningslov",
+   "url": "https://www.regjeringen.no/no/dokumenter/horing-endringer-i-forvaltningsloven-og-sektorlovgivningen-i-forbindelse-med-ikraftsetting-av-ny-forvaltningslov/id3197947/",
+   "dep": "Justis- og beredskapsdepartementet",
+   "desc": "Justis- og beredskapsdepartementet sender med dette på høring forslag om endringer i forvaltningsloven og sektorlovgivningen i forbindelse med ikraftsetting av ny forvaltningslov",
+   "frist": "19.03.2027",
+   "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "reg-3197948",
+   "src": "reg",
+   "type": "Høring",
+   "title": "Høring - oppdatering av forskrift om ikke-samarbeidsvillige jurisdiksjoner for skatteformål",
+   "url": "https://www.regjeringen.no/no/dokumenter/horing-oppdatering-av-forskrift-om-ikke-samarbeidsvillige-jurisdiksjoner-for-skatteformal2/id3197948/",
+   "dep": "Finansdepartementet",
+   "desc": "Finansdepartementet sender med dette på høring et forslag om endringer i angivelsen av jurisdiksjoner i forskrift 1. juli 2025 nr. 1379 om ikke-samarbeidsvillige jurisdiksjoner for skatteformål §§ 3 og 4.",
+   "frist": "12.01.2027",
+   "firstSeen": "2026-12-18"
+  },
   {
    "id": "reg-3197711",
    "src": "reg",
@@ -1222,6 +1277,17 @@
    "firstSeen": "start"
   },
   {
+   "id": "ec-19073",
+   "src": "ec",
+   "type": "Innspill til initiativ",
+   "title": "Targeted revision and simplification of ReFuelEU Aviation Regulation",
+   "ref": "Ares(2026)7938149",
+   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19073_en",
+   "dep": "Transport",
+   "frist": "25.01.2027",
+   "firstSeen": "2026-12-18"
+  },
+  {
    "id": "ec-20156",
    "src": "ec",
    "type": "Innspill til initiativ",
@@ -1240,7 +1306,7 @@
    "ref": "COM(2026)692",
    "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/20259_en",
    "dep": "Trade",
-   "frist": "14.01.2027",
+   "frist": "15.01.2027",
    "firstSeen": "2026-12-17"
   },
   {
@@ -1519,39 +1585,6 @@
    "firstSeen": "start"
   },
   {
-   "id": "ec-16932",
-   "src": "ec",
-   "type": "Utkast til rettsakt",
-   "title": "CBAM declarations",
-   "ref": "Ares(2026)1634728",
-   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/16932_en",
-   "dep": "Customs, Taxation",
-   "frist": "17.12.2026",
-   "firstSeen": "start"
-  },
-  {
-   "id": "ec-17513",
-   "src": "ec",
-   "type": "Utkast til rettsakt",
-   "title": "European Health Data Space – common specifications for the European digital testing environment",
-   "ref": "Ares(2026)3142512",
-   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/17513_en",
-   "dep": "Public health",
-   "frist": "17.12.2026",
-   "firstSeen": "start"
-  },
-  {
-   "id": "ec-19054",
-   "src": "ec",
-   "type": "Innspill til initiativ",
-   "title": "Evaluation of the European integrated border management strategic policy cycle",
-   "ref": "Ares(2026)7797856",
-   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19054_en",
-   "dep": "Home affairs",
-   "frist": "17.12.2026",
-   "firstSeen": "start"
-  },
-  {
    "id": "ec-13535",
    "src": "ec",
    "type": "Kommisjonens forslag",
@@ -1559,7 +1592,7 @@
    "ref": "Ares(2022)5375434",
    "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/13535_en",
    "dep": "Consumers",
-   "frist": "11.02.2027",
+   "frist": "12.02.2027",
    "firstSeen": "start"
   },
   {
@@ -1647,7 +1680,7 @@
    "ref": "Ares(2025)576265",
    "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14511_en",
    "dep": "Single market",
-   "frist": "11.02.2027",
+   "frist": "12.02.2027",
    "firstSeen": "start"
   },
   {

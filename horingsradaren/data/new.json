@@ -1,13 +1,68 @@
 [
  {
-  "id": "reg-3197711",
+  "id": "reg-3194206",
   "src": "reg",
   "type": "Høring",
-  "title": "Høring av utredningen av operapensjonsordningen",
-  "url": "https://www.regjeringen.no/no/dokumenter/horing-av-utredningen-av-operapensjonsordningen/id3197711/",
-  "dep": "Kultur- og likestillingsdepartementet",
-  "desc": "Kultur- og likestillingsdepartementet sender med dette på høring en ekstern utredning av operapensjonsordningen for de kunstnerisk ansatte ved Den Norske Opera & Ballett, som er omfattet av operapensjonsloven. Utredningen er utarbeidet av Menon",
-  "frist": "30.03.2027",
-  "firstSeen": "2026-12-17"
+  "title": "Høring – Forslag til forskrifter om tildeling av tilskudd fra Fondet for forskningsavgift på landbruksprodukter og FoU-midler over jordbruksavtalen",
+  "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-til-forskrifter-om-tildeling-av-tilskudd-fra-fondet-for-forskningsavgift-pa-landbruksprodukter-og-fou-midler-over-jordbruksavtalen/id3194206/",
+  "dep": "Landbruks- og matdepartementet",
+  "desc": "Landbruks- og matdepartementet sender med dette på høring forslag til forskrift om tilskudd fra Fondet for forskningsavgift på landbruksprodukter og forskrift om tilskudd fra ordning med FoU-midler over jordbruksavtalen.",
+  "frist": "15.02.2027",
+  "firstSeen": "2026-12-18"
+ },
+ {
+  "id": "reg-3197696",
+  "src": "reg",
+  "type": "Høring",
+  "title": "Høring - Endringer i valutaregisterloven - Utlendingsmyndighetenes tilgang til og bruk av opplysninger fra valutaregisteret",
+  "url": "https://www.regjeringen.no/no/dokumenter/horing-endringer-i-valutaregisterloven-utlendingsmyndighetenes-tilgang-til-og-bruk-av-opplysninger-fra-valutaregisteret/id3197696/",
+  "dep": "Justis- og beredskapsdepartementet",
+  "desc": "Justis- og beredskapsdepartementet sender med dette på høring forslag til endringer i valutaregisterloven om utlendingsmyndighetenes tilgang til og bruk av opplysninger fra valutaregisteret",
+  "frist": "18.03.2027",
+  "firstSeen": "2026-12-18"
+ },
+ {
+  "id": "reg-3197713",
+  "src": "reg",
+  "type": "Høring",
+  "title": "Høring – forslag om at vindkraftverk unntas fra naturskadeforsikringsordningen, mv.",
+  "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-om-at-vindkraftverk-unntas-fra-naturskadeforsikringsordningen-mv/id3197713/",
+  "dep": "Justis- og beredskapsdepartementet",
+  "desc": "Justis- og beredskapsdepartementet sender på høring et forslag om at vindkraftverk unntas fra naturskadeforsikringsordningen, mv.",
+  "frist": "18.03.2027",
+  "firstSeen": "2026-12-18"
+ },
+ {
+  "id": "reg-3197947",
+  "src": "reg",
+  "type": "Høring",
+  "title": "Høring – Endringer i forvaltningsloven og sektorlovgivningen i forbindelse med ikraftsetting av ny forvaltningslov",
+  "url": "https://www.regjeringen.no/no/dokumenter/horing-endringer-i-forvaltningsloven-og-sektorlovgivningen-i-forbindelse-med-ikraftsetting-av-ny-forvaltningslov/id3197947/",
+  "dep": "Justis- og beredskapsdepartementet",
+  "desc": "Justis- og beredskapsdepartementet sender med dette på høring forslag om endringer i forvaltningsloven og sektorlovgivningen i forbindelse med ikraftsetting av ny forvaltningslov",
+  "frist": "19.03.2027",
+  "firstSeen": "2026-12-18"
+ },
+ {
+  "id": "reg-3197948",
+  "src": "reg",
+  "type": "Høring",
+  "title": "Høring - oppdatering av forskrift om ikke-samarbeidsvillige jurisdiksjoner for skatteformål",
+  "url": "https://www.regjeringen.no/no/dokumenter/horing-oppdatering-av-forskrift-om-ikke-samarbeidsvillige-jurisdiksjoner-for-skatteformal2/id3197948/",
+  "dep": "Finansdepartementet",
+  "desc": "Finansdepartementet sender med dette på høring et forslag om endringer i angivelsen av jurisdiksjoner i forskrift 1. juli 2025 nr. 1379 om ikke-samarbeidsvillige jurisdiksjoner for skatteformål §§ 3 og 4.",
+  "frist": "12.01.2027",
+  "firstSeen": "2026-12-18"
+ },
+ {
+  "id": "ec-19073",
+  "src": "ec",
+  "type": "Innspill til initiativ",
+  "title": "Targeted revision and simplification of ReFuelEU Aviation Regulation",
+  "ref": "Ares(2026)7938149",
+  "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19073_en",
+  "dep": "Transport",
+  "frist": "25.01.2027",
+  "firstSeen": "2026-12-18"
  }
 ]
