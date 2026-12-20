@@ -1,0 +1,133 @@
+{
+  "checks": [
+    {
+      "checkTime": "2026-12-20T05:01:40.588Z",
+      "mode": "all",
+      "totalChecked": 12,
+      "availableCount": 4,
+      "errorCount": 0,
+      "results": [
+        {
+          "cabin": "Fuglemyrhytta",
+          "cabinId": "101209",
+          "startDate": "2026-12-25",
+          "endDate": "2026-12-26",
+          "url": "https://hyttebestilling.dnt.no/hytte/101209?startDate=2026-12-25&endDate=2026-12-26",
+          "isAvailable": false,
+          "availableCount": 0,
+          "totalCount": 1
+        },
+        {
+          "cabin": "Fuglemyrhytta",
+          "cabinId": "101209",
+          "startDate": "2026-12-26",
+          "endDate": "2026-12-27",
+          "url": "https://hyttebestilling.dnt.no/hytte/101209?startDate=2026-12-26&endDate=2026-12-27",
+          "isAvailable": false,
+          "availableCount": 0,
+          "totalCount": 1
+        },
+        {
+          "cabin": "Fuglemyrhytta",
+          "cabinId": "101209",
+          "startDate": "2027-01-01",
+          "endDate": "2027-01-02",
+          "url": "https://hyttebestilling.dnt.no/hytte/101209?startDate=2027-01-01&endDate=2027-01-02",
+          "isAvailable": false,
+          "availableCount": 0,
+          "totalCount": 1
+        },
+        {
+          "cabin": "Fuglemyrhytta",
+          "cabinId": "101209",
+          "startDate": "2027-01-02",
+          "endDate": "2027-01-03",
+          "url": "https://hyttebestilling.dnt.no/hytte/101209?startDate=2027-01-02&endDate=2027-01-03",
+          "isAvailable": false,
+          "availableCount": 0,
+          "totalCount": 1
+        },
+        {
+          "cabin": "Gressholmen - Styrbord",
+          "cabinId": "101024831",
+          "startDate": "2026-12-25",
+          "endDate": "2026-12-26",
+          "url": "https://hyttebestilling.dnt.no/hytte/101024831?startDate=2026-12-25&endDate=2026-12-26",
+          "isAvailable": true,
+          "availableCount": 1,
+          "totalCount": 1
+        },
+        {
+          "cabin": "Gressholmen - Styrbord",
+          "cabinId": "101024831",
+          "startDate": "2026-12-26",
+          "endDate": "2026-12-27",
+          "url": "https://hyttebestilling.dnt.no/hytte/101024831?startDate=2026-12-26&endDate=2026-12-27",
+          "isAvailable": true,
+          "availableCount": 1,
+          "totalCount": 1
+        },
+        {
+          "cabin": "Gressholmen - Styrbord",
+          "cabinId": "101024831",
+          "startDate": "2027-01-01",
+          "endDate": "2027-01-02",
+          "url": "https://hyttebestilling.dnt.no/hytte/101024831?startDate=2027-01-01&endDate=2027-01-02",
+          "isAvailable": true,
+          "availableCount": 1,
+          "totalCount": 1
+        },
+        {
+          "cabin": "Gressholmen - Styrbord",
+          "cabinId": "101024831",
+          "startDate": "2027-01-02",
+          "endDate": "2027-01-03",
+          "url": "https://hyttebestilling.dnt.no/hytte/101024831?startDate=2027-01-02&endDate=2027-01-03",
+          "isAvailable": false,
+          "availableCount": 0,
+          "totalCount": 1
+        },
+        {
+          "cabin": "Skjennungsvolden",
+          "cabinId": "101233402",
+          "startDate": "2026-12-25",
+          "endDate": "2026-12-26",
+          "url": "https://hyttebestilling.dnt.no/hytte/101233402?startDate=2026-12-25&endDate=2026-12-26",
+          "isAvailable": false,
+          "availableCount": 0,
+          "totalCount": 1
+        },
+        {
+          "cabin": "Skjennungsvolden",
+          "cabinId": "101233402",
+          "startDate": "2026-12-26",
+          "endDate": "2026-12-27",
+          "url": "https://hyttebestilling.dnt.no/hytte/101233402?startDate=2026-12-26&endDate=2026-12-27",
+          "isAvailable": false,
+          "availableCount": 0,
+          "totalCount": 1
+        },
+        {
+          "cabin": "Skjennungsvolden",
+          "cabinId": "101233402",
+          "startDate": "2027-01-01",
+          "endDate": "2027-01-02",
+          "url": "https://hyttebestilling.dnt.no/hytte/101233402?startDate=2027-01-01&endDate=2027-01-02",
+          "isAvailable": true,
+          "availableCount": 1,
+          "totalCount": 1
+        },
+        {
+          "cabin": "Skjennungsvolden",
+          "cabinId": "101233402",
+          "startDate": "2027-01-02",
+          "endDate": "2027-01-03",
+          "url": "https://hyttebestilling.dnt.no/hytte/101233402?startDate=2027-01-02&endDate=2027-01-03",
+          "isAvailable": false,
+          "availableCount": 0,
+          "totalCount": 1
+        }
+      ]
+    }
+  ]
+}
