@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-18T20:36+01:00",
+ "generated": "2026-12-21T15:40+01:00",
  "status": {
   "reg": {
    "ok": true,
-   "updated": "2026-12-18T11:45+01:00",
-   "count": 66,
+   "updated": "2026-12-21T11:45+01:00",
+   "count": 70,
    "via": "mac"
   },
   "sto": {
    "ok": true,
-   "updated": "2026-12-18T20:36+01:00",
-   "count": 48
+   "updated": "2026-12-21T15:40+01:00",
+   "count": 45
   },
   "ec": {
    "ok": true,
-   "updated": "2026-12-18T20:36+01:00",
+   "updated": "2026-12-21T15:40+01:00",
    "count": 38
   },
   "ep": {
@@ -24,6 +24,61 @@
   }
  },
  "items": [
+  {
+   "id": "reg-3198250",
+   "src": "reg",
+   "type": "Høring",
+   "title": "Høring av ekspertpanelets rapport om ivaretakelse av barn og unge med rusmiddelproblemer",
+   "url": "https://www.regjeringen.no/no/dokumenter/horing-av-ekspertpanelets-rapport-om-ivaretakelse-av-barn-og-unge-med-rusmiddelproblemer/id3198250/",
+   "dep": "Helse- og omsorgsdepartementet",
+   "desc": "Helse- og omsorgsdepartementet og Barne- og familiedepartementet sender med dette rapporten Felles ivaretakelse av barn med et problematisk forhold til rusmidler på offentlig høring.",
+   "frist": "28.02.2027",
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "id": "reg-3197518",
+   "src": "reg",
+   "type": "Høring",
+   "title": "Høring av forslag til ny forskrift om måling og fakturering av varme, kjøling og varmt tappevann",
+   "url": "https://www.regjeringen.no/no/dokumenter/horing-av-forslag-til-ny-forskrift-om-maling-og-fakturering-av-varme-kjoling-og-varmt-tappevann/id3197518/",
+   "dep": "Energidepartementet",
+   "desc": "Energidepartementet sender med dette på høring forslag til ny forskrift om måling og fakturering av varme, kjøling og varmt tappevann.",
+   "frist": "26.02.2027",
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "id": "reg-3198084",
+   "src": "reg",
+   "type": "Høring",
+   "title": "Høring - forslag til endringer i prosesslovgivningen (adgangen til å kreve en sak i forliksrådet innstilt, rettspsykiatrisk sakkyndiges innhenting av taushetsbelagte helseopplysninger mv)",
+   "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endringer-i-prosesslovgivningen-adgangen-til-a-kreve-en-sak-i-forliksradet-innstilt-rettspsykiatrisk-sakkyndiges-innhenting-av-taushetsbelagte-helseopplysninger-mv/id3198084/",
+   "dep": "Justis- og beredskapsdepartementet",
+   "desc": "Justis- og beredskapsdepartementet sender med dette på høring forslag til endringer i domstolloven, straffeprosessloven og tvisteloven.",
+   "frist": "01.04.2027",
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "id": "reg-3197165",
+   "src": "reg",
+   "type": "Høring",
+   "title": "Høring – forslag til ny lov om Frivillighetsregisteret og nye forskrifter til loven mv.",
+   "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-til-ny-lov-om-frivillighetsregisteret-og-nye-forskrifter-til-loven-mv/id3197165/",
+   "dep": "Kultur- og likestillingsdepartementet",
+   "desc": "Lov- og forskriftsforslagene er en oppfølging av regjeringens frivillighetspolitikk og Stortingets anmodningsvedtak med vekt på forenkling og samordning av regelverk for frivillig sektor.",
+   "frist": "18.03.2027",
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "id": "reg-3197982",
+   "src": "reg",
+   "type": "Høring",
+   "title": "Høring av forslag til forskrift til mineralloven om nasjonal sikkerhet",
+   "url": "https://www.regjeringen.no/no/dokumenter/horing-av-forslag-til-forskrift-til-mineralloven-om-nasjonal-sikkerhet/id3197982/",
+   "dep": "Nærings- og fiskeridepartementet",
+   "desc": "Nærings- og fiskeridepartementet sender med dette på høring forslag til forskrift til mineralloven om nasjonal sikkerhet. Forskriften utfyller § 1-9 i ny minerallov, som trådte i kraft 1. juli 2026.",
+   "frist": "18.02.2027",
+   "firstSeen": "2026-12-21"
+  },
   {
    "id": "reg-3194206",
    "src": "reg",
@@ -487,17 +542,6 @@
    "firstSeen": "start"
   },
   {
-   "id": "reg-3191007",
-   "src": "reg",
-   "type": "Høring",
-   "title": "Høring - forslag til endringer i forskrift om tilskudd til sysselsetting av arbeidstakere til sjøs",
-   "url": "https://www.regjeringen.no/no/dokumenter/horing3/id3191007/",
-   "dep": "Nærings- og fiskeridepartementet",
-   "desc": "Nærings- og fiskeridepartementet sender med dette på høring forslag til endringer i forskrift om tilskudd til sysselsetting av arbeidstakere til sjøs",
-   "frist": "18.12.2026",
-   "firstSeen": "start"
-  },
-  {
    "id": "reg-3190689",
    "src": "reg",
    "type": "Høring",
@@ -764,60 +808,6 @@
     {
      "sted": "skriftlig",
      "tid": "18.01.2027"
-    }
-   ],
-   "firstSeen": "2026-12-02"
-  },
-  {
-   "id": "sto-10006040",
-   "src": "sto",
-   "type": "Skriftlig høring",
-   "title": "Representantforslag om å bygge 30 000 boliger for førstegangsetablerere",
-   "ref": "Dokument 8:53 S (2026–2027)",
-   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200527",
-   "dep": "Kommunal- og forvaltningskomiteen",
-   "frist": "18.12.2026",
-   "skriftlig": true,
-   "tider": [
-    {
-     "sted": "skriftlig",
-     "tid": "18.12.2026"
-    }
-   ],
-   "firstSeen": "2026-12-02"
-  },
-  {
-   "id": "sto-10006041",
-   "src": "sto",
-   "type": "Skriftlig høring",
-   "title": "Representantforslag om en slankere og mer effektiv stat",
-   "ref": "Dokument 8:42 S (2026–2027)",
-   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200512",
-   "dep": "Kommunal- og forvaltningskomiteen",
-   "frist": "18.12.2026",
-   "skriftlig": true,
-   "tider": [
-    {
-     "sted": "skriftlig",
-     "tid": "18.12.2026"
-    }
-   ],
-   "firstSeen": "2026-12-02"
-  },
-  {
-   "id": "sto-10006042",
-   "src": "sto",
-   "type": "Skriftlig høring",
-   "title": "Representantforslag om at Norge skal bli det sjette landet i Europas nye retursamarbeid",
-   "ref": "Dokument 8:52 S (2026–2027)",
-   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200526",
-   "dep": "Kommunal- og forvaltningskomiteen",
-   "frist": "18.12.2026",
-   "skriftlig": true,
-   "tider": [
-    {
-     "sted": "skriftlig",
-     "tid": "18.12.2026"
     }
    ],
    "firstSeen": "2026-12-02"
@@ -1306,7 +1296,7 @@
    "ref": "COM(2026)692",
    "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/20259_en",
    "dep": "Trade",
-   "frist": "15.01.2027",
+   "frist": "18.01.2027",
    "firstSeen": "2026-12-17"
   },
   {
@@ -1592,7 +1582,7 @@
    "ref": "Ares(2022)5375434",
    "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/13535_en",
    "dep": "Consumers",
-   "frist": "12.02.2027",
+   "frist": "15.02.2027",
    "firstSeen": "start"
   },
   {
@@ -1680,7 +1670,7 @@
    "ref": "Ares(2025)576265",
    "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14511_en",
    "dep": "Single market",
-   "frist": "12.02.2027",
+   "frist": "15.02.2027",
    "firstSeen": "start"
   },
   {
