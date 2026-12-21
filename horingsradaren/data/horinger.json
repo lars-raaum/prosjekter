@@ -1,21 +1,21 @@
 {
- "generated": "2026-12-21T15:40+01:00",
+ "generated": "2026-12-21T23:26+01:00",
  "status": {
   "reg": {
    "ok": true,
-   "updated": "2026-12-21T11:45+01:00",
-   "count": 70,
+   "updated": "2026-12-21T15:45+01:00",
+   "count": 72,
    "via": "mac"
   },
   "sto": {
    "ok": true,
-   "updated": "2026-12-21T15:40+01:00",
+   "updated": "2026-12-21T23:26+01:00",
    "count": 45
   },
   "ec": {
    "ok": true,
-   "updated": "2026-12-21T15:40+01:00",
-   "count": 38
+   "updated": "2026-12-21T23:26+01:00",
+   "count": 40
   },
   "ep": {
    "ok": false,
@@ -24,6 +24,28 @@
   }
  },
  "items": [
+  {
+   "id": "reg-3197904",
+   "src": "reg",
+   "type": "Høring",
+   "title": "Høring- forslag om å gjøre regelverket for sammenslutnings- og registerretten og regelverket for regnskap, bokføring og revisjon gjeldende på Svalbard",
+   "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-om-a-gjore-regelverket-for-sammenslutnings-og-registerretten-og-regelverket-for-regnskap-bokforing-og-revisjon-gjeldende-pa-svalbard/id3197904/",
+   "dep": "Nærings- og fiskeridepartementet",
+   "desc": "Nærings- og fiskeridepartementet og Finansdepartementet sender med dette på alminnelig høring forslag om å gjøre regelverket for sammenslutnings- og registerretten og regelverket for regnskap, bokføring og revisjon gjeldende på Svalbard.",
+   "frist": "22.03.2027",
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "id": "reg-3197703",
+   "src": "reg",
+   "type": "Høring",
+   "title": "Høring - forslag til endringer i grenseloven, grenseforskriften og politiregisterforskriften - gjennomføring av PNR-avtalen",
+   "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endringer-i-grenseloven-grenseforskriften-og-politiregisterforskriften-gjennomforing-av-pnr-avtalen/id3197703/",
+   "dep": "Justis- og beredskapsdepartementet",
+   "desc": "Justis- og beredskapsdepartementet sender med dette på høring forslag til endringer i grenseloven, grenseforskriften og politiregisterforskriften for å gjennomføre PNR-avtalen.",
+   "frist": "10.02.2027",
+   "firstSeen": "2026-12-21"
+  },
   {
    "id": "reg-3198250",
    "src": "reg",
@@ -1267,6 +1289,28 @@
    "firstSeen": "start"
   },
   {
+   "id": "ec-19592",
+   "src": "ec",
+   "type": "Utkast til rettsakt",
+   "title": "Revision of the production criteria for renewable fuels of non-biological origin",
+   "ref": "Ares(2026)9931329",
+   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19592_en",
+   "dep": "Energy",
+   "frist": "01.02.2027",
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "id": "ec-19515",
+   "src": "ec",
+   "type": "Utkast til rettsakt",
+   "title": "Merge of the methodologies for GHG emission savings for renewable fuels of non-biological origin and low-carbon fuels",
+   "ref": "Ares(2026)9722392",
+   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19515_en",
+   "dep": "Energy",
+   "frist": "01.02.2027",
+   "firstSeen": "2026-12-21"
+  },
+  {
    "id": "ec-19073",
    "src": "ec",
    "type": "Innspill til initiativ",
@@ -1582,7 +1626,7 @@
    "ref": "Ares(2022)5375434",
    "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/13535_en",
    "dep": "Consumers",
-   "frist": "15.02.2027",
+   "frist": "20.01.2027",
    "firstSeen": "start"
   },
   {

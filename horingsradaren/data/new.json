@@ -1,57 +1,46 @@
 [
  {
-  "id": "reg-3198250",
+  "id": "reg-3197904",
   "src": "reg",
   "type": "Høring",
-  "title": "Høring av ekspertpanelets rapport om ivaretakelse av barn og unge med rusmiddelproblemer",
-  "url": "https://www.regjeringen.no/no/dokumenter/horing-av-ekspertpanelets-rapport-om-ivaretakelse-av-barn-og-unge-med-rusmiddelproblemer/id3198250/",
-  "dep": "Helse- og omsorgsdepartementet",
-  "desc": "Helse- og omsorgsdepartementet og Barne- og familiedepartementet sender med dette rapporten Felles ivaretakelse av barn med et problematisk forhold til rusmidler på offentlig høring.",
-  "frist": "28.02.2027",
-  "firstSeen": "2026-12-21"
- },
- {
-  "id": "reg-3197518",
-  "src": "reg",
-  "type": "Høring",
-  "title": "Høring av forslag til ny forskrift om måling og fakturering av varme, kjøling og varmt tappevann",
-  "url": "https://www.regjeringen.no/no/dokumenter/horing-av-forslag-til-ny-forskrift-om-maling-og-fakturering-av-varme-kjoling-og-varmt-tappevann/id3197518/",
-  "dep": "Energidepartementet",
-  "desc": "Energidepartementet sender med dette på høring forslag til ny forskrift om måling og fakturering av varme, kjøling og varmt tappevann.",
-  "frist": "26.02.2027",
-  "firstSeen": "2026-12-21"
- },
- {
-  "id": "reg-3198084",
-  "src": "reg",
-  "type": "Høring",
-  "title": "Høring - forslag til endringer i prosesslovgivningen (adgangen til å kreve en sak i forliksrådet innstilt, rettspsykiatrisk sakkyndiges innhenting av taushetsbelagte helseopplysninger mv)",
-  "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endringer-i-prosesslovgivningen-adgangen-til-a-kreve-en-sak-i-forliksradet-innstilt-rettspsykiatrisk-sakkyndiges-innhenting-av-taushetsbelagte-helseopplysninger-mv/id3198084/",
-  "dep": "Justis- og beredskapsdepartementet",
-  "desc": "Justis- og beredskapsdepartementet sender med dette på høring forslag til endringer i domstolloven, straffeprosessloven og tvisteloven.",
-  "frist": "01.04.2027",
-  "firstSeen": "2026-12-21"
- },
- {
-  "id": "reg-3197165",
-  "src": "reg",
-  "type": "Høring",
-  "title": "Høring – forslag til ny lov om Frivillighetsregisteret og nye forskrifter til loven mv.",
-  "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-til-ny-lov-om-frivillighetsregisteret-og-nye-forskrifter-til-loven-mv/id3197165/",
-  "dep": "Kultur- og likestillingsdepartementet",
-  "desc": "Lov- og forskriftsforslagene er en oppfølging av regjeringens frivillighetspolitikk og Stortingets anmodningsvedtak med vekt på forenkling og samordning av regelverk for frivillig sektor.",
-  "frist": "18.03.2027",
-  "firstSeen": "2026-12-21"
- },
- {
-  "id": "reg-3197982",
-  "src": "reg",
-  "type": "Høring",
-  "title": "Høring av forslag til forskrift til mineralloven om nasjonal sikkerhet",
-  "url": "https://www.regjeringen.no/no/dokumenter/horing-av-forslag-til-forskrift-til-mineralloven-om-nasjonal-sikkerhet/id3197982/",
+  "title": "Høring- forslag om å gjøre regelverket for sammenslutnings- og registerretten og regelverket for regnskap, bokføring og revisjon gjeldende på Svalbard",
+  "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-om-a-gjore-regelverket-for-sammenslutnings-og-registerretten-og-regelverket-for-regnskap-bokforing-og-revisjon-gjeldende-pa-svalbard/id3197904/",
   "dep": "Nærings- og fiskeridepartementet",
-  "desc": "Nærings- og fiskeridepartementet sender med dette på høring forslag til forskrift til mineralloven om nasjonal sikkerhet. Forskriften utfyller § 1-9 i ny minerallov, som trådte i kraft 1. juli 2026.",
-  "frist": "18.02.2027",
+  "desc": "Nærings- og fiskeridepartementet og Finansdepartementet sender med dette på alminnelig høring forslag om å gjøre regelverket for sammenslutnings- og registerretten og regelverket for regnskap, bokføring og revisjon gjeldende på Svalbard.",
+  "frist": "22.03.2027",
+  "firstSeen": "2026-12-21"
+ },
+ {
+  "id": "reg-3197703",
+  "src": "reg",
+  "type": "Høring",
+  "title": "Høring - forslag til endringer i grenseloven, grenseforskriften og politiregisterforskriften - gjennomføring av PNR-avtalen",
+  "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endringer-i-grenseloven-grenseforskriften-og-politiregisterforskriften-gjennomforing-av-pnr-avtalen/id3197703/",
+  "dep": "Justis- og beredskapsdepartementet",
+  "desc": "Justis- og beredskapsdepartementet sender med dette på høring forslag til endringer i grenseloven, grenseforskriften og politiregisterforskriften for å gjennomføre PNR-avtalen.",
+  "frist": "10.02.2027",
+  "firstSeen": "2026-12-21"
+ },
+ {
+  "id": "ec-19592",
+  "src": "ec",
+  "type": "Utkast til rettsakt",
+  "title": "Revision of the production criteria for renewable fuels of non-biological origin",
+  "ref": "Ares(2026)9931329",
+  "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19592_en",
+  "dep": "Energy",
+  "frist": "01.02.2027",
+  "firstSeen": "2026-12-21"
+ },
+ {
+  "id": "ec-19515",
+  "src": "ec",
+  "type": "Utkast til rettsakt",
+  "title": "Merge of the methodologies for GHG emission savings for renewable fuels of non-biological origin and low-carbon fuels",
+  "ref": "Ares(2026)9722392",
+  "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19515_en",
+  "dep": "Energy",
+  "frist": "01.02.2027",
   "firstSeen": "2026-12-21"
  }
 ]
