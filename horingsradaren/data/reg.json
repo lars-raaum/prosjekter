@@ -1,6 +1,16 @@
 {
- "generated": "2026-12-21T06:45+01:00",
+ "generated": "2026-12-21T11:45+01:00",
  "items": [
+  {
+   "id": "reg-3198250",
+   "src": "reg",
+   "type": "Høring",
+   "title": "Høring av ekspertpanelets rapport om ivaretakelse av barn og unge med rusmiddelproblemer",
+   "url": "https://www.regjeringen.no/no/dokumenter/horing-av-ekspertpanelets-rapport-om-ivaretakelse-av-barn-og-unge-med-rusmiddelproblemer/id3198250/",
+   "dep": "Helse- og omsorgsdepartementet",
+   "desc": "Helse- og omsorgsdepartementet og Barne- og familiedepartementet sender med dette rapporten Felles ivaretakelse av barn med et problematisk forhold til rusmidler på offentlig høring.",
+   "frist": "28.02.2027"
+  },
   {
    "id": "reg-3197518",
    "src": "reg",
