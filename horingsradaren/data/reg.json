@@ -1,6 +1,26 @@
 {
- "generated": "2026-12-21T11:45+01:00",
+ "generated": "2026-12-21T15:45+01:00",
  "items": [
+  {
+   "id": "reg-3197904",
+   "src": "reg",
+   "type": "Høring",
+   "title": "Høring- forslag om å gjøre regelverket for sammenslutnings- og registerretten og regelverket for regnskap, bokføring og revisjon gjeldende på Svalbard",
+   "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-om-a-gjore-regelverket-for-sammenslutnings-og-registerretten-og-regelverket-for-regnskap-bokforing-og-revisjon-gjeldende-pa-svalbard/id3197904/",
+   "dep": "Nærings- og fiskeridepartementet",
+   "desc": "Nærings- og fiskeridepartementet og Finansdepartementet sender med dette på alminnelig høring forslag om å gjøre regelverket for sammenslutnings- og registerretten og regelverket for regnskap, bokføring og revisjon gjeldende på Svalbard.",
+   "frist": "22.03.2027"
+  },
+  {
+   "id": "reg-3197703",
+   "src": "reg",
+   "type": "Høring",
+   "title": "Høring - forslag til endringer i grenseloven, grenseforskriften og politiregisterforskriften - gjennomføring av PNR-avtalen",
+   "url": "https://www.regjeringen.no/no/dokumenter/horing-forslag-til-endringer-i-grenseloven-grenseforskriften-og-politiregisterforskriften-gjennomforing-av-pnr-avtalen/id3197703/",
+   "dep": "Justis- og beredskapsdepartementet",
+   "desc": "Justis- og beredskapsdepartementet sender med dette på høring forslag til endringer i grenseloven, grenseforskriften og politiregisterforskriften for å gjennomføre PNR-avtalen.",
+   "frist": "10.02.2027"
+  },
   {
    "id": "reg-3198250",
    "src": "reg",
