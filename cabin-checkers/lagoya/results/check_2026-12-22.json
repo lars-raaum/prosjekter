@@ -1,0 +1,12 @@
+{
+  "checks": [
+    {
+      "checkTime": "2026-12-22T05:31:11.651Z",
+      "mode": "cancellation-window",
+      "totalChecked": 0,
+      "availableCount": 0,
+      "errorCount": 0,
+      "results": []
+    }
+  ]
+}
