@@ -1,6 +1,16 @@
 {
- "generated": "2026-12-21T15:45+01:00",
+ "generated": "2026-12-22T11:45+01:00",
  "items": [
+  {
+   "id": "reg-3198289",
+   "src": "reg",
+   "type": "Høring",
+   "title": "Høring - forskrift om tilskudd til fellesanlegg for innfrysing av bær til industri",
+   "url": "https://www.regjeringen.no/no/dokumenter/horing-forskrift-om-tilskudd-til-fellesanlegg-for-innfrysing-av-bar-til-industri/id3198289/",
+   "dep": "Landbruks- og matdepartementet",
+   "desc": "Landbruks- og matdepartementet sender med dette forslag til forskrift om tilskudd til fellesanlegg for innfrysing av bær til industri på høring.",
+   "frist": "01.02.2027"
+  },
   {
    "id": "reg-3197904",
    "src": "reg",
@@ -700,16 +710,6 @@
    "dep": "Kunnskapsdepartementet",
    "desc": "Kunnskapsdepartementet sender med dette på høring forslag til to nye rammeplaner for lærerutdanningene: Forskrift om rammeplan for lærerutdanningene og forskrift om rammeplan for de samiske lærerutdanningene. Kunnskapsdepartementet foreslår at de to",
    "frist": "11.01.2027"
-  },
-  {
-   "id": "reg-3171614",
-   "src": "reg",
-   "type": "Høring",
-   "title": "Høring NOU 2026: 10 Fellesskolen Bærebjelken i framtidens samfunn",
-   "url": "https://www.regjeringen.no/no/dokumenter/horing-nou-2026-10-fellesskolen-barebjelken-i-framtidens-samfunn/id3171614/",
-   "dep": "Kunnskapsdepartementet",
-   "desc": "Kunnskapsdepartementet sender med dette NOU 2026: 10 Fellesskolen - Bærebjelken i framtidens samfunn på høring.",
-   "frist": "21.12.2026"
   },
   {
    "id": "reg-3173027",
