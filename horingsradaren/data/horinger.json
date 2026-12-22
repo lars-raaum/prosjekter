@@ -1,21 +1,21 @@
 {
- "generated": "2026-12-21T23:26+01:00",
+ "generated": "2026-12-22T14:46+01:00",
  "status": {
   "reg": {
    "ok": true,
-   "updated": "2026-12-21T15:45+01:00",
+   "updated": "2026-12-22T11:45+01:00",
    "count": 72,
    "via": "mac"
   },
   "sto": {
    "ok": true,
-   "updated": "2026-12-21T23:26+01:00",
-   "count": 45
+   "updated": "2026-12-22T14:46+01:00",
+   "count": 51
   },
   "ec": {
    "ok": true,
-   "updated": "2026-12-21T23:26+01:00",
-   "count": 40
+   "updated": "2026-12-22T14:46+01:00",
+   "count": 41
   },
   "ep": {
    "ok": false,
@@ -24,6 +24,17 @@
   }
  },
  "items": [
+  {
+   "id": "reg-3198289",
+   "src": "reg",
+   "type": "Høring",
+   "title": "Høring - forskrift om tilskudd til fellesanlegg for innfrysing av bær til industri",
+   "url": "https://www.regjeringen.no/no/dokumenter/horing-forskrift-om-tilskudd-til-fellesanlegg-for-innfrysing-av-bar-til-industri/id3198289/",
+   "dep": "Landbruks- og matdepartementet",
+   "desc": "Landbruks- og matdepartementet sender med dette forslag til forskrift om tilskudd til fellesanlegg for innfrysing av bær til industri på høring.",
+   "frist": "01.02.2027",
+   "firstSeen": "2026-12-22"
+  },
   {
    "id": "reg-3197904",
    "src": "reg",
@@ -795,17 +806,6 @@
    "firstSeen": "start"
   },
   {
-   "id": "reg-3171614",
-   "src": "reg",
-   "type": "Høring",
-   "title": "Høring NOU 2026: 10 Fellesskolen Bærebjelken i framtidens samfunn",
-   "url": "https://www.regjeringen.no/no/dokumenter/horing-nou-2026-10-fellesskolen-barebjelken-i-framtidens-samfunn/id3171614/",
-   "dep": "Kunnskapsdepartementet",
-   "desc": "Kunnskapsdepartementet sender med dette NOU 2026: 10 Fellesskolen - Bærebjelken i framtidens samfunn på høring.",
-   "frist": "21.12.2026",
-   "firstSeen": "start"
-  },
-  {
    "id": "reg-3173027",
    "src": "reg",
    "type": "Høring",
@@ -1267,6 +1267,114 @@
    "firstSeen": "2026-12-17"
   },
   {
+   "id": "sto-10006068",
+   "src": "sto",
+   "type": "Skriftlig høring",
+   "title": "Representantforslag om årlig framleggelse for Stortinget av vurdering av operativ evne (VOE) for Politiets sikkerhetstjeneste (PST)",
+   "ref": "Dokument 8:26 S (2026–2027)",
+   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200481",
+   "dep": "Justiskomiteen",
+   "frist": "12.01.2027",
+   "skriftlig": true,
+   "tider": [
+    {
+     "sted": "skriftlig",
+     "tid": "12.01.2027"
+    }
+   ],
+   "firstSeen": "2026-12-22"
+  },
+  {
+   "id": "sto-10006069",
+   "src": "sto",
+   "type": "Skriftlig høring",
+   "title": "Representantforslag om forsterket innsats mot menneskehandel, sexkjøp og ufrivillig prostitusjon",
+   "ref": "Dokument 8:16 S (2026–2027)",
+   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200461",
+   "dep": "Justiskomiteen",
+   "frist": "12.01.2027",
+   "skriftlig": true,
+   "tider": [
+    {
+     "sted": "skriftlig",
+     "tid": "12.01.2027"
+    }
+   ],
+   "firstSeen": "2026-12-22"
+  },
+  {
+   "id": "sto-10006070",
+   "src": "sto",
+   "type": "Skriftlig høring",
+   "title": "Representantforslag om en mer forutsigbar og åpen budsjettering av politiet basert på reelle behov",
+   "ref": "Dokument 8:35 S (2026–2027)",
+   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200496",
+   "dep": "Justiskomiteen",
+   "frist": "12.01.2027",
+   "skriftlig": true,
+   "tider": [
+    {
+     "sted": "skriftlig",
+     "tid": "12.01.2027"
+    }
+   ],
+   "firstSeen": "2026-12-22"
+  },
+  {
+   "id": "sto-10006071",
+   "src": "sto",
+   "type": "Skriftlig høring",
+   "title": "Representantforslag om å senke terskelen for fengsling av farlige ungdommer",
+   "ref": "Dokument 8:44 S (2026–2027)",
+   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200514",
+   "dep": "Justiskomiteen",
+   "frist": "12.01.2027",
+   "skriftlig": true,
+   "tider": [
+    {
+     "sted": "skriftlig",
+     "tid": "12.01.2027"
+    }
+   ],
+   "firstSeen": "2026-12-22"
+  },
+  {
+   "id": "sto-10006072",
+   "src": "sto",
+   "type": "Skriftlig høring",
+   "title": "Representantforslag om ei særlov om Vanvikansaka",
+   "ref": "Dokument 8:62 S (2026–2027)",
+   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200557",
+   "dep": "Justiskomiteen",
+   "frist": "12.01.2027",
+   "skriftlig": true,
+   "tider": [
+    {
+     "sted": "skriftlig",
+     "tid": "12.01.2027"
+    }
+   ],
+   "firstSeen": "2026-12-22"
+  },
+  {
+   "id": "sto-10006073",
+   "src": "sto",
+   "type": "Skriftlig høring",
+   "title": "Representantforslag om å beskytte ofrene for vold i nære relasjoner",
+   "ref": "Dokument 8:61 S (2026–2027)",
+   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=200555",
+   "dep": "Justiskomiteen",
+   "frist": "12.01.2027",
+   "skriftlig": true,
+   "tider": [
+    {
+     "sted": "skriftlig",
+     "tid": "12.01.2027"
+    }
+   ],
+   "firstSeen": "2026-12-22"
+  },
+  {
    "id": "sto-10005877",
    "src": "sto",
    "type": "Muntlig høring",
@@ -1287,6 +1395,39 @@
     }
    ],
    "firstSeen": "start"
+  },
+  {
+   "id": "ec-14807",
+   "src": "ec",
+   "type": "Kommisjonens forslag",
+   "title": "Revision of Regulation (EU)2019/1020 on market surveillance and compliance of products",
+   "ref": "Ares(2025)6196638",
+   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14807_en",
+   "dep": "Single market",
+   "frist": "16.02.2027",
+   "firstSeen": "2026-12-22"
+  },
+  {
+   "id": "ec-14608",
+   "src": "ec",
+   "type": "Kommisjonens forslag",
+   "title": "European Research Area (ERA) Act",
+   "ref": "Ares(2025)2474353",
+   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14608_en",
+   "dep": "Employment and social affairs, Research and innovation, Single market",
+   "frist": "16.02.2027",
+   "firstSeen": "2026-12-22"
+  },
+  {
+   "id": "ec-19936",
+   "src": "ec",
+   "type": "Innspill til initiativ",
+   "title": "European heatwave plan",
+   "ref": "Ares(2026)11021182",
+   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19936_en",
+   "dep": "Environment",
+   "frist": "27.01.2027",
+   "firstSeen": "2026-12-22"
   },
   {
    "id": "ec-19592",
@@ -1340,7 +1481,7 @@
    "ref": "COM(2026)692",
    "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/20259_en",
    "dep": "Trade",
-   "frist": "18.01.2027",
+   "frist": "19.01.2027",
    "firstSeen": "2026-12-17"
   },
   {
@@ -1597,28 +1738,6 @@
    "firstSeen": "start"
   },
   {
-   "id": "ec-17192",
-   "src": "ec",
-   "type": "Utkast til rettsakt",
-   "title": "European Health Data Space - Requirements for Secure Processing Environments",
-   "ref": "Ares(2026)2342306",
-   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/17192_en",
-   "dep": "Public health",
-   "frist": "21.12.2026",
-   "firstSeen": "start"
-  },
-  {
-   "id": "ec-17512",
-   "src": "ec",
-   "type": "Utkast til rettsakt",
-   "title": "European Health Data Space – European Electronic Health Exchange Format specifications",
-   "ref": "Ares(2026)3142472",
-   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/17512_en",
-   "dep": "Public health",
-   "frist": "21.12.2026",
-   "firstSeen": "start"
-  },
-  {
    "id": "ec-13535",
    "src": "ec",
    "type": "Kommisjonens forslag",
@@ -1714,7 +1833,7 @@
    "ref": "Ares(2025)576265",
    "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14511_en",
    "dep": "Single market",
-   "frist": "15.02.2027",
+   "frist": "16.02.2027",
    "firstSeen": "start"
   },
   {
