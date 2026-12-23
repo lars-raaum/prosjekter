@@ -1,6 +1,16 @@
 {
- "generated": "2026-12-22T11:45+01:00",
+ "generated": "2026-12-23T06:48+01:00",
  "items": [
+  {
+   "id": "reg-3197714",
+   "src": "reg",
+   "type": "Høring",
+   "title": "Høring - ny lov om registrering av ideelle velferdsaktører",
+   "url": "https://www.regjeringen.no/no/dokumenter/horing-ny-lov-om-registrering-av-ideelle-velferdsaktorer/id3197714/",
+   "dep": "Digitaliserings- og forvaltningsdepartementet",
+   "desc": "Digitaliserings- og forvaltningsdepartementet sender på høring forslag til ny lov om registrering av ideelle velferdsaktører. Lovforslaget inneholder en definisjon av ideell velferdsaktør og fastsetter de sentrale rettslige rammene for",
+   "frist": "21.03.2027"
+  },
   {
    "id": "reg-3198289",
    "src": "reg",
