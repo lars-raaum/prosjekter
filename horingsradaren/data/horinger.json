@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T21:29+01:00",
+ "generated": "2026-12-24T14:32+01:00",
  "status": {
   "reg": {
    "ok": true,
@@ -9,12 +9,12 @@
   },
   "sto": {
    "ok": true,
-   "updated": "2026-12-23T21:29+01:00",
+   "updated": "2026-12-24T14:32+01:00",
    "count": 50
   },
   "ec": {
    "ok": true,
-   "updated": "2026-12-23T21:29+01:00",
+   "updated": "2026-12-24T14:32+01:00",
    "count": 40
   },
   "ep": {
@@ -773,17 +773,6 @@
    "firstSeen": "start"
   },
   {
-   "id": "reg-3173007",
-   "src": "reg",
-   "type": "Høring",
-   "title": "Høring - endringer i sykepleieres og farmasøyters rett til å rekvirere vaksiner",
-   "url": "https://www.regjeringen.no/no/dokumenter/horing-endringer-i-sykepleieres-og-farmasoyters-rett-til-a-rekvirere-vaksiner/id3173007/",
-   "dep": "Helse- og omsorgsdepartementet",
-   "desc": "Helse- og omsorgsdepartementet sender med dette på høring forslag til endringer i sykepleieres og farmasøyters rett til å rekvirere vaksiner. Endringene foreslås gjennomført ved endringer i forskrift om rekvirering og utlevering av legemidler m.m.",
-   "frist": "23.12.2026",
-   "firstSeen": "start"
-  },
-  {
    "id": "reg-3173330",
    "src": "reg",
    "type": "Høring",
@@ -1397,7 +1386,7 @@
    "ref": "Ares(2025)6196638",
    "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14807_en",
    "dep": "Single market",
-   "frist": "17.02.2027",
+   "frist": "18.02.2027",
    "firstSeen": "2026-12-22"
   },
   {
@@ -1408,7 +1397,7 @@
    "ref": "Ares(2025)2474353",
    "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14608_en",
    "dep": "Employment and social affairs, Research and innovation, Single market",
-   "frist": "17.02.2027",
+   "frist": "18.02.2027",
    "firstSeen": "2026-12-22"
   },
   {
@@ -1474,7 +1463,7 @@
    "ref": "COM(2026)692",
    "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/20259_en",
    "dep": "Trade",
-   "frist": "20.01.2027",
+   "frist": "21.01.2027",
    "firstSeen": "2026-12-17"
   },
   {
@@ -1815,7 +1804,7 @@
    "ref": "Ares(2025)576265",
    "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14511_en",
    "dep": "Single market",
-   "frist": "17.02.2027",
+   "frist": "18.02.2027",
    "firstSeen": "start"
   },
   {
