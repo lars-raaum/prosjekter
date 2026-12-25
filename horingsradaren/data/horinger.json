@@ -1,19 +1,19 @@
 {
- "generated": "2026-12-25T14:23+01:00",
+ "generated": "2026-12-25T21:28+01:00",
  "status": {
   "reg": {
    "ok": false,
    "updated": "2026-12-23T15:55+01:00",
-   "error": "RuntimeError: direkte henting feilet (regjeringen.no svarte 403 også i nettleser) og data/reg.json er 46 timer gammel"
+   "error": "RuntimeError: direkte henting feilet (regjeringen.no svarte 403 også i nettleser) og data/reg.json er 54 timer gammel"
   },
   "sto": {
    "ok": true,
-   "updated": "2026-12-25T14:23+01:00",
+   "updated": "2026-12-25T21:28+01:00",
    "count": 50
   },
   "ec": {
    "ok": true,
-   "updated": "2026-12-25T14:23+01:00",
+   "updated": "2026-12-25T21:28+01:00",
    "count": 36
   },
   "ep": {
