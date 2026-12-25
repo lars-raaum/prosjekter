@@ -1,21 +1,20 @@
 {
- "generated": "2026-12-24T21:30+01:00",
+ "generated": "2026-12-25T14:23+01:00",
  "status": {
   "reg": {
-   "ok": true,
+   "ok": false,
    "updated": "2026-12-23T15:55+01:00",
-   "count": 73,
-   "via": "mac"
+   "error": "RuntimeError: direkte henting feilet (regjeringen.no svarte 403 også i nettleser) og data/reg.json er 46 timer gammel"
   },
   "sto": {
    "ok": true,
-   "updated": "2026-12-24T21:30+01:00",
+   "updated": "2026-12-25T14:23+01:00",
    "count": 50
   },
   "ec": {
    "ok": true,
-   "updated": "2026-12-24T21:30+01:00",
-   "count": 40
+   "updated": "2026-12-25T14:23+01:00",
+   "count": 36
   },
   "ep": {
    "ok": false,
@@ -1386,7 +1385,7 @@
    "ref": "Ares(2025)6196638",
    "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14807_en",
    "dep": "Single market",
-   "frist": "18.02.2027",
+   "frist": "19.02.2027",
    "firstSeen": "2026-12-22"
   },
   {
@@ -1397,7 +1396,7 @@
    "ref": "Ares(2025)2474353",
    "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14608_en",
    "dep": "Employment and social affairs, Research and innovation, Single market",
-   "frist": "18.02.2027",
+   "frist": "19.02.2027",
    "firstSeen": "2026-12-22"
   },
   {
@@ -1463,7 +1462,7 @@
    "ref": "COM(2026)692",
    "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/20259_en",
    "dep": "Trade",
-   "frist": "21.01.2027",
+   "frist": "22.01.2027",
    "firstSeen": "2026-12-17"
   },
   {
@@ -1654,39 +1653,6 @@
    "firstSeen": "2026-11-30"
   },
   {
-   "id": "ec-14387",
-   "src": "ec",
-   "type": "Utkast til rettsakt",
-   "title": "Uniform rules on good manufacturing practice for inactivated autogenous veterinary vaccines ",
-   "ref": "Ares(2024)6117106",
-   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14387_en",
-   "dep": "Food safety, Public health",
-   "frist": "24.12.2026",
-   "firstSeen": "2026-11-26"
-  },
-  {
-   "id": "ec-16652",
-   "src": "ec",
-   "type": "Utkast til rettsakt",
-   "title": "Conditions for antimicrobial use in food-producing aquatic species outside the terms of the marketing authorisation",
-   "ref": "Ares(2026)1028656",
-   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/16652_en",
-   "dep": "Food safety, Public health",
-   "frist": "24.12.2026",
-   "firstSeen": "2026-11-26"
-  },
-  {
-   "id": "ec-13991",
-   "src": "ec",
-   "type": "Utkast til rettsakt",
-   "title": "List of substances which may be used in food-producing aquatic species",
-   "ref": "Ares(2023)6931679",
-   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/13991_en",
-   "dep": "Food safety, Public health",
-   "frist": "24.12.2026",
-   "firstSeen": "2026-11-26"
-  },
-  {
    "id": "ec-17993",
    "src": "ec",
    "type": "Innspill til initiativ",
@@ -1804,18 +1770,7 @@
    "ref": "Ares(2025)576265",
    "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14511_en",
    "dep": "Single market",
-   "frist": "18.02.2027",
-   "firstSeen": "start"
-  },
-  {
-   "id": "ec-15492",
-   "src": "ec",
-   "type": "Kommisjonens forslag",
-   "title": "Revision of EU rules on public procurement",
-   "ref": "Ares(2025)9170767",
-   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/15492_en",
-   "dep": "Single market",
-   "frist": "24.12.2026",
+   "frist": "19.02.2027",
    "firstSeen": "start"
   },
   {
