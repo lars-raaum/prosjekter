@@ -47,10 +47,36 @@ for r in les('anslag'):
                 'folketrygd_anslag': f(t_a), 'folketrygd_utfall': f(t_u), 'handlingsrom_anslag': f(A), 'handlingsrom_utfall': f(U),
                 'handlingsrom_utfall_ssb_folketrygd': f(U2), 'avvik': f(U - A) if alt else None})
 
+# 2018-2024: rå tall og tall uten koronatiltak og Ukraina-støtte. NB 2027s deflator, faste priser i budsjettåret.
+D27, KOR, UKR, L20 = map(kol, ('budsjettdeflator_2027', 'koronatiltak', 'ukraina_bevilgning', 'netto_skattelette_2020_2027'))
+RENS = {y: UND[y] - KOR.get(y, 0) - UKR.get(y, 0) for y in D27}
+LET = {**LETTE, **L20}
+# Gul boks snittrealvekst: 2,5 % 2017-2021, 1,9 % 2021-2026, 1,6 % 2026-2027 (Gul bok 2027 tab. 4.2)
+FTV = {y: .025 if y <= 2021 else .019 if y <= 2026 else .016 for y in range(2018, 2028)}
+def vekst27(s, a, b, basis): return (s[b] / D27[b] - s[a] / D27[a]) * D27[basis] / (b - a)
+def periode(a, b, basis=None):
+    k = basis or a
+    ft = FT[a] / D27[a] * D27[k]; n = ft
+    for y in range(a + 1, b + 1): n *= 1 + FTV[y]
+    u = {'skatt_brutto': vekst27(SKATT, a, b, k), 'fond': vekst27(UND, a, b, k), 'fond_rens': vekst27(RENS, a, b, k), 'folketrygd': (n - ft) / (b - a)}
+    u['skatt'] = u['skatt_brutto'] + sum(LET.get(y, 0) / D27[y] * D27[k] for y in range(a + 1, b + 1)) / (b - a)
+    return u
+rad2 = []
+for r in les('anslag_2018_2024'):
+    v = int(r['argang']); b = v + 3; p = D27[v] / D27[int(r['prisaar'])]; u = periode(v, b)
+    lav = lambda k: (r[k + '_lav'] + r[k + '_hoy']) / 2 * (p if r['prisaar'] != v else 1)
+    A = lav('skatt') + lav('fond') - r['folketrygd_mrd']
+    ro = lambda x: round(x, 1)
+    rad2.append({'argang': v, 'kilde': r['kilde'], 'vindu': f'{v}-{b}', 'skatt_anslag': ro(lav('skatt')), 'skatt_utfall': ro(u['skatt']), 'skatt_utfall_ujustert': ro(u['skatt_brutto']),
+                 'fond_anslag': ro(lav('fond')), 'fond_utfall': ro(u['fond']), 'fond_utfall_uten_korona_ukraina': ro(u['fond_rens']),
+                 'folketrygd_anslag': ro(r['folketrygd_mrd']), 'folketrygd_utfall': ro(u['folketrygd']), 'handlingsrom_anslag': ro(A),
+                 'handlingsrom_utfall': ro(u['skatt'] + u['fond'] - u['folketrygd']), 'handlingsrom_utfall_uten_korona_ukraina': ro(u['skatt'] + u['fond_rens'] - u['folketrygd'])})
+
 def skriv(n, rader):
     with open(f'data/{n}.csv', 'w', newline='') as fil:
         w = csv.DictWriter(fil, rader[0]); w.writeheader(); w.writerows(rader)
 skriv('resultat', rad)
+skriv('resultat_2018_2024', rad2)
 
 fo = {}
 for r in les('fondsverdi_anslag'): fo.setdefault(int(r['argang']), {})[int(r['ar'])] = r['anslag_mrd_lopende']
@@ -64,3 +90,8 @@ if __name__ == '__main__':
     for h in (1, 3, 5):
         e = [t[f'avvik_pst_{h}_ar'] for t in treff if t[f'avvik_pst_{h}_ar'] is not None]
         print(f'Fondsverdi {h} år fram: {len(e)} årganger, {sum(x < 0 for x in e)} for lave, median {st.median(e):.0f} %')
+    print()
+    for r in rad2: print(' | '.join(str(x) for x in r.values()))
+    print('\nBro over pandemien, 2019-2027 i 2019-kroner:', {k: round(x, 1) for k, x in periode(2019, 2027).items()})
+    print('Samme i 2027-kroner:', {k: round(x, 1) for k, x in periode(2019, 2027, 2027).items()})
+    print('PM 2024s sammenligning, 2011-2019:', round(vekst(UND, 2011, 2019, 2024), 1))

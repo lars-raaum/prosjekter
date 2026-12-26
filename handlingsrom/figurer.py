@@ -1,4 +1,4 @@
-"""Lager figur-fond.svg og figur-handlingsrom.svg fra data/. Kjør beregn.py først."""
+"""Lager figur-fond.svg, figur-handlingsrom.svg og figur-2018-2024.svg fra data/. Kjør beregn.py først."""
 import csv, os
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
 les = lambda n: list(csv.DictReader(open(f'data/{n}.csv')))
@@ -44,3 +44,22 @@ for i, r in enumerate(R):
     s += [t(X(a) + (-14 if h else 14), yy + 6, n(a), a='end' if h else 'start'), t(X(u) + (14 if h else -14), yy + 6, n(u), INK, 'start' if h else 'end', w=600)]
 s += [t(30, b + 52, '* To år, og avviket forsvinner med en annen prisomregning av folketrygden. NB 2012, 2015 og 2016 mangler fondsanslag.', z=14), '</svg>']
 open('figur-handlingsrom.svg', 'w').write('\n'.join(s))
+
+# 3: 2018-2024
+R = list(csv.DictReader(open('data/resultat_2018_2024.csv')))
+H = 232 + 52 * len(R) + 84; X = lambda v: 215 + (v + 20) / 80 * 630
+s = topp(H, 'Rommet vokste mer enn anslått også etter 2019', ['Årlig vekst i handlingsrommet de tre neste årene, mrd. kroner i budsjettårets priser.', 'Skattevekst før regelendringer + økt fondsbruk − vekst i folketrygden.'])
+s += [f'<circle cx="38" cy="130" r="7" fill="{GR}"/>', t(52, 136, 'Anslått'), f'<circle cx="138" cy="130" r="7" fill="{BL}"/>', t(152, 136, 'Faktisk uten koronatiltak 2020–2021 og Ukraina-støtte'),
+      f'<circle cx="38" cy="160" r="6" fill="#fff" stroke="{BL}" stroke-width="2"/>', t(52, 166, 'Faktisk, alt medregnet')]
+b = 197 + 52 * len(R)
+for v in range(-20, 61, 20):
+    s += [f'<line x1="{X(v)}" x2="{X(v)}" y1="185" y2="{b}" stroke="{SEK if v == 0 else GRID}"/>', t(X(v), b + 22, str(v).replace('-', '−'), a='middle')]
+for i, r in enumerate(R):
+    yy = 211 + 52 * i; a, u, w = (float(r[k]) for k in ('handlingsrom_anslag', 'handlingsrom_utfall_uten_korona_ukraina', 'handlingsrom_utfall')); n = lambda v: f'{v + (1e-6 if v > 0 else -1e-6):.0f}'.replace('-', '−')
+    s += [t(30, yy + 6, r['kilde'], INK, z=18, w=600), t(205, yy + 6, r['vindu'].replace('-', '–'), a='end', z=15),
+          f'<line x1="{X(min(a, u, w))}" x2="{X(max(a, u, w))}" y1="{yy}" y2="{yy}" stroke="{GRID}" stroke-width="2"/>', f'<line x1="{X(a)}" x2="{X(u)}" y1="{yy}" y2="{yy}" stroke="{GR}" stroke-width="3"/>',
+          f'<circle cx="{X(a)}" cy="{yy}" r="8" fill="{GR}" stroke="#fff" stroke-width="2"/>', f'<circle cx="{X(w)}" cy="{yy}" r="6" fill="#fff" stroke="{BL}" stroke-width="2"/>', f'<circle cx="{X(u)}" cy="{yy}" r="8" fill="{BL}" stroke="#fff" stroke-width="2"/>']
+    s += [t(X(a), yy + 25, n(a), a='middle'), t(X(u), yy - 13, n(u), INK, 'middle', w=600)]
+s += [t(30, b + 50, 'PM = perspektivmelding. 2026 og 2027 er anslag. Vinduer som starter eller slutter i 2020–2023, er usikre.', z=14),
+      t(30, b + 70, 'Kilde: Finansdepartementet, egne beregninger.', z=14), '</svg>']
+open('figur-2018-2024.svg', 'w').write('\n'.join(s))
