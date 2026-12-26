@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" width="900" height="640" font-family="Inter, Arial, sans-serif">
+<rect width="900" height="640" fill="#fff"/>
+<text x="30" y="42" font-size="25" font-weight="600" fill="#191919">Bare PM 2009 lå nær den faktiske oljepengebruken</text>
+<text x="30" y="72" font-size="17" fill="#666666">Strukturelt underskudd i prosent av trend-BNP for Fastlands-Norge. Grå linjer går rett fra</text>
+<text x="30" y="96" font-size="17" fill="#666666">startnivået til slutt- eller toppnivået som meldingen oppgir.</text>
+<line x1="70" x2="750" y1="555.0" y2="555.0" stroke="#e8e8e8"/>
+<text x="60.0" y="560.0" font-size="16" fill="#666666" text-anchor="end" font-weight="400">0</text>
+<line x1="70" x2="750" y1="495.0" y2="495.0" stroke="#e8e8e8"/>
+<text x="60.0" y="500.0" font-size="16" fill="#666666" text-anchor="end" font-weight="400">2</text>
+<line x1="70" x2="750" y1="435.0" y2="435.0" stroke="#e8e8e8"/>
+<text x="60.0" y="440.0" font-size="16" fill="#666666" text-anchor="end" font-weight="400">4</text>
+<line x1="70" x2="750" y1="375.0" y2="375.0" stroke="#e8e8e8"/>
+<text x="60.0" y="380.0" font-size="16" fill="#666666" text-anchor="end" font-weight="400">6</text>
+<line x1="70" x2="750" y1="315.0" y2="315.0" stroke="#e8e8e8"/>
+<text x="60.0" y="320.0" font-size="16" fill="#666666" text-anchor="end" font-weight="400">8</text>
+<line x1="70" x2="750" y1="255.0" y2="255.0" stroke="#e8e8e8"/>
+<text x="60.0" y="260.0" font-size="16" fill="#666666" text-anchor="end" font-weight="400">10</text>
+<line x1="70" x2="750" y1="195.0" y2="195.0" stroke="#e8e8e8"/>
+<text x="60.0" y="200.0" font-size="16" fill="#666666" text-anchor="end" font-weight="400">12</text>
+<line x1="70" x2="750" y1="135.0" y2="135.0" stroke="#e8e8e8"/>
+<text x="60.0" y="140.0" font-size="16" fill="#666666" text-anchor="end" font-weight="400">14</text>
+<text x="163.8" y="582.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">2005</text>
+<text x="281.0" y="582.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">2010</text>
+<text x="398.3" y="582.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">2015</text>
+<text x="515.5" y="582.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">2020</text>
+<text x="632.8" y="582.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">2025</text>
+<text x="750.0" y="582.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">2030</text>
+<line x1="140.3448275862069" y1="420.0" x2="750.0" y2="352.5" stroke="#b9b9b9" stroke-width="2.5"/>
+<circle cx="750.0" cy="352.5" r="5" fill="#b9b9b9"/>
+<text x="762.0" y="358.5" font-size="16" fill="#666666" text-anchor="start" font-weight="600">PM 2004</text>
+<line x1="210.68965517241378" y1="450.0" x2="632.7586206896551" y2="270.0" stroke="#b9b9b9" stroke-width="2.5"/>
+<circle cx="632.7586206896551" cy="270.0" r="5" fill="#b9b9b9"/>
+<text x="644.8" y="278.0" font-size="16" fill="#666666" text-anchor="start" font-weight="600">PM 2009</text>
+<line x1="351.37931034482756" y1="397.5" x2="750.0" y2="300.0" stroke="#b9b9b9" stroke-width="2.5"/>
+<circle cx="750.0" cy="300.0" r="5" fill="#b9b9b9"/>
+<text x="762.0" y="300.0" font-size="16" fill="#666666" text-anchor="start" font-weight="600">PM 2013</text>
+<line x1="445.17241379310343" y1="321.0" x2="750.0" y2="321.0" stroke="#b9b9b9" stroke-width="2.5"/>
+<circle cx="750.0" cy="321.0" r="5" fill="#b9b9b9"/>
+<text x="762.0" y="331.0" font-size="16" fill="#666666" text-anchor="start" font-weight="600">PM 2017</text>
+<polyline fill="none" stroke="#257de0" stroke-linejoin="round" stroke-width="2.5" stroke-dasharray="6 5" points="539.0,267.0 562.4,304.3 585.9,295.1 609.3,278.6 632.8,261.1 656.2,227.6 679.7,229.2"/>
+<polyline fill="none" stroke="#257de0" stroke-linejoin="round" stroke-width="3.5" points="70.0,516.0 93.4,486.0 116.9,483.0 140.3,474.0 163.8,474.0 187.2,477.0 210.7,483.0 234.1,471.0 257.6,423.0 281.0,417.0 304.5,429.0 327.9,411.0 351.4,399.0 374.8,381.0 398.3,363.0 421.7,339.0 445.2,333.0 468.6,354.0 492.1,339.0 515.5,237.0 539.0,267.0 562.4,297.0 585.9,285.0 609.3,261.0 632.8,207.0 656.2,174.0 679.7,177.0"/>
+<text x="689.7" y="182.0" font-size="17" fill="#191919" text-anchor="start" font-weight="600">Faktisk</text>
+<text x="689.7" y="233.0" font-size="16" fill="#191919" text-anchor="start" font-weight="400">Uten Ukraina-støtte</text>
+<text x="30.0" y="622.0" font-size="14" fill="#666666" text-anchor="start" font-weight="400">2026 og 2027 er anslag. Kilde: Perspektivmeldingene 2004–2017 og Nasjonalbudsjettet 2027.</text>
+</svg>

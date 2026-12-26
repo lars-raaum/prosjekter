@@ -1,4 +1,4 @@
-"""Lager figur-fond.svg, figur-handlingsrom.svg og figur-2018-2024.svg fra data/. Kjør beregn.py først."""
+"""Lager figur-fond.svg, figur-handlingsrom.svg og figur-2017-2024.svg fra data/. Kjør beregn.py først."""
 import csv, os
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
 les = lambda n: list(csv.DictReader(open(f'data/{n}.csv')))
@@ -45,10 +45,10 @@ for i, r in enumerate(R):
 s += [t(30, b + 52, '* To år, og avviket forsvinner med en annen prisomregning av folketrygden. NB 2012, 2015 og 2016 mangler fondsanslag.', z=14), '</svg>']
 open('figur-handlingsrom.svg', 'w').write('\n'.join(s))
 
-# 3: 2018-2024
-R = list(csv.DictReader(open('data/resultat_2018_2024.csv')))
+# 3: 2017-2024
+R = list(csv.DictReader(open('data/resultat_2017_2024.csv')))
 H = 232 + 52 * len(R) + 84; X = lambda v: 215 + (v + 20) / 80 * 630
-s = topp(H, 'Rommet vokste mer enn anslått også etter 2019', ['Årlig vekst i handlingsrommet de tre neste årene, mrd. kroner i budsjettårets priser.', 'Skattevekst før regelendringer + økt fondsbruk − vekst i folketrygden.'])
+s = topp(H, 'Rommet vokste mer enn anslått også etter 2019', ['Årlig vekst i handlingsrommet i målt periode, mrd. kroner i startårets priser.', 'Skattevekst før regelendringer + økt fondsbruk − vekst i folketrygden.'])
 s += [f'<circle cx="38" cy="130" r="7" fill="{GR}"/>', t(52, 136, 'Anslått'), f'<circle cx="138" cy="130" r="7" fill="{BL}"/>', t(152, 136, 'Faktisk uten koronatiltak 2020–2021 og Ukraina-støtte'),
       f'<circle cx="38" cy="160" r="6" fill="#fff" stroke="{BL}" stroke-width="2"/>', t(52, 166, 'Faktisk, alt medregnet')]
 b = 197 + 52 * len(R)
@@ -60,6 +60,21 @@ for i, r in enumerate(R):
           f'<line x1="{X(min(a, u, w))}" x2="{X(max(a, u, w))}" y1="{yy}" y2="{yy}" stroke="{GRID}" stroke-width="2"/>', f'<line x1="{X(a)}" x2="{X(u)}" y1="{yy}" y2="{yy}" stroke="{GR}" stroke-width="3"/>',
           f'<circle cx="{X(a)}" cy="{yy}" r="8" fill="{GR}" stroke="#fff" stroke-width="2"/>', f'<circle cx="{X(w)}" cy="{yy}" r="6" fill="#fff" stroke="{BL}" stroke-width="2"/>', f'<circle cx="{X(u)}" cy="{yy}" r="8" fill="{BL}" stroke="#fff" stroke-width="2"/>']
     s += [t(X(a), yy + 25, n(a), a='middle'), t(X(u), yy - 13, n(u), INK, 'middle', w=600)]
-s += [t(30, b + 50, 'PM = perspektivmelding. 2026 og 2027 er anslag. Vinduer som starter eller slutter i 2020–2023, er usikre.', z=14),
+s += [t(30, b + 50, 'PM 2017 er målt over ti år, med skatt og folketrygd fra NB 2017. 2026–2027 er anslag. 2020–2023 er usikre.', z=14),
       t(30, b + 70, 'Kilde: Finansdepartementet, egne beregninger.', z=14), '</svg>']
-open('figur-2018-2024.svg', 'w').write('\n'.join(s))
+open('figur-2017-2024.svg', 'w').write('\n'.join(s))
+
+# 4: perspektivmeldingene, prosent av fastlands-BNP
+A = [(int(r['ar']), float(r['strukturelt_underskudd_pst_trend_bnp']), float(r['strukturelt_underskudd_pst_trend_bnp']) * (1 - float(r['ukraina_bevilgning'] or 0) / float(r['strukturelt_underskudd']))) for r in les('utfall')]
+H = 640; x = lambda a: 70 + (a - 2001) / 29 * 680; y = lambda v: 555 - v / 14 * 420
+s = topp(H, 'Bare PM 2009 lå nær den faktiske oljepengebruken', ['Strukturelt underskudd i prosent av trend-BNP for Fastlands-Norge. Grå linjer går rett fra', 'startnivået til slutt- eller toppnivået som meldingen oppgir.'])
+for v in range(0, 15, 2): s += [f'<line x1="70" x2="750" y1="{y(v)}" y2="{y(v)}" stroke="{GRID}"/>', t(60, y(v) + 5, v, a='end')]
+for a in range(2005, 2031, 5): s.append(t(x(a), 582, a, a='middle'))
+for r in les('perspektivmeldinger'):
+    a, b, c, d = int(r['startaar']), float(r['start_pst']), int(r['sluttaar']), float(r['slutt_pst'])
+    s += [f'<line x1="{x(a)}" y1="{y(b)}" x2="{x(c)}" y2="{y(d)}" stroke="{GR}" stroke-width="2.5"/>', f'<circle cx="{x(c)}" cy="{y(d)}" r="5" fill="{GR}"/>',
+          t(x(c) + 12, y(d) + {'PM 2013': 0, 'PM 2017': 10, 'PM 2009': 8}.get(r['kilde'], 6), r['kilde'], SEK, z=16, w=600)]
+pl = lambda k, ekstra: f'<polyline fill="none" stroke="{BL}" stroke-linejoin="round" {ekstra} points="' + ' '.join(f'{x(q[0]):.1f},{y(q[k]):.1f}' for q in A if k == 1 or q[0] >= 2021) + '"/>'
+s += [pl(2, 'stroke-width="2.5" stroke-dasharray="6 5"'), pl(1, 'stroke-width="3.5"'), t(x(2027) + 10, y(12.6) + 5, 'Faktisk', INK, z=17, w=600), t(x(2027) + 10, y(10.9) + 5, 'Uten Ukraina-støtte', INK, z=16),
+      t(30, 622, '2026 og 2027 er anslag. Kilde: Perspektivmeldingene 2004–2017 og Nasjonalbudsjettet 2027.', z=14), '</svg>']
+open('figur-perspektivmeldinger.svg', 'w').write('\n'.join(s))
