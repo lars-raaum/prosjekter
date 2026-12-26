@@ -125,6 +125,23 @@ Mrd. kroner per år i startårets priser, anslag → utfall uten koronatiltak 20
 
 \* PM 2017 tallfester bare fondsbruken. Skatt og folketrygd er lånt fra NB 2017, så summen er vår, ikke meldingens.
 
+### Samlet i sluttåret
+
+Handlingsrommet oppgis som vekst per år. Veksten hoper seg opp: 4 mrd. i året i åtte år betyr 32 mrd. mer å bruke i det åttende året enn i startåret, ikke 4. Her er de samme tallene som årlig nivå i sluttåret, sammenlignet med startåret, i mrd. kroner i startårets priser:
+
+| Kilde | Fra → til | Anslått | Utfall uten korona og Ukraina | Utfall med alt |
+|---|---|---|---|---|
+| PM 2017* | 2017 → 2027 | 98 | 136 | 194 |
+| NB 2018 | 2018 → 2021 | 26 | 11 | 101 |
+| NB 2019 | 2019 → 2022 | 22 | 56 | 65 |
+| NB 2020 | 2020 → 2023 | 19 | 64 | −51 |
+| NB 2021 | 2021 → 2024 | 28 | 91 | 14 |
+| NB 2022 | 2022 → 2025 | 16 | 69 | 129 |
+| PM 2021 | 2023 → 2026 | 12 | 95 | 154 |
+| PM 2024 | 2024 → 2027 | 72 | 71 | 122 |
+
+*Vår beregning:* årlig handlingsrom ganger antall år. Et engangskutt virker motsatt: Faller en utgift med 50 mrd. over tre år, øker handlingsrommet med 17 mrd. i året i de tre årene, og så ikke mer.
+
 ### Med demografi trukket fra
 
 Departementet har ikke én definisjon. Vi har funnet fem, og de skiller seg i hva som er trukket fra:
@@ -310,7 +327,9 @@ Tre grep ville hjulpet:
 
 **24. Handlingsrommet ble så stort som ventet, men Ukraina kom på toppen.** Meldingen ventet 24 mrd. 2024-kroner i året for 2025–2029, etter at 11 mrd. var satt av til en buffer ([Finansdepartementet 2024, PM 2024, s. 140](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=140)). For 2025–2027 får vi også 24 mrd. uten Ukraina-støtten, og 41 med den. Sammensetningen er en annen: Skatten vokser 8 mrd. i året, ikke 14, folketrygden 12, ikke 10, og fondsbruken 28 uten Ukraina, ikke 20. En del av fondsveksten skyldes at fondsbruken i 2024 ble rundt 10 mrd. lavere enn departementet regnet med våren 2024. Det trekker opp snittet med 3–4 mrd. i året.
 
-**25. Departementets eget anslag har snudd fra pluss til minus.** Etter demografi og forsvar ventet meldingen 11 mrd. i året for 2025–2029 og minus 4 for 2030–2033 ([Finansdepartementet 2024, PM 2024, s. 140](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=140)). NB 2026 anslo 3–7 mrd. for 2027–2029 ([Finansdepartementet 2025, NB 2026, s. 52](https://kudos.dfo.no/dokument/5c482f84-d938-4b97-b450-76164de851c5/filer/67b2d172-7591-4371-8bfc-9bc33f45d1a9.pdf#page=52)). NB 2027 viser et inndekningsbehov på 8 mrd. for 2028–2030 ([Finansdepartementet 2026, NB 2027, s. 46](https://kudos.dfo.no/dokument/a2ec6469-27ca-4e9a-8be3-66620699936c/filer/a2ec646a-70ed-4fb2-a464-766929a981b2.pdf#page=46)). Årene er ikke de samme, og NB 2027 regner også med andre bindinger enn folketrygden. Hovedgrunnen er en teknisk forutsetning om at Ukraina-støtten blir på 85 mrd., ikke 35 ([Finansdepartementet 2026, NB 2027, s. 46](https://kudos.dfo.no/dokument/a2ec6469-27ca-4e9a-8be3-66620699936c/filer/a2ec646a-70ed-4fb2-a464-766929a981b2.pdf#page=46)). *Vår beregning:* Faller støtten til 35 mrd. innen 2030, blir minus 8 til rundt pluss 9 mrd. i året. Fortegnet avhenger altså av Ukraina-støtten.
+**25. Departementets eget anslag har snudd fra pluss til minus.** Etter demografi og forsvar ventet meldingen 11 mrd. i året for 2025–2029 og minus 4 for 2030–2033 ([Finansdepartementet 2024, PM 2024, s. 140](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=140)). NB 2026 anslo 3–7 mrd. for 2027–2029 ([Finansdepartementet 2025, NB 2026, s. 52](https://kudos.dfo.no/dokument/5c482f84-d938-4b97-b450-76164de851c5/filer/67b2d172-7591-4371-8bfc-9bc33f45d1a9.pdf#page=52)). NB 2027 viser et inndekningsbehov på 8 mrd. for 2028–2030 ([Finansdepartementet 2026, NB 2027, s. 46](https://kudos.dfo.no/dokument/a2ec6469-27ca-4e9a-8be3-66620699936c/filer/a2ec646a-70ed-4fb2-a464-766929a981b2.pdf#page=46)). Årene er ikke de samme, og NB 2027 regner også med andre bindinger enn folketrygden. Hovedgrunnen er en teknisk forutsetning om at Ukraina-støtten blir på 85 mrd., ikke 35 ([Finansdepartementet 2026, NB 2027, s. 46](https://kudos.dfo.no/dokument/a2ec6469-27ca-4e9a-8be3-66620699936c/filer/a2ec646a-70ed-4fb2-a464-766929a981b2.pdf#page=46)). *Vår beregning:* Faller støtten til 35 mrd. innen 2030, blir minus 8 til rundt pluss 9 mrd. i året. Fortegnet avhenger altså av Ukraina-støtten. Samlet i 2030 er det forskjellen på å mangle 24 mrd. og å ha 26 mrd. til overs.
+
+**26. Ukraina-støtten teller fullt i uttaksprosenten.** Den er med i det strukturelle underskuddet på linje med andre utgifter, og departementet viser den som en egen del av det ([Finansdepartementet 2026, NB 2027, s. 43](https://kudos.dfo.no/dokument/a2ec6469-27ca-4e9a-8be3-66620699936c/filer/a2ec646a-70ed-4fb2-a464-766929a981b2.pdf#page=43)). *Vår beregning:* Støtten tilsvarer 0,4 prosent av fondet i 2027. Uttaket er 2,7 prosent med den og 2,3 uten. NB 2026 skriver at fondsbruken må ses i sammenheng med støtten ([Finansdepartementet 2025, NB 2026, s. 9](https://kudos.dfo.no/dokument/5c482f84-d938-4b97-b450-76164de851c5/filer/67b2d172-7591-4371-8bfc-9bc33f45d1a9.pdf#page=9)), men holder den ikke utenfor.
 
 *Vår vurdering:* Departementet har rettet på noe av det som sviktet i PM 2021: NB 2026 og NB 2027 regner handlingsrommet om på nytt, og PM 2024 setter av en buffer. NB 2027 skriver at fondet kan bli både større og mindre enn anslått ([Finansdepartementet 2026, NB 2027, s. 45](https://kudos.dfo.no/dokument/a2ec6469-27ca-4e9a-8be3-66620699936c/filer/a2ec646a-70ed-4fb2-a464-766929a981b2.pdf#page=45)), men gir fortsatt ett tall uten spenn.
 
