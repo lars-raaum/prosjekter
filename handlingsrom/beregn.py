@@ -1,7 +1,7 @@
 """Anslått mot faktisk vekst i handlingsrommet, per årgang av nasjonalbudsjettet.
 
 Kjør: python3 beregn.py   (bare standardbiblioteket)
-Leser data/*.csv, skriver data/resultat.csv og data/fondsverdi_treff.csv.
+Leser data/*.csv, skriver data/resultat*.csv, data/kontroll_brutto.csv og data/fondsverdi_treff.csv.
 
 Årgang v sammenlignes med gjennomsnittlig årlig realvekst fra v til v+3, i v-kroner
 (statsbudsjettets utgiftsdeflator). Vinduene stopper i 2019 for å holde pandemien utenfor.
@@ -77,6 +77,18 @@ for r in les('anslag_2017_2024'):
                  'demografi_anslag': '' if dA is None else ro(dA), 'demografi_utfall': ro(dU), 'etter_demografi_anslag': '' if dA is None else ro(A - dA),
                  'etter_demografi_utfall': ro(u['skatt'] + u['fond'] - u['folketrygd'] - dU), 'etter_demografi_utfall_uten_korona_ukraina': ro(u['skatt'] + u['fond_rens'] - u['folketrygd'] - dU)})
 
+# Kontroll mot departementets egne bruttotall (skatt før lettelser + fondsbruk, ingenting trukket fra), fra svar på budsjettspørsmål.
+# Perioden 2014-2017 er veksten fra 2013 til 2017. Se data/budsjettsporsmal.csv for ordlyd og lenker.
+BRUTTO = [(2002, 2005, 2017, 28, 'knapt 28', '476 (2017)'), (2006, 2013, 2017, 25, 'knapt 25', '476 (2017)'), (2014, 2016, 2016, 38, 'i underkant av 115 samlet', '1 (revidert 2016)'),
+          (2014, 2017, 2017, 39, 'om lag 39', '476 (2017)'), (2014, 2018, 2018, 35, 'om lag 35', '110 (2018)'), (2014, 2021, 2021, 35, 'rundt 35, korrigert for pandemien i 2020', '1167 (2021)')]
+rad4 = []
+for fra, til, pris, dep, ordlyd, spm in BRUTTO:
+    a, n = fra - 1, til - fra + 1
+    s = vekst27(SKATT, a, til, pris) + sum(LET.get(y, 0) / D27[y] * D27[pris] for y in range(fra, til + 1)) / n
+    fo, fr = vekst27(UND, a, til, pris), vekst27(RENS, a, til, pris)
+    rad4.append({'periode': f'{fra}-{til}', 'prisaar': pris, 'departementet': dep, 'ordlyd': ordlyd, 'sporsmal': spm, 'skatt': round(s, 1), 'fond': round(fo, 1), 'fond_uten_korona': round(fr, 1),
+                 'brutto': round(s + fo, 1), 'brutto_uten_korona': round(s + fr, 1), 'avvik_uten_korona': round(s + fr - dep, 1)})
+
 # Perspektivmeldingene: oljepengebruk i prosent av trend-BNP for Fastlands-Norge
 PST = kol('strukturelt_underskudd_pst_trend_bnp')
 rad3 = []
@@ -91,6 +103,7 @@ def skriv(n, rader):
 skriv('resultat', rad)
 skriv('resultat_2017_2024', rad2)
 skriv('resultat_perspektivmeldinger', rad3)
+skriv('kontroll_brutto', rad4)
 
 fo = {}
 for r in les('fondsverdi_anslag'): fo.setdefault(int(r['argang']), {})[int(r['ar'])] = r['anslag_mrd_lopende']
@@ -106,6 +119,11 @@ if __name__ == '__main__':
         print(f'Fondsverdi {h} år fram: {len(e)} årganger, {sum(x < 0 for x in e)} for lave, median {st.median(e):.0f} %')
     print()
     for r in rad2: print(' | '.join(str(x) for x in r.values()))
+    print('\nKontroll mot departementets bruttotall:')
+    for r in rad4: print(' | '.join(str(x) for x in r.values()))
+    n22 = next(r for r in rad2 if r['kilde'] == 'NB 2022'); d = 10 - n22['folketrygd_anslag']   # NB 2022: "litt over 10 mrd. 2022-kroner" per år 2023-2030
+    print('\nNB 2022 med folketrygd 10 i stedet for', n22['folketrygd_anslag'], {k: round(n22[k] - d, 1) + 0.0 for k in ('handlingsrom_anslag', 'etter_demografi_anslag')},
+          'avvik uten korona/Ukraina', round(n22['handlingsrom_utfall_uten_korona_ukraina'] - n22['handlingsrom_anslag'], 1), '->', round(n22['handlingsrom_utfall_uten_korona_ukraina'] - n22['handlingsrom_anslag'] + d, 1))
     print('\nBro over pandemien, 2019-2027 i 2019-kroner:', {k: round(x, 1) for k, x in periode(2019, 2027).items()})
     print('Samme i 2027-kroner:', {k: round(x, 1) for k, x in periode(2019, 2027, 2027).items()})
     print('PM 2024s sammenligning, 2011-2019:', round(vekst(UND, 2011, 2019, 2024), 1))

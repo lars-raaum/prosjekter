@@ -6,7 +6,7 @@
 
 - **Lars** valgte spørsmålet, kildene og perioden (fra 2001, og deretter 2020–2027), og ba om å få med perspektivmeldingene fra 2013 og 2017. **KI (Claude)** hentet dokumentene, fant og leste tallavsnittene, kontrollerte sidehenvisningene maskinelt, foreslo metoden og regnet.
 - **Lest:** avsnittene og tabellene om handlingsrom i hver årgang, ikke hele dokumentene (lesestatus 2). Ingen ekspertlesere eller uavhengig faktasjekk er kjørt.
-- **Ikke dekket:** perspektivmeldingenes anslag etter 2030, figurer uten oppgitte tall og departementets svar på budsjettspørsmål. Tall for 2026 og 2027 er departementets anslag, ikke regnskap.
+- **Ikke dekket:** perspektivmeldingenes anslag etter 2030 og figurer uten oppgitte tall. Av de 782 svarene på budsjettspørsmål som nevner handlingsrom, er de 63 om finanspolitikken lest i fulltekst; 360 om andre temaer er bare sortert maskinelt. Tall for 2026 og 2027 er departementets anslag, ikke regnskap.
 
 ## Kort svar
 
@@ -103,19 +103,48 @@ Departementet har ikke én definisjon. Vi har funnet fire, og de skiller seg i h
 | Etter demografi | Folketrygd og demografi i kommuner og helseforetak | ([Finansdepartementet 2016, NB 2017, s. 48](https://kudos.dfo.no/dokument/238e5ba5-89f7-4828-83e0-732b66ad131d/filer/cfb3c1bb-6ab5-4f9c-a930-789b22badda3.pdf#page=48)), ([Finansdepartementet 2017, NB 2018, s. 53](https://kudos.dfo.no/dokument/11931541-a190-4593-9063-7a8e06d60298/filer/3d7e71e7-a838-4e29-93e1-8fe23fc41734.pdf#page=53)) |
 | Etter alle sterke bindinger | Folketrygd og andre tidligere vedtak, demografi og forsvar | ([Finansdepartementet 2025, NB 2026, s. 52](https://kudos.dfo.no/dokument/5c482f84-d938-4b97-b450-76164de851c5/filer/67b2d172-7591-4371-8bfc-9bc33f45d1a9.pdf#page=52)), ([Finansdepartementet 2026, NB 2027, s. 46](https://kudos.dfo.no/dokument/a2ec6469-27ca-4e9a-8be3-66620699936c/filer/a2ec646a-70ed-4fb2-a464-766929a981b2.pdf#page=46)) |
 
-Samme periode får derfor ulike tall. For 2011–2019 oppgir PM 2024 33 mrd. 2024-kroner i året brutto, 22 etter folketrygd og 15 etter demografi og forsvar ([Finansdepartementet 2024, PM 2024, s. 140](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=140)). NB 2017 og PM 2021 kan altså ikke sammenlignes direkte: 6,5 mrd. er etter demografi, mens 4 mrd. er før. PM 2017 drøfter handlingsrommet fram mot 2030, men vi fant verken en definisjon eller en slik oppstilling der ([Finansdepartementet 2017, PM 2017, s. 207](https://kudos.dfo.no/dokument/134b2895-febc-464f-9e43-9f84d6328393/filer/cae115e8-a67c-4e97-8a92-c686330f83ce.pdf#page=207)). Departementets svar på budsjettspørsmål kan bruke flere varianter, men er ikke lest ennå.
+Samme periode får derfor ulike tall. For 2011–2019 oppgir PM 2024 33 mrd. 2024-kroner i året brutto, 22 etter folketrygd og 15 etter demografi og forsvar ([Finansdepartementet 2024, PM 2024, s. 140](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=140)). NB 2017 og PM 2021 kan altså ikke sammenlignes direkte: 6,5 mrd. er etter demografi, mens 4 mrd. er før. PM 2017 drøfter handlingsrommet fram mot 2030 ([Finansdepartementet 2017, PM 2017, s. 207](https://kudos.dfo.no/dokument/134b2895-febc-464f-9e43-9f84d6328393/filer/cae115e8-a67c-4e97-8a92-c686330f83ce.pdf#page=207)), men uten en oppstilling av anslagene. Om årene 2014–2017 bruker meldingen brutto, ifølge departementet: 155,8 mrd. 2017-kroner samlet i figur 11.2A ([Finansdepartementet 2017, svar på spørsmål 1 til revidert budsjett](https://www.regjeringen.no/no/statsbudsjett/2017/rnb/revidert-nasjonalbudsjett-2017-svar-pa-budsjettsporsmal/id2795247/?expand=2795260)).
+
+Departementets svar på budsjettspørsmål for 2008–2027 følger det samme mønsteret. Tilbakeblikk er nesten alltid brutto. Anslag framover trekker som regel fra bindinger, men ikke alltid de samme. Alle svarene ligger i [data/budsjettsporsmal.csv](data/budsjettsporsmal.csv).
 
 | Kilde | Vindu | Demografi | Handlingsrom etter demografi |
 |---|---|---|---|
 | NB 2017 | 2017–2019 | 4,0 → 3,9 | 6,5 → −1,4 |
 | PM 2017* | 2017–2027 | 4,0 → 3,9 | 5,8 → 9,7 (15,5) |
 | NB 2018 | 2018–2021 | 5,0 → 4,0 | 3,5 → −0,2 (29,7) |
+| NB 2019 ([kap. 3](https://www.regjeringen.no/no/dokumenter/meld.-st.-1-20182019/id2613334/?ch=3)) | 2019–2022 | 3,0 → 4,1 | 4,4 → 14,7 (17,5) |
+| NB 2020 ([kap. 3](https://www.regjeringen.no/no/dokumenter/meld.-st.-1-20192020/id2671918/?ch=3)) | 2020–2023 | 3,5 → 4,2 | 2,8 → 17,0 (−21,2) |
+| NB 2021 ([kap. 3](https://www.regjeringen.no/no/dokumenter/meld.-st.-1-20202021/id2768215/?ch=3)) | 2021–2024 | 3,0 → 4,3 | 6,3 → 26,0 (0,5) |
+| NB 2022 ([s. 68](https://kudos.dfo.no/dokument/84b7e4cd-4a2c-40cf-a948-78a0baa15492/filer/252f5201-56e9-44c8-82d3-88cbe5bac16e.pdf#page=68)) | 2022–2025 | 4,0 → 4,6 | 1,4 → 18,4 (38,5) |
 | PM 2021 | 2023–2026 | 4,4 → 4,8 | −0,6 → 26,9 (46,7) |
 | PM 2024 | 2024–2027 | 5,0 → 5,0 | 19,0 → 18,7 (35,6) |
 
-*Vår vurdering:* Demografi senker nivået med 4–5 mrd. i året, men endrer avviket mellom anslag og utfall med høyst 1 mrd. Utfallet for demografi er ikke målt. Vi bruker 5 mrd. 2024-kroner i året, som er departementets tall for 2011–2019 og omtrent det samme som ventes videre ([Finansdepartementet 2024, PM 2024, s. 139](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=139)). Nyere anslag er 6 mrd. ([Finansdepartementet 2026, Gul bok 2027, s. 77](https://www.regjeringen.no/contentassets/a3f3b731f8fe42408c1eedb031003a98/no/pdfs/prp202620270001guldddpdfs.pdf#page=77)). NB 2018 oppgir selv 4 mrd. fordi folketrygden er avrundet til 9. PM 2021 oppgir 4 mrd. før demografi og like mye i demografi.
+NB 2019–2022 oppgir ikke prisår for demografi, så vi regner i budsjettårets priser. NB 2021 skriver «i overkant av 3 mrd.», som vi regner som 3. Summene etter demografi er våre, ikke meldingenes.
+
+*Vår vurdering:* Demografi senker nivået med 3–5 mrd. i året, men endrer avviket mellom anslag og utfall med opptil 1,3 mrd. Utfallet for demografi er ikke målt. Vi bruker 5 mrd. 2024-kroner i året, som er departementets tall for 2011–2019 og omtrent det samme som ventes videre ([Finansdepartementet 2024, PM 2024, s. 139](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=139)). Nyere anslag er 6 mrd. ([Finansdepartementet 2026, Gul bok 2027, s. 77](https://www.regjeringen.no/contentassets/a3f3b731f8fe42408c1eedb031003a98/no/pdfs/prp202620270001guldddpdfs.pdf#page=77)). NB 2018 oppgir selv 4 mrd. fordi folketrygden er avrundet til 9. PM 2021 oppgir 4 mrd. før demografi og like mye i demografi.
+
+**Demografiutfallet kan være satt for høyt rundt 2018–2020.** Beregningsutvalget for kommuneøkonomi har regnet om kommunesektorens merutgifter i ettertid, til 1,9 mrd. i 2018, 1,1 i 2019 og 1,4 i 2020 ([Finansdepartementet 2021, svar på spørsmål 71 til revidert budsjett](https://www.regjeringen.no/no/statsbudsjett/2021/rnb/revidert-nasjonalbudsjett-2021-svar-pa-budsjettsporsmal/id2849682/?expand=2855697)). For sykehusene var anslaget 1,4–1,5 mrd. hvert av årene ([svar for 2018](https://www.regjeringen.no/no/statsbudsjett/2018/statsbudsjettet-2018-svar-pa-budsjettsporsmal/id2791731/?expand=2792363), [2019](https://www.regjeringen.no/no/statsbudsjett/2019/statsbudsjettet-2019-svar-pa-budsjettsporsmal/id2724651/?expand=2732580) og [2020](https://www.regjeringen.no/no/statsbudsjett/2020/statsbudsjettet-2020-svar-pa-budsjettsporsmal/id2705767/?expand=2712681)). *Vår beregning:* Det gir 2,5–3,4 mrd. i året, mot de rundt 4 vi har brukt. Handlingsrommet etter demografi kan derfor ha vokst med ½–1½ mrd. mer i året enn tabellen viser for disse årene. Prisår og metode varierer, så tabellen er ikke justert.
 
 NB 2023, NB 2024 og NB 2025 ser ikke ut til å ha egne treårsanslag for skatt og fondsbruk. NB 2023 viser til PM 2021 ([Finansdepartementet 2022, NB 2023, s. 53](https://kudos.dfo.no/dokument/ab1926df-ee9c-43eb-aadd-887aaaf8f9cd/filer/3682768f-fc9c-447b-a21f-7e6f322c3790.pdf#page=53)). For de to siste vinduene brukes derfor perspektivmeldingene: ([Finansdepartementet 2021, PM 2021, s. 185](https://www.regjeringen.no/contentassets/91bdfca9231d45408e8107a703fee790/no/pdfs/stm202020210014000dddpdfs.pdf#page=185)) og ([Finansdepartementet 2024, PM 2024, s. 140](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=140)). PM 2024 er for ny til å dømmes, og treffet skjuler lavere skattevekst og høyere fondsbruk enn anslått.
+
+### Kontroll mot departementets bruttotall
+
+Departementet har oppgitt handlingsrommet brutto for tidligere perioder i svar på budsjettspørsmål. Her er de mot vår skattevekst før lettelser pluss økt fondsbruk, i mrd. kroner per år. Perioden 2014–2017 er veksten fra 2013 til 2017.
+
+| Periode | Priser | Departementet | Vi får | Avvik |
+|---|---|---|---|---|
+| 2002–2005 | 2017 | knapt 28 ([spørsmål 476, 2017](https://www.regjeringen.no/no/statsbudsjett/2017/statsbudsjettet-2017-svar-pa-budsjettsporsmal/id2799921/?expand=2801882)) | 26,1 | −1,9 |
+| 2006–2013 | 2017 | knapt 25 ([spørsmål 476, 2017](https://www.regjeringen.no/no/statsbudsjett/2017/statsbudsjettet-2017-svar-pa-budsjettsporsmal/id2799921/?expand=2801882)) | 25,1 | 0,1 |
+| 2014–2016 | 2016 | knapt 38, regnet fra i underkant av 115 samlet ([spørsmål 1, revidert 2016](https://www.regjeringen.no/no/statsbudsjett/2016/rnb/revidert-nasjonalbudsjett-2016-svar-pa-budsjettsporsmal/id2795897/?expand=2795911)) | 41,3 | 3,3 |
+| 2014–2017 | 2017 | 39 ([spørsmål 476, 2017](https://www.regjeringen.no/no/statsbudsjett/2017/statsbudsjettet-2017-svar-pa-budsjettsporsmal/id2799921/?expand=2801882)) | 37,6 | −1,4 |
+| 2014–2018 | 2018 | 35 ([spørsmål 110, 2018](https://www.regjeringen.no/no/statsbudsjett/2018/statsbudsjettet-2018-svar-pa-budsjettsporsmal/id2791731/?expand=2791897)) | 31,2 | −3,8 |
+| 2014–2021 | 2021 | rundt 35 ([spørsmål 1167, 2021](https://www.regjeringen.no/no/statsbudsjett/2021/statsbudsjettet-2021-svar-pa-budsjettsporsmal/id2765700/?expand=2781683)) | 27,6 (39,8 med koronatiltak) | −7,4 |
+
+*Vår vurdering:* Tre av seks perioder treffer innenfor 2 mrd. 2014–2016 og 2014–2018 avviker mer, i hver sin retning. Det kan skyldes at departementets tall er anslag fra den gangen, mens vi bruker tall revidert fram til 2026.
+
+2014–2021 stemmer ikke. Departementet oppgir bare en korreksjon for pandemien i 2020, mens vi også trekker ut 97,7 mrd. i koronatiltak i 2021. Forskjellen ligger i fondsbruken: Departementet oppga at den økte med 19,1 mrd. i året fra 2013 til 2021 ([spørsmål 1171, 2021](https://www.regjeringen.no/no/statsbudsjett/2021/statsbudsjettet-2021-svar-pa-budsjettsporsmal/id2765700/?expand=2775002)), mot våre 11,0 uten koronatiltak og 23,3 med. Skatteleddet er om lag det samme.
+
+Departementet ble også bedt om en tabell over anslått og faktisk handlingsrom for hvert år i 2014–2021, altså det samme som her. Det svarte at arbeidet var for omfattende for svarfristen ([spørsmål 1168, 2021](https://www.regjeringen.no/no/statsbudsjett/2021/statsbudsjettet-2021-svar-pa-budsjettsporsmal/id2765700/?expand=2775000)). Vi har derfor ingen fasit fra departementet for selve sammenligningen.
 
 ### Slik er 2020–2027 regnet
 
@@ -169,6 +198,7 @@ Faktiske tall er fra ([Finansdepartementet 2026, NB 2027, s. 179](https://kudos.
 - **Prisomregning av folketrygden.** Med SSBs regnskapstall og budsjettdeflatoren ble folketrygdveksten høyere enn anslått i flere årganger. Undervurderingen i 2010–2014 står seg (rundt 9–12 mrd. per år), men avviket for 2017 forsvinner.
 - **Fondsbruken 2011–2019.** Departementet oppgir 12 mrd. 2024-kroner i året ([Finansdepartementet 2024, PM 2024, tab. 7.1](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf)). Vi får 14–18, avhengig av startår. Forskjellen er ikke forklart.
 - **Snittene etter 2019 er ikke treårsanslag.** NB 2021, NB 2022 og PM 2021 oppgir årlig vekst fram til rundt 2030. De kan ha ventet lavere eller høyere vekst i de første årene.
+- **Folketrygden i NB 2022.** Vi bruker 8,6 mrd. fra treårsanslaget i Gul bok, mens skatt og fond er snitt fram til rundt 2030. For 2023–2030 venter NB 2022 litt over 10 mrd. i året, utenom dagpenger ([Finansdepartementet 2021, NB 2022, s. 68](https://kudos.dfo.no/dokument/84b7e4cd-4a2c-40cf-a948-78a0baa15492/filer/252f5201-56e9-44c8-82d3-88cbe5bac16e.pdf#page=68)). *Vår beregning:* Med 10 blir anslaget for handlingsrommet 4,0 i stedet for 5,4, og 0,0 i stedet for 1,4 etter demografi. Avviket mot utfallet øker fra 17,6 til 19,0 mrd. uten Ukraina-støtten.
 - **Fondsanslagene er ikke like.** Noen årganger anslår faktisk bruk, andre forventet avkastning. For 2010 er bruken holdt teknisk fast.
 - **Reviderte tall.** Utfallet er målt med tall fra 2026, ikke slik det så ut den gangen.
 
