@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 681" width="900" height="681" font-family="Inter, Arial, sans-serif">
+<rect width="900" height="681" fill="#fff"/>
+<text x="30" y="42" font-size="25" font-weight="600" fill="#191919">Etter finanskrisen ble rommet langt større enn anslått</text>
+<text x="30" y="72" font-size="17" fill="#666666">Årlig vekst i handlingsrommet de tre neste årene, mrd. kroner i budsjettårets priser.</text>
+<text x="30" y="96" font-size="17" fill="#666666">Skattevekst før skattelette + økt fondsbruk − vekst i folketrygden.</text>
+<circle cx="222" cy="128" r="7" fill="#b9b9b9"/>
+<text x="236.0" y="134.0" font-size="16" fill="#666666" text-anchor="start" font-weight="400">Anslått</text>
+<circle cx="322" cy="128" r="7" fill="#257de0"/>
+<text x="336.0" y="134.0" font-size="16" fill="#666666" text-anchor="start" font-weight="400">Faktisk (vår beregning)</text>
+<line x1="210.0" x2="210.0" y1="155" y2="586" stroke="#e8e8e8"/>
+<text x="210.0" y="608.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">−5</text>
+<line x1="288.75" x2="288.75" y1="155" y2="586" stroke="#666666"/>
+<text x="288.8" y="608.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">0</text>
+<line x1="367.5" x2="367.5" y1="155" y2="586" stroke="#e8e8e8"/>
+<text x="367.5" y="608.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">5</text>
+<line x1="446.25" x2="446.25" y1="155" y2="586" stroke="#e8e8e8"/>
+<text x="446.2" y="608.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">10</text>
+<line x1="525.0" x2="525.0" y1="155" y2="586" stroke="#e8e8e8"/>
+<text x="525.0" y="608.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">15</text>
+<line x1="603.75" x2="603.75" y1="155" y2="586" stroke="#e8e8e8"/>
+<text x="603.8" y="608.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">20</text>
+<line x1="682.5" x2="682.5" y1="155" y2="586" stroke="#e8e8e8"/>
+<text x="682.5" y="608.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">25</text>
+<line x1="761.25" x2="761.25" y1="155" y2="586" stroke="#e8e8e8"/>
+<text x="761.2" y="608.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">30</text>
+<line x1="840.0" x2="840.0" y1="155" y2="586" stroke="#e8e8e8"/>
+<text x="840.0" y="608.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">35</text>
+<text x="30.0" y="188.0" font-size="18" fill="#191919" text-anchor="start" font-weight="600">NB 2007</text>
+<text x="200.0" y="188.0" font-size="15" fill="#666666" text-anchor="end" font-weight="400">2007–2010</text>
+<line x1="556.5" x2="578.55" y1="182" y2="182" stroke="#b9b9b9" stroke-width="3"/>
+<circle cx="556.5" cy="182" r="8" fill="#b9b9b9" stroke="#fff" stroke-width="2"/><circle cx="578.55" cy="182" r="8" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<text x="542.5" y="188.0" font-size="16" fill="#666666" text-anchor="end" font-weight="400">17</text>
+<text x="592.5" y="188.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">18</text>
+<text x="30.0" y="240.0" font-size="18" fill="#191919" text-anchor="start" font-weight="600">NB 2008</text>
+<text x="200.0" y="240.0" font-size="15" fill="#666666" text-anchor="end" font-weight="400">2008–2011</text>
+<line x1="507.675" x2="537.6" y1="234" y2="234" stroke="#b9b9b9" stroke-width="3"/>
+<circle cx="507.675" cy="234" r="8" fill="#b9b9b9" stroke="#fff" stroke-width="2"/><circle cx="537.6" cy="234" r="8" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<text x="493.7" y="240.0" font-size="16" fill="#666666" text-anchor="end" font-weight="400">14</text>
+<text x="551.6" y="240.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">16</text>
+<text x="30.0" y="292.0" font-size="18" fill="#191919" text-anchor="start" font-weight="600">NB 2009</text>
+<text x="200.0" y="292.0" font-size="15" fill="#666666" text-anchor="end" font-weight="400">2009–2012</text>
+<line x1="521.85" x2="428.925" y1="286" y2="286" stroke="#b9b9b9" stroke-width="3"/>
+<circle cx="521.85" cy="286" r="8" fill="#b9b9b9" stroke="#fff" stroke-width="2"/><circle cx="428.925" cy="286" r="8" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<text x="535.9" y="292.0" font-size="16" fill="#666666" text-anchor="start" font-weight="400">15</text>
+<text x="414.9" y="292.0" font-size="16" fill="#191919" text-anchor="end" font-weight="600">9</text>
+<text x="30.0" y="344.0" font-size="18" fill="#191919" text-anchor="start" font-weight="600">NB 2010</text>
+<text x="200.0" y="344.0" font-size="15" fill="#666666" text-anchor="end" font-weight="400">2010–2013</text>
+<line x1="277.725" x2="473.025" y1="338" y2="338" stroke="#b9b9b9" stroke-width="3"/>
+<circle cx="277.725" cy="338" r="8" fill="#b9b9b9" stroke="#fff" stroke-width="2"/><circle cx="473.025" cy="338" r="8" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<text x="263.7" y="344.0" font-size="16" fill="#666666" text-anchor="end" font-weight="400">−1</text>
+<text x="487.0" y="344.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">12</text>
+<text x="30.0" y="396.0" font-size="18" fill="#191919" text-anchor="start" font-weight="600">NB 2011</text>
+<text x="200.0" y="396.0" font-size="15" fill="#666666" text-anchor="end" font-weight="400">2011–2014</text>
+<line x1="414.75" x2="570.675" y1="390" y2="390" stroke="#b9b9b9" stroke-width="3"/>
+<circle cx="414.75" cy="390" r="8" fill="#b9b9b9" stroke="#fff" stroke-width="2"/><circle cx="570.675" cy="390" r="8" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<text x="400.8" y="396.0" font-size="16" fill="#666666" text-anchor="end" font-weight="400">8</text>
+<text x="584.7" y="396.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">18</text>
+<text x="30.0" y="448.0" font-size="18" fill="#191919" text-anchor="start" font-weight="600">NB 2013</text>
+<text x="200.0" y="448.0" font-size="15" fill="#666666" text-anchor="end" font-weight="400">2013–2016</text>
+<line x1="523.425" x2="778.575" y1="442" y2="442" stroke="#b9b9b9" stroke-width="3"/>
+<circle cx="523.425" cy="442" r="8" fill="#b9b9b9" stroke="#fff" stroke-width="2"/><circle cx="778.575" cy="442" r="8" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<text x="509.4" y="448.0" font-size="16" fill="#666666" text-anchor="end" font-weight="400">15</text>
+<text x="792.6" y="448.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">31</text>
+<text x="30.0" y="500.0" font-size="18" fill="#191919" text-anchor="start" font-weight="600">NB 2014</text>
+<text x="200.0" y="500.0" font-size="15" fill="#666666" text-anchor="end" font-weight="400">2014–2017</text>
+<line x1="534.45" x2="747.075" y1="494" y2="494" stroke="#b9b9b9" stroke-width="3"/>
+<circle cx="534.45" cy="494" r="8" fill="#b9b9b9" stroke="#fff" stroke-width="2"/><circle cx="747.075" cy="494" r="8" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<text x="520.5" y="500.0" font-size="16" fill="#666666" text-anchor="end" font-weight="400">16</text>
+<text x="761.1" y="500.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">29</text>
+<text x="30.0" y="552.0" font-size="18" fill="#191919" text-anchor="start" font-weight="600">NB 2017 *</text>
+<text x="200.0" y="552.0" font-size="15" fill="#666666" text-anchor="end" font-weight="400">2017–2019</text>
+<line x1="454.125" x2="328.125" y1="546" y2="546" stroke="#b9b9b9" stroke-width="3"/>
+<circle cx="454.125" cy="546" r="8" fill="#b9b9b9" stroke="#fff" stroke-width="2"/><circle cx="328.125" cy="546" r="8" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<text x="468.1" y="552.0" font-size="16" fill="#666666" text-anchor="start" font-weight="400">11</text>
+<text x="314.1" y="552.0" font-size="16" fill="#191919" text-anchor="end" font-weight="600">3</text>
+<text x="30.0" y="638.0" font-size="14" fill="#666666" text-anchor="start" font-weight="400">* To år, og avviket forsvinner med en annen prisomregning av folketrygden. NB 2012, 2015 og 2016 mangler fondsanslag.</text>
+</svg>
