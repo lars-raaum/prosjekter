@@ -1,7 +1,7 @@
 """Deler avviket mellom ventet og faktisk oljefond i perspektivmeldingene, i prosent av BNP for Fastlands-Norge ved utgangen av 2025.
 
 Leser data/: pm_baner (lest av fra vektorkoordinatene i meldingenes figurer), fondsstrommer, nbim_fondet, bnp_fastland, kpi, prisvekst_ute, utfall.
-Skriver data/pm_fondsavvik.csv og data/pm_forutsetninger.csv.
+Skriver data/pm_fondsavvik.csv, data/pm_forutsetninger.csv og data/pm2024_status.csv.
 
 Ventet forløp: innbetaling, realavkastning og uttaksregel fra meldingen, men med faktisk prisvekst. Meldingene regner i faste kroner, så uventet prisvekst skal ikke telle som bom.
 Avkastning ventes å være realavkastningen + faktisk prisvekst ute (NBIM). Kronen ventes å svekke seg med forskjellen mellom prisveksten hjemme (KPI) og ute, altså uendret realkurs.
@@ -86,10 +86,20 @@ def forutsetning(m):
             'realavkastning_ventet': 100 * real, 'realavkastning_faktisk': 100 * (geo ** (1 / (T - s)) - 1),
             'uttak_ventet': 100 * real, 'uttak_faktisk_2025': 100 * FAKTA[T]['u']}
 
+def status_2024():
+    """Fondet ved inngangen til året i PM 2024 (17 900 mrd. i 2025, siden banen i figur 7.5 / 3 prosent) mot faktisk. Trend-BNP er dagens."""
+    U = {int(r['ar']): r for r in les('utfall')}; b = B['PM 2024', 'bruk']; ut = []
+    for y in (2025, 2026, 2027):
+        s, u = float(U[y]['strukturelt_underskudd']), float(U[y]['ukraina_bevilgning']); tr = lambda a: float(U[a]['strukturelt_underskudd']) / float(U[a]['strukturelt_underskudd_pst_trend_bnp']) * 100
+        v = 17900 * b[y] / b[2025] * tr(y) / tr(2025)
+        ut.append({'ar': y, 'fond_ventet_mrd': v, 'fond_faktisk_mrd': V[y], 'faktisk_over_ventet_pst': 100 * (V[y] / v - 1), 'fond_ventet_pst_trend_bnp': b[y] / .03, 'fond_faktisk_pst_trend_bnp': 100 * V[y] / tr(y),
+                   'bruk_ventet_3pst': b[y], 'bruk_ventet_etter_buffer': b[y] * .9, 'bruk_faktisk': 100 * s / tr(y), 'bruk_faktisk_uten_ukraina': 100 * (s - u) / tr(y)})
+    return ut
+
 def skriv(navn, rader):
     with open(f'data/{navn}.csv', 'w') as f:
         w = csv.DictWriter(f, rader[0], lineterminator='\n'); w.writeheader(); w.writerows({k: round(v, 1) if isinstance(v, float) else v for k, v in r.items()} for r in rader)
 if __name__ == '__main__':
     A = [del_opp(m) for m in M]; F = [forutsetning(m) for m in OLJE]
-    skriv('pm_fondsavvik', A); skriv('pm_forutsetninger', F)
+    skriv('pm_fondsavvik', A); skriv('pm_forutsetninger', F); skriv('pm2024_status', status_2024())
     for r in A + F: print({k: round(v, 1) if isinstance(v, float) else v for k, v in r.items()})

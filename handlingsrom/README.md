@@ -14,7 +14,7 @@
 
 Mønsteret gjentok seg etter 2019. Leddene i nasjonalbudsjettet for 2019 summerer til at rommet skulle vokse med rundt 7 mrd. i året. Fram til 2027 vokser det med rundt 19 mrd. i året uten Ukraina-støtten og 26 mrd. med den (2019-kroner). Igjen er forklaringen et større fond, ikke en høyere uttaksprosent.
 
-**Perspektivmeldingene bommet mest.** Alle fem fra 2004 til 2021 ventet et mye mindre oljefond enn det ble: 1,7–3,3 ganger fastlandsøkonomien ved utgangen av 2025, mot 4,8 i virkeligheten. PM 2004 bommet på oljeprisen. PM 2009 og PM 2013 bommet mest på børs og krone, og PM 2017 og PM 2021 mest på innbetalingene, som skjøt i været med gassprisene i 2022 og 2023. PM 2021 er det groveste tilfellet: 4 mrd. i året i handlingsrom, mot rundt 32 så langt. Skatt og folketrygd traff godt i den meldingen, så hele bommen er oljepenger. Tallet ble likevel stående uendret i over tre år.
+**Perspektivmeldingene bommet mest.** Alle fem fra 2004 til 2021 ventet et mye mindre oljefond enn det ble: 1,7–3,3 ganger fastlandsøkonomien ved utgangen av 2025, mot 4,8 i virkeligheten. PM 2004 bommet på oljeprisen. PM 2009 og PM 2013 bommet mest på børs og krone, og PM 2017 og PM 2021 mest på innbetalingene, som skjøt i været med gassprisene i 2022 og 2023. PM 2021 er det groveste tilfellet: 4 mrd. i året i handlingsrom, mot rundt 32 så langt. Skatt og folketrygd traff godt i den meldingen, så hele bommen er oljepenger. Tallet ble likevel stående uendret i over tre år. PM 2024 ligger foreløpig nærmere: Fondet er 10 prosent større enn ventet.
 
 ![Anslått og faktisk handlingsrom](figur-handlingsrom.png)
 
@@ -202,7 +202,7 @@ Departementet ble også bedt om en tabell over anslått og faktisk handlingsrom 
 | PM 2021 | [s. 185](https://www.regjeringen.no/contentassets/91bdfca9231d45408e8107a703fee790/no/pdfs/stm202020210014000dddpdfs.pdf#page=185) | – | NB 2023 viser til PM 2021 (2023–2030, 2021-kroner). Folketrygd er meldingens eget tall |
 | PM 2024 | [s. 140](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=140) | – | 2025–2029. Fond 31 minus buffer 11. Folketrygd er meldingens eget tall |
 
-## Perspektivmeldingene 2004–2021
+## Perspektivmeldingene 2004–2024
 
 Meldingene fram til 2017 regner mest i andeler av fastlandsøkonomien, ikke i kroner per år. Derfor måles de først mot oljepengebruken i prosent av trend-BNP for Fastlands-Norge.
 
@@ -293,6 +293,26 @@ Tre grep ville hjulpet:
 1. **Vis et spenn, ikke ett tall,** med fond, krone og gasspris samlet.
 2. **Skill det sikre fra det usikre.** Skatt, folketrygd og demografi bør stå for seg, og fondsbruken for seg.
 3. **Oppdater tallet i hvert nasjonalbudsjett, og vis hvordan forrige anslag traff.**
+
+### PM 2024 så langt
+
+*Vår vurdering:* PM 2024 treffer bedre enn forgjengerne, men igjen med et for lavt fond. Det er for tidlig å dømme: Ved inngangen til 2023, to år etter at PM 2021 kom, lå også den på banen.
+
+| Ved inngangen til | Ventet fond, mrd. | Faktisk, mrd. | Faktisk over ventet |
+|---|---|---|---|
+| 2025 | 17 900 | 19 735 | 10 % |
+| 2026 | 19 200 | 21 258 | 10 % |
+| 2027 | 20 500 | 22 400 (anslag) | 9 % |
+
+17 900 mrd. er meldingens eget tall, beregnet ut fra fondsverdien i første halvdel av mars 2024 ([Finansdepartementet 2024, PM 2024, s. 136](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=136)). *Vår beregning* for 2026 og 2027 følger banen for fondsuttaket i figur 7.5 ([Finansdepartementet 2024, PM 2024, s. 137](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=137)), og de faktiske tallene er fra ([Finansdepartementet 2026, NB 2027, s. 179](https://kudos.dfo.no/dokument/a2ec6469-27ca-4e9a-8be3-66620699936c/filer/a2ec646a-70ed-4fb2-a464-766929a981b2.pdf#page=179)). Se [data/pm2024_status.csv](data/pm2024_status.csv).
+
+**23. Hele avviket i fondet oppsto før banen begynte.** Fondet var 10 prosent større enn ventet alt ved inngangen til 2025. Siden har det vokst omtrent som meldingen la til grunn.
+
+**24. Handlingsrommet ble så stort som ventet, men Ukraina kom på toppen.** Meldingen ventet 24 mrd. 2024-kroner i året for 2025–2029, etter at 11 mrd. var satt av til en buffer ([Finansdepartementet 2024, PM 2024, s. 140](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=140)). For 2025–2027 får vi også 24 mrd. uten Ukraina-støtten, og 41 med den. Sammensetningen er en annen: Skatten vokser 8 mrd. i året, ikke 14, folketrygden 12, ikke 10, og fondsbruken 28 uten Ukraina, ikke 20. En del av fondsveksten skyldes at fondsbruken i 2024 ble rundt 10 mrd. lavere enn departementet regnet med våren 2024. Det trekker opp snittet med 3–4 mrd. i året.
+
+**25. Departementets eget anslag har snudd fra pluss til minus.** Etter demografi og forsvar ventet meldingen 11 mrd. i året for 2025–2029 og minus 4 for 2030–2033 ([Finansdepartementet 2024, PM 2024, s. 140](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=140)). NB 2026 anslo 3–7 mrd. for 2027–2029 ([Finansdepartementet 2025, NB 2026, s. 52](https://kudos.dfo.no/dokument/5c482f84-d938-4b97-b450-76164de851c5/filer/67b2d172-7591-4371-8bfc-9bc33f45d1a9.pdf#page=52)). NB 2027 viser et inndekningsbehov på 8 mrd. for 2028–2030 ([Finansdepartementet 2026, NB 2027, s. 46](https://kudos.dfo.no/dokument/a2ec6469-27ca-4e9a-8be3-66620699936c/filer/a2ec646a-70ed-4fb2-a464-766929a981b2.pdf#page=46)). Årene er ikke de samme, og NB 2027 regner også med andre bindinger enn folketrygden. Hovedgrunnen er en teknisk forutsetning om at Ukraina-støtten blir på 85 mrd., ikke 35 ([Finansdepartementet 2026, NB 2027, s. 46](https://kudos.dfo.no/dokument/a2ec6469-27ca-4e9a-8be3-66620699936c/filer/a2ec646a-70ed-4fb2-a464-766929a981b2.pdf#page=46)). *Vår beregning:* Faller støtten til 35 mrd. innen 2030, blir minus 8 til rundt pluss 9 mrd. i året. Fortegnet avhenger altså av Ukraina-støtten.
+
+*Vår vurdering:* Departementet har rettet på noe av det som sviktet i PM 2021: NB 2026 og NB 2027 regner handlingsrommet om på nytt, og PM 2024 setter av en buffer. NB 2027 skriver at fondet kan bli både større og mindre enn anslått ([Finansdepartementet 2026, NB 2027, s. 45](https://kudos.dfo.no/dokument/a2ec6469-27ca-4e9a-8be3-66620699936c/filer/a2ec646a-70ed-4fb2-a464-766929a981b2.pdf#page=45)), men gir fortsatt ett tall uten spenn.
 
 ## Det som kan endre svaret
 
