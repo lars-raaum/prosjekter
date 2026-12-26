@@ -4,7 +4,7 @@
 
 ## Slik er dette laget
 
-- **Lars** valgte spørsmålet, kildene og perioden (fra 2001, og deretter 2020–2027), og ba om å få med perspektivmeldingene fra 2013 og 2017, om å dele opp fondsavviket og om å gå dypere i hvorfor perspektivmeldingene bommet. At bommene er et demokratisk problem, er Lars' poeng. **KI (Claude)** hentet dokumentene, fant og leste tallavsnittene, kontrollerte sidehenvisningene maskinelt, foreslo metoden og regnet.
+- **Lars** valgte spørsmålet, kildene og perioden (fra 2001, og deretter 2020–2027), og ba om å få med perspektivmeldingene fra 2013 og 2017, om å dele opp fondsavviket, om å bruke faktisk prisvekst og om å gå dypere i hvorfor perspektivmeldingene bommet. At bommene er et demokratisk problem, er Lars' poeng. **KI (Claude)** hentet dokumentene, fant og leste tallavsnittene, kontrollerte sidehenvisningene maskinelt, foreslo metoden og regnet.
 - **Lest:** avsnittene og tabellene om handlingsrom i hver årgang, ikke hele dokumentene (lesestatus 2). Ingen ekspertlesere eller uavhengig faktasjekk er kjørt.
 - **Ikke dekket:** perspektivmeldingenes anslag etter 2030 og partienes programmer. Banene i perspektivmeldingene er lest av fra figurene, ikke oppgitt som tall. Fra stortingsdebatten er bare innleggene om handlingsrom lest. Av de 782 svarene på budsjettspørsmål som nevner handlingsrom, er de 63 om finanspolitikken lest i fulltekst; 360 om andre temaer er bare sortert maskinelt. Tall for 2026 og 2027 er departementets anslag, ikke regnskap.
 
@@ -14,7 +14,7 @@
 
 Mønsteret gjentok seg etter 2019. Leddene i nasjonalbudsjettet for 2019 summerer til at rommet skulle vokse med rundt 7 mrd. i året. Fram til 2027 vokser det med rundt 19 mrd. i året uten Ukraina-støtten og 26 mrd. med den (2019-kroner). Igjen er forklaringen et større fond, ikke en høyere uttaksprosent.
 
-**Perspektivmeldingene bommet mest.** Alle fem fra 2004 til 2021 ventet et mye mindre oljefond enn det ble: 1,7–3,3 ganger fastlandsøkonomien ved utgangen av 2025, mot 4,8 i virkeligheten. PM 2004 bommet på oljeprisen. De neste bommet mest på børs, krone og gassprisene i 2022 og 2023. PM 2021 er det groveste tilfellet: 4 mrd. i året i handlingsrom, mot rundt 32 så langt. Skatt og folketrygd traff godt i den meldingen, så hele bommen er oljepenger. Tallet ble likevel stående uendret i over tre år.
+**Perspektivmeldingene bommet mest.** Alle fem fra 2004 til 2021 ventet et mye mindre oljefond enn det ble: 1,7–3,3 ganger fastlandsøkonomien ved utgangen av 2025, mot 4,8 i virkeligheten. PM 2004 bommet på oljeprisen. PM 2009 og PM 2013 bommet mest på børs og krone, og PM 2017 og PM 2021 mest på innbetalingene, som skjøt i været med gassprisene i 2022 og 2023. PM 2021 er det groveste tilfellet: 4 mrd. i året i handlingsrom, mot rundt 32 så langt. Skatt og folketrygd traff godt i den meldingen, så hele bommen er oljepenger. Tallet ble likevel stående uendret i over tre år.
 
 ![Anslått og faktisk handlingsrom](figur-handlingsrom.png)
 
@@ -233,26 +233,38 @@ Faktiske tall er fra ([Finansdepartementet 2026, NB 2027, s. 179](https://kudos.
 
 Tabellen viser hva som skilte ventet fra faktisk fond ved utgangen av 2025, i prosent av BNP for Fastlands-Norge.
 
-| Melding | Ventet | Oljepenger inn | Avkastning | Kronekurs | Lavere uttak | Høyere BNP | Startverdi og rest | Faktisk |
+| Melding | Ventet | Oljepenger inn | Avkastning | Kronekurs | Lavere uttak | BNP | Startverdi og rest | Faktisk |
 |---|---|---|---|---|---|---|---|---|
-| PM 2004 | 173 | +197 | +83 | +69 | +45 | −92 | +4 | 479 |
-| PM 2009 | 248 | +37 | +131 | +57 | +42 | −48 | +11 | 479 |
-| PM 2013 | 220 | +54 | +100 | +84 | +37 | −23 | +8 | 479 |
-| PM 2017 | 280 | +107 | +114 | +41 | +5 | −74 | +6 | 479 |
-| PM 2021 | 329 | +81 | +40 | +30 | +9 | −75 | +65 | 479 |
+| PM 2004 | 173 | +190 | +66 | +54 | +44 | −52 | +4 | 479 |
+| PM 2009 | 248 | +32 | +110 | +43 | +41 | −6 | +11 | 479 |
+| PM 2013 | 220 | +46 | +78 | +69 | +37 | +21 | +7 | 479 |
+| PM 2017 | 280 | +102 | +85 | +33 | +5 | −32 | +6 | 479 |
+| PM 2021 | 329 | +77 | +10 | +25 | +9 | −37 | +65 | 479 |
 
-*Vår beregning.* Faktiske tall for avkastning og krone er fra ([Norges Bank Investment Management 2026](https://www.nbim.no/en/investments/the-funds-value/)), og for innbetalinger, uttak og oljepris fra regnskapstallene i nasjonalbudsjettene ([data/fondsstrommer.csv](data/fondsstrommer.csv)). Summene kan avvike med 1 på grunn av avrunding. At BNP i kroner vokste mer enn ventet, trekker andelen ned.
+*Vår beregning.* Faktiske tall for avkastning og krone er fra ([Norges Bank Investment Management 2026](https://www.nbim.no/en/investments/the-funds-value/)), og for innbetalinger, uttak og oljepris fra regnskapstallene i nasjonalbudsjettene ([data/fondsstrommer.csv](data/fondsstrommer.csv)). Summene kan avvike med 1 på grunn av avrunding. Vokser BNP mer enn ventet, trekker det andelen ned.
 
-| Melding | Oljepris per fat, ventet → faktisk | Avkastning per år, prosent | Uttak, prosent (2025) | Kilde for forutsetningen |
+Målt i kroner ser bommen slik ut. Ventet fond er regnet om til 2025-kroner med faktisk prisvekst:
+
+| Melding | Ventet, mrd. | Faktisk, mrd. | Faktisk over ventet | Ventet under faktisk |
 |---|---|---|---|---|
-| PM 2004 | 180 → 456 (2005-kroner, fra 2008) | 6,1 → 7,1 | 4 → 2,6 | ([Finansdepartementet 2004, PM 2004, s. 83](https://kudos.dfo.no/dokument/d88fd190-8dc6-4b09-adec-261621df4d4a/filer/5f51a661-8984-468f-8272-726fca93bf27.pdf#page=83)) |
-| PM 2009 | 400 → 502 (2009-kroner, fra 2010) | 6,1 → 9,1 | 4 → 2,6 | ([Finansdepartementet 2009, PM 2009, s. 129](https://kudos.dfo.no/dokument/b65af91c-350a-4130-8fe0-d7b2520b92ca/filer/2616bfa2-8deb-4818-82f6-98e7cd6d2407.pdf#page=129)) |
-| PM 2013 | 525 → 510 (2013-kroner, fra 2014) | 6,1 → 8,5 | 4 → 2,6 | ([Finansdepartementet 2013, PM 2013, s. 134](https://kudos.dfo.no/dokument/000e08e4-1c2d-42ec-9b3e-cb0121f0bd09/filer/b975a838-7a8c-4997-9843-88f7bdca908d.pdf#page=134)) |
-| PM 2017 | 495 → 581 (2017-kroner, fra 2017) | 5,1 → 8,6 | 3 → 2,6 | ([Finansdepartementet 2017, PM 2017, s. 212](https://kudos.dfo.no/dokument/134b2895-febc-464f-9e43-9f84d6328393/filer/cae115e8-a67c-4e97-8a92-c686330f83ce.pdf#page=212)) |
+| PM 2004 | 6 500 | 21 300 | 226 % | 69 % |
+| PM 2009 | 10 800 | 21 300 | 96 % | 49 % |
+| PM 2013 | 10 400 | 21 300 | 105 % | 51 % |
+| PM 2017 | 11 400 | 21 300 | 86 % | 46 % |
+| PM 2021 | 13 300 | 21 300 | 59 % | 37 % |
 
-Avkastningen er i utenlandsk valuta før prisvekst. Den ventede er meldingens realavkastning pluss 2 prosent prisvekst.
+*Vår beregning.* Meldingene oppgir ikke disse kronebeløpene.
 
-**14. Årsaken skiftet fra olje til børs og krone, og så til gass.** PM 2004 ventet 180 kroner fatet, mens prisen ble to og en halv ganger så høy. PM 2013 traff derimot på oljeprisen, og fondet ble likevel mer enn dobbelt så stort som ventet. Der kom to tredeler av det som trakk opp, fra børs og svakere krone. I PM 2021 var det gassprisene i 2022 og 2023 som betydde mest, sammen med startverdien: Meldingen la til grunn 10 400 mrd. ved inngangen til 2022, selv om siste observasjon tilsa vel 11 000 ([Finansdepartementet 2021, PM 2021, s. 180](https://www.regjeringen.no/contentassets/91bdfca9231d45408e8107a703fee790/no/pdfs/stm202020210014000dddpdfs.pdf#page=180)). Det ble 12 355.
+| Melding | Oljepris per fat, ventet → faktisk | Realavkastning per år, prosent | Uttak, prosent (2025) | Kilde for forutsetningen |
+|---|---|---|---|---|
+| PM 2004 | 180 → 456 (2005-kroner, fra 2008) | 4 → 4,8 | 4 → 2,6 | ([Finansdepartementet 2004, PM 2004, s. 83](https://kudos.dfo.no/dokument/d88fd190-8dc6-4b09-adec-261621df4d4a/filer/5f51a661-8984-468f-8272-726fca93bf27.pdf#page=83)) |
+| PM 2009 | 400 → 502 (2009-kroner, fra 2010) | 4 → 6,6 | 4 → 2,6 | ([Finansdepartementet 2009, PM 2009, s. 129](https://kudos.dfo.no/dokument/b65af91c-350a-4130-8fe0-d7b2520b92ca/filer/2616bfa2-8deb-4818-82f6-98e7cd6d2407.pdf#page=129)) |
+| PM 2013 | 525 → 510 (2013-kroner, fra 2014) | 4 → 5,9 | 4 → 2,6 | ([Finansdepartementet 2013, PM 2013, s. 134](https://kudos.dfo.no/dokument/000e08e4-1c2d-42ec-9b3e-cb0121f0bd09/filer/b975a838-7a8c-4997-9843-88f7bdca908d.pdf#page=134)) |
+| PM 2017 | 495 → 581 (2017-kroner, fra 2017) | 3 → 5,6 | 3 → 2,6 | ([Finansdepartementet 2017, PM 2017, s. 212](https://kudos.dfo.no/dokument/134b2895-febc-464f-9e43-9f84d6328393/filer/cae115e8-a67c-4e97-8a92-c686330f83ce.pdf#page=212)) |
+
+**Prisveksten er den faktiske, ikke et anslag.** Meldingene regner i faste kroner, så uventet prisvekst skal ikke telle som bom. Vi bruker konsumprisindeksen for Norge og prisveksten i fondets valutakurv ute ([Norges Bank Investment Management 2026, tabell 5](https://www.nbim.no/contentassets/6db259ec684645ebbf171cacbe7cc7de/annual-report-2025.pdf#page=17)). Den siste er utledet av tabellen som snitt for 1998–2010 og deretter for fem år om gangen. Kronen regnes som uendret når den svekker seg like mye som prisveksten hjemme overstiger prisveksten ute.
+
+**14. Årsaken skiftet fra olje til børs og krone, og så til gass.** PM 2004 ventet 180 kroner fatet, mens prisen ble to og en halv ganger så høy. PM 2013 traff derimot på oljeprisen, og fondet ble likevel mer enn dobbelt så stort som ventet. Der kom over halvparten av det som trakk opp, fra børs og svakere krone. I PM 2021 var det gassprisene i 2022 og 2023 som betydde mest, sammen med startverdien. Avkastningen ble omtrent som ventet når prisveksten er trukket fra. Startverdien var for lav: Meldingen la til grunn 10 400 mrd. ved inngangen til 2022, selv om siste observasjon tilsa vel 11 000 ([Finansdepartementet 2021, PM 2021, s. 180](https://www.regjeringen.no/contentassets/91bdfca9231d45408e8107a703fee790/no/pdfs/stm202020210014000dddpdfs.pdf#page=180)). Det ble 12 355.
 
 **15. Lavere uttak skjulte det meste av bommen.** Meldingene fram til 2013 regnet med 4 prosent uttak. Med 4 prosent av det faktiske fondet ville oljepengebruken vært rundt 18 prosent av fastlandsøkonomien i 2025, ikke 11,6. Derfor ser PM 2009 ut som et treff når vi bare måler pengebruken (funn 11).
 
@@ -272,7 +284,7 @@ Avkastningen er i utenlandsk valuta før prisvekst. Den ventede er meldingens re
 
 **21. Statsbudsjettet for 2023 bommet ikke på fondet, men på pengebruken.** Budsjettet regnet med 12 500 mrd. ved inngangen til 2023 ([Finansdepartementet 2022, NB 2023, s. 50](https://kudos.dfo.no/dokument/ab1926df-ee9c-43eb-aadd-887aaaf8f9cd/filer/3682768f-fc9c-447b-a21f-7e6f322c3790.pdf#page=50)). Det ble 12 413,5 ([Finansdepartementet 2023, NB 2024, s. 42](https://kudos.dfo.no/dokument/c2bdf38d-cb42-4abc-9efa-d8f3f604e6e8/filer/6e9ada0c-c20d-4dae-b9b9-f83e951daf91.pdf#page=42)), altså 0,7 prosent mindre. Fondet vokste først i løpet av 2023, til 15 761 mrd. ved årsskiftet. Budsjettet foreslo skatte- og avgiftsskjerpelser på 46,1 mrd. bokført i 2023 ([Finansdepartementet 2022, NB 2023, s. 14](https://kudos.dfo.no/dokument/ab1926df-ee9c-43eb-aadd-887aaaf8f9cd/filer/3682768f-fc9c-447b-a21f-7e6f322c3790.pdf#page=14)). Av dette var 6,4 mrd. ekstra arbeidsgiveravgift på lønn over 750 000 kroner ([Finansdepartementet 2022, NB 2023, s. 109](https://kudos.dfo.no/dokument/ab1926df-ee9c-43eb-aadd-887aaaf8f9cd/filer/3682768f-fc9c-447b-a21f-7e6f322c3790.pdf#page=109)). Begrunnelsen var å dempe presset i økonomien og å gi rom for nye utgifter, ikke et for lavt fond ([Finansdepartementet 2022, NB 2023, s. 10](https://kudos.dfo.no/dokument/ab1926df-ee9c-43eb-aadd-887aaaf8f9cd/filer/3682768f-fc9c-447b-a21f-7e6f322c3790.pdf#page=10)). Samtidig skulle uttaket ned til 2,5 prosent. Høsten etter var fondsbruken i 2023 anslått til 372 mrd., mot 317 i det vedtatte budsjettet, særlig på grunn av Ukraina og høyere lønns- og prisvekst ([Finansdepartementet 2023, NB 2024, s. 41](https://kudos.dfo.no/dokument/c2bdf38d-cb42-4abc-9efa-d8f3f604e6e8/filer/6e9ada0c-c20d-4dae-b9b9-f83e951daf91.pdf#page=41)). Uttaket ble 3,0 prosent. *Vår vurdering:* Den planlagte innstrammingen i oljepengebruken kom altså aldri. Økningen på 55 mrd. var større enn hele skatteskjerpelsen.
 
-**22. Budsjettene bommer mye mindre enn perspektivmeldingene.** *Vår beregning:* For NB 2004–2026 er medianavviket for fondet ved inngangen til budsjettåret 3,7 prosent, uavhengig av retning. For året etter er det 8,6 prosent. For PM 2021 ble fondet 46 prosent større enn ventet ved utgangen av 2025, målt som andel av fastlandsøkonomien (479 mot 329 prosent). Anslaget lå altså 31 prosent under utfallet.
+**22. Budsjettene bommer mye mindre enn perspektivmeldingene.** *Vår beregning:* For NB 2004–2026 er medianavviket for fondet ved inngangen til budsjettåret 3,7 prosent, uavhengig av retning. For året etter er det 8,6 prosent. For PM 2021 ble fondet 46 prosent større enn ventet ved utgangen av 2025, målt som andel av fastlandsøkonomien (479 mot 329 prosent). Anslaget lå altså 31 prosent under utfallet. I kroner med samme prisnivå ble fondet 59 prosent større enn ventet.
 
 *Vår vurdering:* Lars mener det er et demokratisk problem at anslagene bommer så mye når partiene styrer etter dem. Funnene støtter det, med én presisering. Det skadelige er ikke at børs, krone og gasspris er umulige å spå, men at ett enkelt tall ble presentert og brukt som om det var sikkert. Før valget i 2021 diskuterte Stortinget ut fra at rommet forsvant. Så økte fondsbruken med rundt 34 mrd. i året. Et slikt tall gir velgerne et dårlig grunnlag for å ta stilling til hva pengene bør brukes til. Vi har ikke undersøkt om partiprogrammene ble mindre ambisiøse av det. Feilen kan også gå motsatt vei: Faller fondet, vil et anslag bygd på dagens nivå love for mye.
 
@@ -285,7 +297,7 @@ Tre grep ville hjulpet:
 ## Det som kan endre svaret
 
 - **Nivåene i perspektivmeldingene er revidert siden.** PM 2004 startet på 4,5 prosent i 2004, mens dagens tall for samme år er 2,7. PM 2009 startet på 3½ i 2007, mot 2,4 nå. Regnet som økning bommet de derfor mer enn nivåene viser.
-- **Avleste baner.** Oppdelingen av bommene bygger på kurver lest av fra figurene, for PM 2021 fra gjengivelsen i NB 2023. Avlesningen stemmer med tallene i teksten der de finnes: 6¾ prosent i PM 2004, 9½ i PM 2009, 8½ i PM 2013 og 3,7 prosentpoengs avstand i NB 2023. BNP-veksten er utledet, og for PM 2009 gir det 4,5 prosent, som meldingen selv oppgir ([Finansdepartementet 2009, PM 2009, s. 131](https://kudos.dfo.no/dokument/b65af91c-350a-4130-8fe0-d7b2520b92ca/filer/2616bfa2-8deb-4818-82f6-98e7cd6d2407.pdf#page=131)). Med ½ prosentpoeng høyere eller lavere prisvekst flytter opptil 22 prosentpoeng seg fra eller til avkastning, og enda mer i BNP-leddet. Den største årsaken er den samme for PM 2004, PM 2009 og PM 2021. For PM 2013 og PM 2017 er de to største om lag like store.
+- **Avleste baner.** Oppdelingen av bommene bygger på kurver lest av fra figurene, for PM 2021 fra gjengivelsen i NB 2023. Avlesningen stemmer med tallene i teksten der de finnes: 6¾ prosent i PM 2004, 9½ i PM 2009, 8½ i PM 2013 og 3,7 prosentpoengs avstand i NB 2023. BNP-veksten er utledet, og for PM 2009 gir det 4,5 prosent, som meldingen selv oppgir ([Finansdepartementet 2009, PM 2009, s. 131](https://kudos.dfo.no/dokument/b65af91c-350a-4130-8fe0-d7b2520b92ca/filer/2616bfa2-8deb-4818-82f6-98e7cd6d2407.pdf#page=131)). Prisveksten er faktisk, men valget av indeks betyr noe. Med budsjettdeflatoren i stedet for konsumprisindeksen blir det ventede fondet i PM 2004 8 000 mrd. i 2025-kroner, ikke 6 500, og i PM 2009 12 200, ikke 10 800. For de tre siste er forskjellen under 5 prosent. Andelene av BNP endres ikke. Den største årsaken er den samme for alle fem, også med ½ prosentpoeng lavere prisvekst ute. Med ½ prosentpoeng høyere blir kronen størst for PM 2013.
 - **PM 2013s 5 mrd.** er sammenlignet med et mål vi har satt sammen selv. Demografileddet er 5 mrd. 2024-kroner i året, som departementet oppgir for 2011–2019, også brukt for årene etter.
 - **Prisomregning av folketrygden.** Med SSBs regnskapstall og budsjettdeflatoren ble folketrygdveksten høyere enn anslått i flere årganger. Undervurderingen i 2010–2014 står seg (rundt 9–12 mrd. per år), men avviket for 2017 forsvinner.
 - **Fondsbruken 2011–2019.** Departementet oppgir 12 mrd. 2024-kroner i året ([Finansdepartementet 2024, PM 2024, s. 140](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=140)). Vi får 14–18, avhengig av startår. Forskjellen er ikke forklart.

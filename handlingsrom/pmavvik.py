@@ -1,12 +1,13 @@
 """Deler avviket mellom ventet og faktisk oljefond i perspektivmeldingene, i prosent av BNP for Fastlands-Norge ved utgangen av 2025.
 
-Leser data/: pm_baner (lest av fra vektorkoordinatene i meldingenes figurer), fondsstrommer, nbim_fondet, bnp_fastland, kpi, utfall.
+Leser data/: pm_baner (lest av fra vektorkoordinatene i meldingenes figurer), fondsstrommer, nbim_fondet, bnp_fastland, kpi, prisvekst_ute, utfall.
 Skriver data/pm_fondsavvik.csv og data/pm_forutsetninger.csv.
 
-Ventet forløp: innbetaling og uttaksregel fra meldingen, avkastning = meldingens realavkastning + 2 prosent prisvekst, uendret krone.
-BNP-veksten er den som får forløpet til å treffe meldingens egen fondsbane i 2025. PM 2009 oppgir 4,5 prosent, og det er også det vi får.
+Ventet forløp: innbetaling, realavkastning og uttaksregel fra meldingen, men med faktisk prisvekst. Meldingene regner i faste kroner, så uventet prisvekst skal ikke telle som bom.
+Avkastning ventes å være realavkastningen + faktisk prisvekst ute (NBIM). Kronen ventes å svekke seg med forskjellen mellom prisveksten hjemme (KPI) og ute, altså uendret realkurs.
+BNP-veksten (reelt) er den som får forløpet til å treffe meldingens egen fondsbane i 2025. Med 2 prosent prisvekst gir den 4,5 prosent for PM 2009, som meldingen selv oppgir.
 Hver årsak byttes fra ventet til faktisk i alle rekkefølger, og snittet brukes (Shapley). Da avhenger ikke svaret av rekkefølgen.
-BNP-leddet omfatter både uventet vekst og prisstigning og senere revisjoner av nivået.
+BNP-leddet omfatter uventet realvekst, at prisen på BNP økte mer enn KPI, og senere revisjoner av nivået.
 """
 import csv, itertools, os
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
@@ -18,6 +19,9 @@ REG = {int(r['ar']): (float(r['kontantstrom_mrd']), float(r['overforing_mrd']), 
 N = {int(r['ar']): float(r['bnp_fastland_mrd']) for r in les('bnp_fastland')}
 KPI = {int(r['ar']): float(r['kpi_2015_100']) for r in les('kpi')}
 NB = {int(r['ar']): r for r in les('nbim_fondet')}
+HJEMME = {y: KPI[y] / KPI[y - 1] - 1 for y in KPI if y - 1 in KPI}
+UTE = {y: float(r['prisvekst_pst']) / 100 for r in les('prisvekst_ute') for y in range(int(r['fra']), int(r['til']) + 1)}  # snitt utledet av NBIMs årsrapport 2025, tabell 5
+MAL = .02  # inflasjonsmålet er 2 prosent, 2,5 før 2018; brukes bare til å regne om nominelle tall meldingene selv oppgir
 T = 2025
 LEDD = ('innbetaling', 'avkastning', 'krone', 'uttak', 'bnp', 'start')
 # melding: siste år før banen, ventet fond da (mrd.), fastlands-BNP slik det ble målt da, realavkastning
@@ -31,42 +35,44 @@ for y in range(2005, T + 1):
     d = {k: float(NB[y][k]) - float(NB[y - 1][k]) for k in ('avkastning_akk', 'krone_akk')}
     FAKTA[y] = dict(K=K, u=U / V[y], R=d['avkastning_akk'] / bas, C=d['krone_akk'] / bas, rest=V[y + 1] - V[y] - (K - U) - sum(d.values()))
 
-def forlop(m, g, faktisk=(), prisvekst=.02):
+def forlop(m, g, faktisk=(), hjemme=HJEMME, ute=UTE):
     """Fond ved utgangen av 2025 og BNP i 2025. 'faktisk' er leddene som byttes ut med det som skjedde."""
-    s, F, N0, real = M[m]; R = (1 + real) * (1 + prisvekst) - 1; b = N0
+    s, F, N0, real = M[m]; b = N0; nivaa = 1
     if 'start' in faktisk: F = V[s + 1]
     for y in range(s + 1, T + 1):
-        b *= 1 + g; f = FAKTA[y]
+        b *= (1 + g) * (1 + hjemme[y]); f = FAKTA[y]
+        R = (1 + real) * (1 + ute[y]) - 1; C = (1 + real) * (1 + hjemme[y]) - 1 - R
         if m in FASTE:  # banen er i faste kroner og uttaket lik realavkastningen, så innbetalingen er økningen i fondet
-            navn, basis = FASTE[m]; k = (B[m, navn][y + 1] - B[m, navn][y]) / real * (1 + prisvekst) ** (y - basis)
+            navn, basis = FASTE[m]; nivaa *= 1 + hjemme[y] if y > basis else 1; k = (B[m, navn][y + 1] - B[m, navn][y]) / real * nivaa
         else: k = B[m, 'innbetaling'][y] / 100 * b
         if 'innbetaling' in faktisk: k = f['K']
         u = f['u'] if 'uttak' in faktisk else real
-        if m == 'PM 2004' and y < 2010 and 'uttak' not in faktisk: u = B[m, 'bruk'][y] / 100 * M[m][2] * (1 + g) ** (y - s) / F  # over 4 prosent til banen nås
+        if m == 'PM 2004' and y < 2010 and 'uttak' not in faktisk: u = B[m, 'bruk'][y] / 100 * b / F  # over 4 prosent til banen nås
         netto = k - u * F
-        r = (f['R'] if 'avkastning' in faktisk else R) + (f['C'] if 'krone' in faktisk else 0)
+        r = (f['R'] if 'avkastning' in faktisk else R) + (f['C'] if 'krone' in faktisk else C)
         F += netto + r * (F + netto / 2) + (f['rest'] if 'start' in faktisk else 0)
     return F, N[T] if 'bnp' in faktisk else b
 
 def ventet_andel(m, g):
     real = M[m][3]
-    return B[m, 'fond'][T] if (m, 'fond') in B else B[m, 'bruk'][T + 1] / real * (1 + g)
+    return B[m, 'fond'][T] if (m, 'fond') in B else B[m, 'bruk'][T + 1] / real * (1 + g) * (1 + MAL)
 
-def del_opp(m, prisvekst=.02):
-    lo, hi = -.02, .15
+def del_opp(m, hjemme=HJEMME, ute=UTE):
+    lo, hi = -.04, .13
     for _ in range(60):
-        g = (lo + hi) / 2; F, b = forlop(m, g, (), prisvekst)
+        g = (lo + hi) / 2; F, b = forlop(m, g, (), hjemme, ute)
         lo, hi = (g, hi) if 100 * F / b > ventet_andel(m, g) else (lo, g)
     kjent = {}
     def verdi(p):
         p = frozenset(p)
-        if p not in kjent: F, b = forlop(m, g, p, prisvekst); kjent[p] = 100 * F / b
+        if p not in kjent: F, b = forlop(m, g, p, hjemme, ute); kjent[p] = 100 * F / b
         return kjent[p]
     P = list(itertools.permutations(LEDD))
     bid = {l: sum(verdi(p[:p.index(l) + 1]) - verdi(p[:p.index(l)]) for p in P) / len(P) for l in LEDD}
     assert abs(verdi(LEDD) - 100 * V[T + 1] / N[T]) < .01
     s, _, N0, _ = M[m]
-    return {'melding': m, 'ventet': verdi(()), **bid, 'faktisk': verdi(LEDD), 'bnp_vekst_ventet': 100 * g, 'bnp_vekst_faktisk': 100 * ((N[T] / N0) ** (1 / (T - s)) - 1),
+    return {'melding': m, 'ventet': verdi(()), **bid, 'faktisk': verdi(LEDD), 'fond_ventet_mrd_2025kr': forlop(m, g, (), hjemme, ute)[0], 'fond_faktisk_mrd': V[T + 1],
+            'bnp_realvekst_ventet': 100 * g, 'bnp_realvekst_faktisk': 100 * ((N[T] / N0 * KPI[s] / KPI[T]) ** (1 / (T - s)) - 1), 'bnp_vekst_ventet': 100 * ((1 + g) * (1 + MAL) - 1),
             'innbetalt_ventet_pst_bnp': None if m in FASTE else sum(B[m, 'innbetaling'][y] for y in range(s + 1, T + 1)) / (T - s),
             'innbetalt_faktisk_pst_bnp': sum(100 * REG[y][0] / N[y] for y in range(s + 1, T + 1)) / (T - s)}
 
@@ -74,10 +80,10 @@ OLJE = {'PM 2004': (2005, lambda y: 180), 'PM 2009': (2009, lambda y: 400), 'PM 
 FRA = {'PM 2004': 2008, 'PM 2009': 2010, 'PM 2013': 2014, 'PM 2017': 2017}
 def forutsetning(m):
     s, _, _, real = M[m]; basis, pris = OLJE[m]; ar = range(FRA[m], T + 1); geo = 1
-    for y in range(s + 1, T + 1): geo *= 1 + float(NB[y]['avkastning_pst_valutakurv']) / 100
+    for y in range(s + 1, T + 1): geo *= (1 + float(NB[y]['avkastning_pst_valutakurv']) / 100) / (1 + UTE[y])
     return {'melding': m, 'oljepris_kroner_av': basis, 'fra': FRA[m], 'oljepris_ventet': sum(map(pris, ar)) / len(ar), 'oljepris_faktisk': sum(REG[y][2] * KPI[basis] / KPI[y] for y in ar) / len(ar),
             'oljepris_faktisk_uten_2021_23': sum(REG[y][2] * KPI[basis] / KPI[y] for y in ar if y not in (2021, 2022, 2023)) / (len(ar) - 3),
-            'avkastning_ventet_nominelt': 100 * ((1 + real) * 1.02 - 1), 'avkastning_faktisk_nominelt': 100 * (geo ** (1 / (T - s)) - 1),
+            'realavkastning_ventet': 100 * real, 'realavkastning_faktisk': 100 * (geo ** (1 / (T - s)) - 1),
             'uttak_ventet': 100 * real, 'uttak_faktisk_2025': 100 * FAKTA[T]['u']}
 
 def skriv(navn, rader):
