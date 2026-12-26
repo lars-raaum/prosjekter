@@ -1,0 +1,89 @@
+"""Deler avviket mellom ventet og faktisk oljefond i perspektivmeldingene, i prosent av BNP for Fastlands-Norge ved utgangen av 2025.
+
+Leser data/: pm_baner (lest av fra vektorkoordinatene i meldingenes figurer), fondsstrommer, nbim_fondet, bnp_fastland, kpi, utfall.
+Skriver data/pm_fondsavvik.csv og data/pm_forutsetninger.csv.
+
+Ventet forløp: innbetaling og uttaksregel fra meldingen, avkastning = meldingens realavkastning + 2 prosent prisvekst, uendret krone.
+BNP-veksten er den som får forløpet til å treffe meldingens egen fondsbane i 2025. PM 2009 oppgir 4,5 prosent, og det er også det vi får.
+Hver årsak byttes fra ventet til faktisk i alle rekkefølger, og snittet brukes (Shapley). Da avhenger ikke svaret av rekkefølgen.
+BNP-leddet omfatter både uventet vekst og prisstigning og senere revisjoner av nivået.
+"""
+import csv, itertools, os
+os.chdir(os.path.dirname(os.path.abspath(__file__)))
+les = lambda n: list(csv.DictReader(open(f'data/{n}.csv')))
+B = {}
+for r in les('pm_baner'): B.setdefault((r['melding'], r['bane']), {})[int(r['ar'])] = float(r['verdi'])
+V = {int(r['ar']): float(r['fondsverdi_inngang']) for r in les('utfall') if r['fondsverdi_inngang']}
+REG = {int(r['ar']): (float(r['kontantstrom_mrd']), float(r['overforing_mrd']), float(r['oljepris_kr'])) for r in les('fondsstrommer') if r['type'] == 'regnskap'}
+N = {int(r['ar']): float(r['bnp_fastland_mrd']) for r in les('bnp_fastland')}
+KPI = {int(r['ar']): float(r['kpi_2015_100']) for r in les('kpi')}
+NB = {int(r['ar']): r for r in les('nbim_fondet')}
+T = 2025
+LEDD = ('innbetaling', 'avkastning', 'krone', 'uttak', 'bnp', 'start')
+# melding: siste år før banen, ventet fond da (mrd.), fastlands-BNP slik det ble målt da, realavkastning
+M = {'PM 2004': (2004, 1053.1, 1312.0, .04), 'PM 2009': (2008, 1.1984 * 1829.9, 1829.9, .04),
+     'PM 2013': (2012, 3793.1, 2202.6, .04), 'PM 2017': (2016, 225.9 / .03, 2731.0, .03), 'PM 2021': (2021, 10400.0, 3185.0, .03)}  # PM 2021: BNP utledet av 312 mrd. = 9,4 prosent i 2022
+FASTE = {'PM 2017': ('bruk_mrd_2017kr', 2017), 'PM 2021': ('bruk_mrd_2021kr', 2021)}  # baner i faste kroner
+
+FAKTA = {}
+for y in range(2005, T + 1):
+    K, U, _ = REG[y]; bas = V[y] + (K - U) / 2
+    d = {k: float(NB[y][k]) - float(NB[y - 1][k]) for k in ('avkastning_akk', 'krone_akk')}
+    FAKTA[y] = dict(K=K, u=U / V[y], R=d['avkastning_akk'] / bas, C=d['krone_akk'] / bas, rest=V[y + 1] - V[y] - (K - U) - sum(d.values()))
+
+def forlop(m, g, faktisk=(), prisvekst=.02):
+    """Fond ved utgangen av 2025 og BNP i 2025. 'faktisk' er leddene som byttes ut med det som skjedde."""
+    s, F, N0, real = M[m]; R = (1 + real) * (1 + prisvekst) - 1; b = N0
+    if 'start' in faktisk: F = V[s + 1]
+    for y in range(s + 1, T + 1):
+        b *= 1 + g; f = FAKTA[y]
+        if m in FASTE:  # banen er i faste kroner og uttaket lik realavkastningen, så innbetalingen er økningen i fondet
+            navn, basis = FASTE[m]; k = (B[m, navn][y + 1] - B[m, navn][y]) / real * (1 + prisvekst) ** (y - basis)
+        else: k = B[m, 'innbetaling'][y] / 100 * b
+        if 'innbetaling' in faktisk: k = f['K']
+        u = f['u'] if 'uttak' in faktisk else real
+        if m == 'PM 2004' and y < 2010 and 'uttak' not in faktisk: u = B[m, 'bruk'][y] / 100 * M[m][2] * (1 + g) ** (y - s) / F  # over 4 prosent til banen nås
+        netto = k - u * F
+        r = (f['R'] if 'avkastning' in faktisk else R) + (f['C'] if 'krone' in faktisk else 0)
+        F += netto + r * (F + netto / 2) + (f['rest'] if 'start' in faktisk else 0)
+    return F, N[T] if 'bnp' in faktisk else b
+
+def ventet_andel(m, g):
+    real = M[m][3]
+    return B[m, 'fond'][T] if (m, 'fond') in B else B[m, 'bruk'][T + 1] / real * (1 + g)
+
+def del_opp(m, prisvekst=.02):
+    lo, hi = -.02, .15
+    for _ in range(60):
+        g = (lo + hi) / 2; F, b = forlop(m, g, (), prisvekst)
+        lo, hi = (g, hi) if 100 * F / b > ventet_andel(m, g) else (lo, g)
+    kjent = {}
+    def verdi(p):
+        p = frozenset(p)
+        if p not in kjent: F, b = forlop(m, g, p, prisvekst); kjent[p] = 100 * F / b
+        return kjent[p]
+    P = list(itertools.permutations(LEDD))
+    bid = {l: sum(verdi(p[:p.index(l) + 1]) - verdi(p[:p.index(l)]) for p in P) / len(P) for l in LEDD}
+    assert abs(verdi(LEDD) - 100 * V[T + 1] / N[T]) < .01
+    s, _, N0, _ = M[m]
+    return {'melding': m, 'ventet': verdi(()), **bid, 'faktisk': verdi(LEDD), 'bnp_vekst_ventet': 100 * g, 'bnp_vekst_faktisk': 100 * ((N[T] / N0) ** (1 / (T - s)) - 1),
+            'innbetalt_ventet_pst_bnp': None if m in FASTE else sum(B[m, 'innbetaling'][y] for y in range(s + 1, T + 1)) / (T - s),
+            'innbetalt_faktisk_pst_bnp': sum(100 * REG[y][0] / N[y] for y in range(s + 1, T + 1)) / (T - s)}
+
+OLJE = {'PM 2004': (2005, lambda y: 180), 'PM 2009': (2009, lambda y: 400), 'PM 2013': (2013, lambda y: 525), 'PM 2017': (2017, lambda y: 480 + 30 * min(y - 2017, 8) / 8)}
+FRA = {'PM 2004': 2008, 'PM 2009': 2010, 'PM 2013': 2014, 'PM 2017': 2017}
+def forutsetning(m):
+    s, _, _, real = M[m]; basis, pris = OLJE[m]; ar = range(FRA[m], T + 1); geo = 1
+    for y in range(s + 1, T + 1): geo *= 1 + float(NB[y]['avkastning_pst_valutakurv']) / 100
+    return {'melding': m, 'oljepris_kroner_av': basis, 'fra': FRA[m], 'oljepris_ventet': sum(map(pris, ar)) / len(ar), 'oljepris_faktisk': sum(REG[y][2] * KPI[basis] / KPI[y] for y in ar) / len(ar),
+            'oljepris_faktisk_uten_2021_23': sum(REG[y][2] * KPI[basis] / KPI[y] for y in ar if y not in (2021, 2022, 2023)) / (len(ar) - 3),
+            'avkastning_ventet_nominelt': 100 * ((1 + real) * 1.02 - 1), 'avkastning_faktisk_nominelt': 100 * (geo ** (1 / (T - s)) - 1),
+            'uttak_ventet': 100 * real, 'uttak_faktisk_2025': 100 * FAKTA[T]['u']}
+
+def skriv(navn, rader):
+    with open(f'data/{navn}.csv', 'w') as f:
+        w = csv.DictWriter(f, rader[0], lineterminator='\n'); w.writeheader(); w.writerows({k: round(v, 1) if isinstance(v, float) else v for k, v in r.items()} for r in rader)
+if __name__ == '__main__':
+    A = [del_opp(m) for m in M]; F = [forutsetning(m) for m in OLJE]
+    skriv('pm_fondsavvik', A); skriv('pm_forutsetninger', F)
+    for r in A + F: print({k: round(v, 1) if isinstance(v, float) else v for k, v in r.items()})

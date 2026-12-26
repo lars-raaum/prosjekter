@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" width="900" height="640" font-family="Inter, Arial, sans-serif">
+<rect width="900" height="640" fill="#fff"/>
+<text x="30" y="42" font-size="25" font-weight="600" fill="#191919">Alle fem meldingene ventet et mye mindre oljefond</text>
+<text x="30" y="72" font-size="17" fill="#666666">Fondet ved utgangen av året, prosent av BNP for Fastlands-Norge.</text>
+<text x="30" y="96" font-size="17" fill="#666666">Grå linjer er banene i perspektivmeldingene (PM), lest av fra figurene.</text>
+<line x1="75" x2="765" y1="555.0" y2="555.0" stroke="#e8e8e8"/>
+<text x="66.0" y="560.0" font-size="16" fill="#666666" text-anchor="end" font-weight="400">0</text>
+<line x1="75" x2="765" y1="471.0" y2="471.0" stroke="#e8e8e8"/>
+<text x="66.0" y="476.0" font-size="16" fill="#666666" text-anchor="end" font-weight="400">100</text>
+<line x1="75" x2="765" y1="387.0" y2="387.0" stroke="#e8e8e8"/>
+<text x="66.0" y="392.0" font-size="16" fill="#666666" text-anchor="end" font-weight="400">200</text>
+<line x1="75" x2="765" y1="303.0" y2="303.0" stroke="#e8e8e8"/>
+<text x="66.0" y="308.0" font-size="16" fill="#666666" text-anchor="end" font-weight="400">300</text>
+<line x1="75" x2="765" y1="219.0" y2="219.0" stroke="#e8e8e8"/>
+<text x="66.0" y="224.0" font-size="16" fill="#666666" text-anchor="end" font-weight="400">400</text>
+<line x1="75" x2="765" y1="135.0" y2="135.0" stroke="#e8e8e8"/>
+<text x="66.0" y="140.0" font-size="16" fill="#666666" text-anchor="end" font-weight="400">500</text>
+<text x="126.1" y="582.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">2005</text>
+<text x="253.9" y="582.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">2010</text>
+<text x="381.7" y="582.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">2015</text>
+<text x="509.4" y="582.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">2020</text>
+<text x="637.2" y="582.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">2025</text>
+<text x="765.0" y="582.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">2030</text>
+<polyline fill="none" stroke="#b9b9b9" stroke-width="2.5" stroke-linejoin="round"  points="202.8,454.3 228.3,448.0 253.9,434.2 279.4,420.2 305.0,409.8 330.6,400.7 356.1,392.1 381.7,386.7 407.2,379.6 432.8,371.3 458.3,365.9 483.9,361.8 509.4,358.3 535.0,354.6 560.6,353.7 586.1,349.1 611.7,347.1 637.2,346.8 662.8,346.8 688.3,346.8 713.9,347.7 739.4,349.3 765.0,349.6"/>
+<text x="775.0" y="354.6" font-size="16" fill="#666666" text-anchor="start" font-weight="600">PM 2009</text>
+<polyline fill="none" stroke="#b9b9b9" stroke-width="2.5" stroke-linejoin="round"  points="330.6,400.4 356.1,397.9 381.7,395.4 407.2,392.9 432.8,390.4 458.3,387.9 483.9,385.5 509.4,383.0 535.0,380.5 560.6,378.0 586.1,375.5 611.7,373.0 637.2,370.5 662.8,369.8 688.3,369.0 713.9,368.2 739.4,367.4 765.0,366.6"/>
+<text x="775.0" y="371.6" font-size="16" fill="#666666" text-anchor="start" font-weight="600">PM 2013</text>
+<polyline fill="none" stroke="#b9b9b9" stroke-width="2.5" stroke-linejoin="round"  points="228.3,446.3 253.9,441.4 279.4,437.3 305.0,433.7 330.6,428.9 356.1,424.7 381.7,422.3 407.2,420.1 432.8,416.4 458.3,415.7 483.9,414.9 509.4,413.3 535.0,411.8 560.6,411.3 586.1,410.5 611.7,410.5 637.2,409.6 662.8,407.4 688.3,407.4 713.9,407.4 739.4,407.2"/>
+<text x="749.4" y="412.2" font-size="16" fill="#666666" text-anchor="start" font-weight="600">PM 2004</text>
+<polyline fill="none" stroke="#b9b9b9" stroke-width="2.5" stroke-linejoin="round"  points="407.2,326.8 432.8,327.1 458.3,327.1 483.9,327.1 509.4,326.2 535.0,325.1 560.6,323.9 586.1,322.7 611.7,321.3 637.2,319.8 662.8,318.7 688.3,318.4 713.9,319.0 739.4,319.8"/>
+<text x="749.4" y="324.8" font-size="16" fill="#666666" text-anchor="start" font-weight="600">PM 2017</text>
+<polyline fill="none" stroke="#b9b9b9" stroke-width="2.5" stroke-linejoin="round"  points="535.0,280.6 560.6,281.8 586.1,281.8 611.7,278.9 637.2,278.9 662.8,275.7 688.3,275.7 713.9,275.7 739.4,275.7"/>
+<text x="749.4" y="280.7" font-size="16" fill="#666666" text-anchor="start" font-weight="600">PM 2021</text>
+<polyline fill="none" stroke="#257de0" stroke-width="3.5" stroke-linejoin="round"  points="75.0,500.5 100.6,494.7 126.1,478.2 151.7,465.7 177.2,463.6 202.8,458.3 228.3,444.4 253.9,433.2 279.4,429.6 305.0,418.8 330.6,385.5 356.1,348.3 381.7,323.5 407.2,328.7 432.8,309.6 458.3,327.3 483.9,289.7 509.4,268.5 535.0,254.9 560.6,285.2 586.1,225.8 611.7,162.7 637.2,152.8"/>
+<text x="580.1" y="174.7" font-size="17" fill="#191919" text-anchor="end" font-weight="600">Faktisk</text>
+<text x="647.2" y="157.8" font-size="17" fill="#191919" text-anchor="start" font-weight="600">479</text>
+<text x="30.0" y="622.0" font-size="14" fill="#666666" text-anchor="start" font-weight="400">Vår beregning. Kilder: Perspektivmeldingene 2004–2021, Nasjonalbudsjettet 2023 og 2027, SSB.</text>
+</svg>

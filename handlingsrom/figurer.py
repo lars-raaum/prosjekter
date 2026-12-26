@@ -94,3 +94,38 @@ for i, (navn, k) in enumerate((('Netto innskudd', ('olje_inn', 'uttak')), ('Avka
         if (a, v) == st: s.append(t(X + 7, Y(v) + (-7 if v > 0 else 19), f'{v:+.0f}'.replace('-', '−'), INK, 'middle', 15, 600).replace('<text', '<text stroke="#fff" stroke-width="5" paint-order="stroke"'))
 s += [t(30, 772, 'Vår beregning. Kilder: Nasjonalbudsjettene 2004–2027 (Finansdepartementet) og Norges Bank Investment Management.', z=14), '</svg>']
 open('figur-fondsavvik.svg', 'w').write('\n'.join(s))
+
+# 6: ventet fond i hver perspektivmelding, prosent av fastlands-BNP ved utgangen av året
+B = {}
+for r in les('pm_baner'): B.setdefault((r['melding'], r['bane']), {})[int(r['ar'])] = float(r['verdi'])
+G = {r['melding']: float(r['bnp_vekst_ventet']) / 100 for r in les('pm_fondsavvik')}
+U = {int(r['ar']): r for r in les('utfall')}; V = {a: float(r['fondsverdi_inngang']) for a, r in U.items() if r['fondsverdi_inngang']}; N = {int(r['ar']): float(r['bnp_fastland_mrd']) for r in les('bnp_fastland')}
+bane = {m: B[m, 'fond'] for m in ('PM 2009', 'PM 2013')}
+for m, real, fra in (('PM 2004', 4, 2010), ('PM 2017', 3, 2017), ('PM 2021', 3, 2022)):  # fond = uttak / uttaksprosent, flyttet fra inngangen til utgangen av året
+    d = B[m, 'bruk']; bane[m] = {a - 1: d[a] / real * 100 * (1 + G[m]) for a in d if a >= fra}
+H = 640; x = lambda a: 75 + (a - 2003) / 27 * 690; y = lambda v: 555 - v / 500 * 420
+s = topp(H, 'Alle fem meldingene ventet et mye mindre oljefond', ['Fondet ved utgangen av året, prosent av BNP for Fastlands-Norge.', 'Grå linjer er banene i perspektivmeldingene (PM), lest av fra figurene.'])
+for v in range(0, 501, 100): s += [f'<line x1="75" x2="765" y1="{y(v)}" y2="{y(v)}" stroke="{GRID}"/>', t(66, y(v) + 5, v, a='end')]
+for a in range(2005, 2031, 5): s.append(t(x(a), 582, a, a='middle'))
+linje = lambda d, c, w, e='': f'<polyline fill="none" stroke="{c}" stroke-width="{w}" stroke-linejoin="round" {e} points="' + ' '.join(f'{x(a):.1f},{y(v):.1f}' for a, v in sorted(d.items())) + '"/>'
+for m, d in bane.items():
+    s += [linje(d, GR, 2.5), t(x(max(d)) + 10, y(d[max(d)]) + 5, m, SEK, z=16, w=600)]
+F = {a - 1: 100 * V[a] / N[a - 1] for a in V if a - 1 in N and a - 1 >= 2003}
+s += [linje(F, BL, 3.5), t(x(2023) - 6, y(F[2024]) + 12, 'Faktisk', INK, 'end', 17, 600), t(x(2025) + 10, y(F[2025]) + 5, f'{F[2025]:.0f}', INK, z=17, w=600),
+      t(30, 622, 'Vår beregning. Kilder: Perspektivmeldingene 2004–2021, Nasjonalbudsjettet 2023 og 2027, SSB.', z=14), '</svg>']
+open('figur-pm-fond.svg', 'w').write('\n'.join(s))
+
+# 7: 3-prosentbanen i PM 2021, departementets oppdatering året etter og utfallet
+H = 610; x = lambda a: 75 + (a - 2022) / 8 * 520; y = lambda v: 520 - (v - 8) / 6 * 350
+s = topp(H, 'Høsten 2022 viste departementet en ny bane, men brukte det gamle tallet', ['Tre prosent av oljefondet, prosent av trend-BNP for Fastlands-Norge.', 'Aksen starter på 8.'])
+s[2] = s[2].replace('font-size="25"', 'font-size="23"')
+for v in range(8, 15): s += [f'<line x1="75" x2="595" y1="{y(v):.1f}" y2="{y(v):.1f}" stroke="{GRID}"/>', t(66, y(v) + 5, v, a='end')]
+for a in range(2022, 2031, 2): s.append(t(x(a), 548, a, a='middle'))
+F = {a: .03 * V[a] * float(U[a]['strukturelt_underskudd_pst_trend_bnp']) / float(U[a]['strukturelt_underskudd']) for a in range(2022, 2028)}
+P = {k: B['PM 2021', k] for k in ('bruk', 'oppdatert_normal_gasspris', 'oppdatert_hoy_gasspris')}
+s += [linje(P['bruk'], GR, 3), linje(P['oppdatert_normal_gasspris'], OR, 2.5, 'stroke-dasharray="6 5"'), linje(P['oppdatert_hoy_gasspris'], OR, 2.5), linje(F, BL, 3.5)]
+s += [t(x(2026.5), y(F[2026]) - 8, 'Faktisk', INK, 'middle', 17, 600)]
+for k, a, b in (('bruk', 'PM 2021', 'februar 2021'), ('oppdatert_normal_gasspris', 'Oppdatert', 'høsten 2022, normale gasspriser'), ('oppdatert_hoy_gasspris', 'Oppdatert', 'høsten 2022, høye gasspriser')):
+    s += [t(x(2030) + 12, y(P[k][2030]) + 2, a, INK, z=16, w=600), t(x(2030) + 12, y(P[k][2030]) + 21, b, z=15)]
+s += [t(30, 592, '2027 er anslag. Kilde: Nasjonalbudsjettet 2023 (figur 3.23) og 2027, Finansdepartementet. Faktisk er vår beregning.', z=14), '</svg>']
+open('figur-pm2021.svg', 'w').write('\n'.join(s))

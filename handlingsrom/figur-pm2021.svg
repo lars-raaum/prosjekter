@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 610" width="900" height="610" font-family="Inter, Arial, sans-serif">
+<rect width="900" height="610" fill="#fff"/>
+<text x="30" y="42" font-size="23" font-weight="600" fill="#191919">Høsten 2022 viste departementet en ny bane, men brukte det gamle tallet</text>
+<text x="30" y="72" font-size="17" fill="#666666">Tre prosent av oljefondet, prosent av trend-BNP for Fastlands-Norge.</text>
+<text x="30" y="96" font-size="17" fill="#666666">Aksen starter på 8.</text>
+<line x1="75" x2="595" y1="520.0" y2="520.0" stroke="#e8e8e8"/>
+<text x="66.0" y="525.0" font-size="16" fill="#666666" text-anchor="end" font-weight="400">8</text>
+<line x1="75" x2="595" y1="461.7" y2="461.7" stroke="#e8e8e8"/>
+<text x="66.0" y="466.7" font-size="16" fill="#666666" text-anchor="end" font-weight="400">9</text>
+<line x1="75" x2="595" y1="403.3" y2="403.3" stroke="#e8e8e8"/>
+<text x="66.0" y="408.3" font-size="16" fill="#666666" text-anchor="end" font-weight="400">10</text>
+<line x1="75" x2="595" y1="345.0" y2="345.0" stroke="#e8e8e8"/>
+<text x="66.0" y="350.0" font-size="16" fill="#666666" text-anchor="end" font-weight="400">11</text>
+<line x1="75" x2="595" y1="286.7" y2="286.7" stroke="#e8e8e8"/>
+<text x="66.0" y="291.7" font-size="16" fill="#666666" text-anchor="end" font-weight="400">12</text>
+<line x1="75" x2="595" y1="228.3" y2="228.3" stroke="#e8e8e8"/>
+<text x="66.0" y="233.3" font-size="16" fill="#666666" text-anchor="end" font-weight="400">13</text>
+<line x1="75" x2="595" y1="170.0" y2="170.0" stroke="#e8e8e8"/>
+<text x="66.0" y="175.0" font-size="16" fill="#666666" text-anchor="end" font-weight="400">14</text>
+<text x="75.0" y="548.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">2022</text>
+<text x="205.0" y="548.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">2024</text>
+<text x="335.0" y="548.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">2026</text>
+<text x="465.0" y="548.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">2028</text>
+<text x="595.0" y="548.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">2030</text>
+<polyline fill="none" stroke="#b9b9b9" stroke-width="3" stroke-linejoin="round"  points="75.0,436.0 140.0,438.3 205.0,438.3 270.0,432.5 335.0,432.5 400.0,426.1 465.0,426.1 530.0,426.1 595.0,426.1"/>
+<polyline fill="none" stroke="#f47230" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="6 5" points="140.0,368.3 205.0,339.2 270.0,327.5 335.0,315.8 400.0,303.6 465.0,291.9 530.0,286.7 595.0,286.7"/>
+<polyline fill="none" stroke="#f47230" stroke-width="2.5" stroke-linejoin="round"  points="140.0,368.3 205.0,309.4 270.0,269.2 335.0,240.0 400.0,222.5 465.0,216.1 530.0,210.2 595.0,210.2"/>
+<polyline fill="none" stroke="#257de0" stroke-width="3.5" stroke-linejoin="round"  points="75.0,411.9 140.0,438.5 205.0,326.3 270.0,197.1 335.0,176.9 400.0,174.9"/>
+<text x="367.5" y="168.9" font-size="17" fill="#191919" text-anchor="middle" font-weight="600">Faktisk</text>
+<text x="607.0" y="428.1" font-size="16" fill="#191919" text-anchor="start" font-weight="600">PM 2021</text>
+<text x="607.0" y="447.1" font-size="15" fill="#666666" text-anchor="start" font-weight="400">februar 2021</text>
+<text x="607.0" y="288.7" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Oppdatert</text>
+<text x="607.0" y="307.7" font-size="15" fill="#666666" text-anchor="start" font-weight="400">høsten 2022, normale gasspriser</text>
+<text x="607.0" y="212.2" font-size="16" fill="#191919" text-anchor="start" font-weight="600">Oppdatert</text>
+<text x="607.0" y="231.2" font-size="15" fill="#666666" text-anchor="start" font-weight="400">høsten 2022, høye gasspriser</text>
+<text x="30.0" y="592.0" font-size="14" fill="#666666" text-anchor="start" font-weight="400">2027 er anslag. Kilde: Nasjonalbudsjettet 2023 (figur 3.23) og 2027, Finansdepartementet. Faktisk er vår beregning.</text>
+</svg>
