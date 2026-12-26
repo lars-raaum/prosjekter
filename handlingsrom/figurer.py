@@ -1,4 +1,4 @@
-"""Lager figur-fond.svg, figur-handlingsrom.svg og figur-2017-2024.svg fra data/. Kjør beregn.py først."""
+"""Lager figurene (.svg) fra data/. Kjør beregn.py og fondsavvik.py først."""
 import csv, os
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
 les = lambda n: list(csv.DictReader(open(f'data/{n}.csv')))
@@ -78,3 +78,19 @@ pl = lambda k, ekstra: f'<polyline fill="none" stroke="{BL}" stroke-linejoin="ro
 s += [pl(2, 'stroke-width="2.5" stroke-dasharray="6 5"'), pl(1, 'stroke-width="3.5"'), t(x(2027) + 10, y(12.6) + 5, 'Faktisk', INK, z=17, w=600), t(x(2027) + 10, y(10.9) + 5, 'Uten Ukraina-støtte', INK, z=16),
       t(30, 622, '2026 og 2027 er anslag. Kilde: Perspektivmeldingene 2004–2017 og Nasjonalbudsjettet 2027.', z=14), '</svg>']
 open('figur-perspektivmeldinger.svg', 'w').write('\n'.join(s))
+
+# 5: hvorfor fondet avvek fra anslaget
+R = [r for r in les('fondsavvik') if r['ar_fram'] == '3']; g = lambda r, *k: sum(100 * float(r[q]) for q in k) / float(r['anslag'])
+H = 790; s = topp(H, 'Først bommet anslaget på oljepengene, så på børs og krone', ['Avvik mellom faktisk og anslått fondsverdi tre år fram, delt på årsak.', 'Prosent av anslaget. Hver stolpe er ett nasjonalbudsjett, NB 2004–NB 2021.'])
+for i, (navn, k) in enumerate((('Netto innskudd', ('olje_inn', 'uttak')), ('Avkastning', ('avkastning',)), ('Kronekurs', ('krone',)), ('Startverdi og rest', ('start', 'annet')))):
+    x0, y0 = 75 + 425 * (i % 2), 160 + 300 * (i // 2); Y = lambda v: y0 + 35 + (40 - v) / 80 * 200
+    s.append(t(x0 - 45, y0 + 8, navn, INK, z=19, w=600))
+    for v in (-40, -20, 0, 20, 40): s += [f'<line x1="{x0}" x2="{x0+360}" y1="{Y(v)}" y2="{Y(v)}" stroke="{SEK if v == 0 else GRID}"/>', t(x0 - 8, Y(v) + 5, str(v).replace('-', '−'), a='end', z=14)]
+    q = [(int(r['argang']), g(r, *k)) for r in R]; st = max(q, key=lambda z: abs(z[1]))
+    for a, v in q:
+        X = x0 + 4 + (a - 2004) * 20
+        s.append(f'<rect x="{X}" width="14" y="{min(Y(v), Y(0)):.1f}" height="{abs(Y(v)-Y(0)):.1f}" rx="2" fill="{BL}"/>')
+        if a % 5 == 0: s.append(t(X + 7, y0 + 258, a, a='middle', z=14))
+        if (a, v) == st: s.append(t(X + 7, Y(v) + (-7 if v > 0 else 19), f'{v:+.0f}'.replace('-', '−'), INK, 'middle', 15, 600).replace('<text', '<text stroke="#fff" stroke-width="5" paint-order="stroke"'))
+s += [t(30, 772, 'Vår beregning. Kilder: Nasjonalbudsjettene 2004–2027 (Finansdepartementet) og Norges Bank Investment Management.', z=14), '</svg>']
+open('figur-fondsavvik.svg', 'w').write('\n'.join(s))

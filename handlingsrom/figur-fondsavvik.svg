@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 790" width="900" height="790" font-family="Inter, Arial, sans-serif">
+<rect width="900" height="790" fill="#fff"/>
+<text x="30" y="42" font-size="25" font-weight="600" fill="#191919">Først bommet anslaget på oljepengene, så på børs og krone</text>
+<text x="30" y="72" font-size="17" fill="#666666">Avvik mellom faktisk og anslått fondsverdi tre år fram, delt på årsak.</text>
+<text x="30" y="96" font-size="17" fill="#666666">Prosent av anslaget. Hver stolpe er ett nasjonalbudsjett, NB 2004–NB 2021.</text>
+<text x="30.0" y="168.0" font-size="19" fill="#191919" text-anchor="start" font-weight="600">Netto innskudd</text>
+<line x1="75" x2="435" y1="395.0" y2="395.0" stroke="#e8e8e8"/>
+<text x="67.0" y="400.0" font-size="14" fill="#666666" text-anchor="end" font-weight="400">−40</text>
+<line x1="75" x2="435" y1="345.0" y2="345.0" stroke="#e8e8e8"/>
+<text x="67.0" y="350.0" font-size="14" fill="#666666" text-anchor="end" font-weight="400">−20</text>
+<line x1="75" x2="435" y1="295.0" y2="295.0" stroke="#666666"/>
+<text x="67.0" y="300.0" font-size="14" fill="#666666" text-anchor="end" font-weight="400">0</text>
+<line x1="75" x2="435" y1="245.0" y2="245.0" stroke="#e8e8e8"/>
+<text x="67.0" y="250.0" font-size="14" fill="#666666" text-anchor="end" font-weight="400">20</text>
+<line x1="75" x2="435" y1="195.0" y2="195.0" stroke="#e8e8e8"/>
+<text x="67.0" y="200.0" font-size="14" fill="#666666" text-anchor="end" font-weight="400">40</text>
+<rect x="79" width="14" y="209.6" height="85.4" rx="2" fill="#257de0"/>
+<text stroke="#fff" stroke-width="5" paint-order="stroke" x="86.0" y="202.6" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">+34</text>
+<rect x="99" width="14" y="232.7" height="62.3" rx="2" fill="#257de0"/>
+<text x="106.0" y="418.0" font-size="14" fill="#666666" text-anchor="middle" font-weight="400">2005</text>
+<rect x="119" width="14" y="270.0" height="25.0" rx="2" fill="#257de0"/>
+<rect x="139" width="14" y="292.0" height="3.0" rx="2" fill="#257de0"/>
+<rect x="159" width="14" y="291.6" height="3.4" rx="2" fill="#257de0"/>
+<rect x="179" width="14" y="295.0" height="15.8" rx="2" fill="#257de0"/>
+<rect x="199" width="14" y="255.8" height="39.2" rx="2" fill="#257de0"/>
+<text x="206.0" y="418.0" font-size="14" fill="#666666" text-anchor="middle" font-weight="400">2010</text>
+<rect x="219" width="14" y="268.7" height="26.3" rx="2" fill="#257de0"/>
+<rect x="239" width="14" y="280.0" height="15.0" rx="2" fill="#257de0"/>
+<rect x="259" width="14" y="293.1" height="1.9" rx="2" fill="#257de0"/>
+<rect x="279" width="14" y="295.0" height="8.0" rx="2" fill="#257de0"/>
+<rect x="299" width="14" y="295.0" height="8.9" rx="2" fill="#257de0"/>
+<text x="306.0" y="418.0" font-size="14" fill="#666666" text-anchor="middle" font-weight="400">2015</text>
+<rect x="319" width="14" y="295.0" height="2.8" rx="2" fill="#257de0"/>
+<rect x="339" width="14" y="284.9" height="10.1" rx="2" fill="#257de0"/>
+<rect x="359" width="14" y="295.0" height="1.3" rx="2" fill="#257de0"/>
+<rect x="379" width="14" y="295.0" height="11.9" rx="2" fill="#257de0"/>
+<rect x="399" width="14" y="282.1" height="12.9" rx="2" fill="#257de0"/>
+<text x="406.0" y="418.0" font-size="14" fill="#666666" text-anchor="middle" font-weight="400">2020</text>
+<rect x="419" width="14" y="251.9" height="43.1" rx="2" fill="#257de0"/>
+<text x="455.0" y="168.0" font-size="19" fill="#191919" text-anchor="start" font-weight="600">Avkastning</text>
+<line x1="500" x2="860" y1="395.0" y2="395.0" stroke="#e8e8e8"/>
+<text x="492.0" y="400.0" font-size="14" fill="#666666" text-anchor="end" font-weight="400">−40</text>
+<line x1="500" x2="860" y1="345.0" y2="345.0" stroke="#e8e8e8"/>
+<text x="492.0" y="350.0" font-size="14" fill="#666666" text-anchor="end" font-weight="400">−20</text>
+<line x1="500" x2="860" y1="295.0" y2="295.0" stroke="#666666"/>
+<text x="492.0" y="300.0" font-size="14" fill="#666666" text-anchor="end" font-weight="400">0</text>
+<line x1="500" x2="860" y1="245.0" y2="245.0" stroke="#e8e8e8"/>
+<text x="492.0" y="250.0" font-size="14" fill="#666666" text-anchor="end" font-weight="400">20</text>
+<line x1="500" x2="860" y1="195.0" y2="195.0" stroke="#e8e8e8"/>
+<text x="492.0" y="200.0" font-size="14" fill="#666666" text-anchor="end" font-weight="400">40</text>
+<rect x="504" width="14" y="272.4" height="22.6" rx="2" fill="#257de0"/>
+<rect x="524" width="14" y="278.4" height="16.6" rx="2" fill="#257de0"/>
+<text x="531.0" y="418.0" font-size="14" fill="#666666" text-anchor="middle" font-weight="400">2005</text>
+<rect x="544" width="14" y="295.0" height="76.8" rx="2" fill="#257de0"/>
+<text stroke="#fff" stroke-width="5" paint-order="stroke" x="551.0" y="390.8" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">−31</text>
+<rect x="564" width="14" y="295.0" height="30.9" rx="2" fill="#257de0"/>
+<rect x="584" width="14" y="295.0" height="10.4" rx="2" fill="#257de0"/>
+<rect x="604" width="14" y="273.2" height="21.8" rx="2" fill="#257de0"/>
+<rect x="624" width="14" y="287.2" height="7.8" rx="2" fill="#257de0"/>
+<text x="631.0" y="418.0" font-size="14" fill="#666666" text-anchor="middle" font-weight="400">2010</text>
+<rect x="644" width="14" y="268.2" height="26.8" rx="2" fill="#257de0"/>
+<rect x="664" width="14" y="233.6" height="61.4" rx="2" fill="#257de0"/>
+<rect x="684" width="14" y="255.4" height="39.6" rx="2" fill="#257de0"/>
+<rect x="704" width="14" y="279.4" height="15.6" rx="2" fill="#257de0"/>
+<rect x="724" width="14" y="268.6" height="26.4" rx="2" fill="#257de0"/>
+<text x="731.0" y="418.0" font-size="14" fill="#666666" text-anchor="middle" font-weight="400">2015</text>
+<rect x="744" width="14" y="295.0" height="11.0" rx="2" fill="#257de0"/>
+<rect x="764" width="14" y="262.3" height="32.7" rx="2" fill="#257de0"/>
+<rect x="784" width="14" y="266.1" height="28.9" rx="2" fill="#257de0"/>
+<rect x="804" width="14" y="222.8" height="72.2" rx="2" fill="#257de0"/>
+<rect x="824" width="14" y="295.0" height="11.4" rx="2" fill="#257de0"/>
+<text x="831.0" y="418.0" font-size="14" fill="#666666" text-anchor="middle" font-weight="400">2020</text>
+<rect x="844" width="14" y="282.7" height="12.3" rx="2" fill="#257de0"/>
+<text x="30.0" y="468.0" font-size="19" fill="#191919" text-anchor="start" font-weight="600">Kronekurs</text>
+<line x1="75" x2="435" y1="695.0" y2="695.0" stroke="#e8e8e8"/>
+<text x="67.0" y="700.0" font-size="14" fill="#666666" text-anchor="end" font-weight="400">−40</text>
+<line x1="75" x2="435" y1="645.0" y2="645.0" stroke="#e8e8e8"/>
+<text x="67.0" y="650.0" font-size="14" fill="#666666" text-anchor="end" font-weight="400">−20</text>
+<line x1="75" x2="435" y1="595.0" y2="595.0" stroke="#666666"/>
+<text x="67.0" y="600.0" font-size="14" fill="#666666" text-anchor="end" font-weight="400">0</text>
+<line x1="75" x2="435" y1="545.0" y2="545.0" stroke="#e8e8e8"/>
+<text x="67.0" y="550.0" font-size="14" fill="#666666" text-anchor="end" font-weight="400">20</text>
+<line x1="75" x2="435" y1="495.0" y2="495.0" stroke="#e8e8e8"/>
+<text x="67.0" y="500.0" font-size="14" fill="#666666" text-anchor="end" font-weight="400">40</text>
+<rect x="79" width="14" y="595.0" height="8.1" rx="2" fill="#257de0"/>
+<rect x="99" width="14" y="595.0" height="21.8" rx="2" fill="#257de0"/>
+<text x="106.0" y="718.0" font-size="14" fill="#666666" text-anchor="middle" font-weight="400">2005</text>
+<rect x="119" width="14" y="561.5" height="33.5" rx="2" fill="#257de0"/>
+<rect x="139" width="14" y="595.0" height="5.3" rx="2" fill="#257de0"/>
+<rect x="159" width="14" y="588.7" height="6.3" rx="2" fill="#257de0"/>
+<rect x="179" width="14" y="595.0" height="26.1" rx="2" fill="#257de0"/>
+<rect x="199" width="14" y="595.0" height="13.5" rx="2" fill="#257de0"/>
+<text x="206.0" y="718.0" font-size="14" fill="#666666" text-anchor="middle" font-weight="400">2010</text>
+<rect x="219" width="14" y="587.4" height="7.6" rx="2" fill="#257de0"/>
+<rect x="239" width="14" y="548.8" height="46.2" rx="2" fill="#257de0"/>
+<rect x="259" width="14" y="511.1" height="83.9" rx="2" fill="#257de0"/>
+<text stroke="#fff" stroke-width="5" paint-order="stroke" x="266.0" y="504.1" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">+34</text>
+<rect x="279" width="14" y="550.4" height="44.6" rx="2" fill="#257de0"/>
+<rect x="299" width="14" y="581.1" height="13.9" rx="2" fill="#257de0"/>
+<text x="306.0" y="718.0" font-size="14" fill="#666666" text-anchor="middle" font-weight="400">2015</text>
+<rect x="319" width="14" y="595.0" height="2.0" rx="2" fill="#257de0"/>
+<rect x="339" width="14" y="583.9" height="11.1" rx="2" fill="#257de0"/>
+<rect x="359" width="14" y="583.6" height="11.4" rx="2" fill="#257de0"/>
+<rect x="379" width="14" y="591.1" height="3.9" rx="2" fill="#257de0"/>
+<rect x="399" width="14" y="579.7" height="15.3" rx="2" fill="#257de0"/>
+<text x="406.0" y="718.0" font-size="14" fill="#666666" text-anchor="middle" font-weight="400">2020</text>
+<rect x="419" width="14" y="572.7" height="22.3" rx="2" fill="#257de0"/>
+<text x="455.0" y="468.0" font-size="19" fill="#191919" text-anchor="start" font-weight="600">Startverdi og rest</text>
+<line x1="500" x2="860" y1="695.0" y2="695.0" stroke="#e8e8e8"/>
+<text x="492.0" y="700.0" font-size="14" fill="#666666" text-anchor="end" font-weight="400">−40</text>
+<line x1="500" x2="860" y1="645.0" y2="645.0" stroke="#e8e8e8"/>
+<text x="492.0" y="650.0" font-size="14" fill="#666666" text-anchor="end" font-weight="400">−20</text>
+<line x1="500" x2="860" y1="595.0" y2="595.0" stroke="#666666"/>
+<text x="492.0" y="600.0" font-size="14" fill="#666666" text-anchor="end" font-weight="400">0</text>
+<line x1="500" x2="860" y1="545.0" y2="545.0" stroke="#e8e8e8"/>
+<text x="492.0" y="550.0" font-size="14" fill="#666666" text-anchor="end" font-weight="400">20</text>
+<line x1="500" x2="860" y1="495.0" y2="495.0" stroke="#e8e8e8"/>
+<text x="492.0" y="500.0" font-size="14" fill="#666666" text-anchor="end" font-weight="400">40</text>
+<rect x="504" width="14" y="593.2" height="1.8" rx="2" fill="#257de0"/>
+<rect x="524" width="14" y="595.0" height="4.7" rx="2" fill="#257de0"/>
+<text x="531.0" y="718.0" font-size="14" fill="#666666" text-anchor="middle" font-weight="400">2005</text>
+<rect x="544" width="14" y="591.4" height="3.6" rx="2" fill="#257de0"/>
+<rect x="564" width="14" y="594.8" height="0.2" rx="2" fill="#257de0"/>
+<rect x="584" width="14" y="595.0" height="6.6" rx="2" fill="#257de0"/>
+<rect x="604" width="14" y="595.0" height="0.8" rx="2" fill="#257de0"/>
+<rect x="624" width="14" y="590.7" height="4.3" rx="2" fill="#257de0"/>
+<text x="631.0" y="718.0" font-size="14" fill="#666666" text-anchor="middle" font-weight="400">2010</text>
+<rect x="644" width="14" y="591.6" height="3.4" rx="2" fill="#257de0"/>
+<rect x="664" width="14" y="584.0" height="11.0" rx="2" fill="#257de0"/>
+<rect x="684" width="14" y="593.9" height="1.1" rx="2" fill="#257de0"/>
+<rect x="704" width="14" y="582.8" height="12.2" rx="2" fill="#257de0"/>
+<rect x="724" width="14" y="562.7" height="32.3" rx="2" fill="#257de0"/>
+<text x="731.0" y="718.0" font-size="14" fill="#666666" text-anchor="middle" font-weight="400">2015</text>
+<text stroke="#fff" stroke-width="5" paint-order="stroke" x="731.0" y="555.7" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">+13</text>
+<rect x="744" width="14" y="582.4" height="12.6" rx="2" fill="#257de0"/>
+<rect x="764" width="14" y="592.7" height="2.3" rx="2" fill="#257de0"/>
+<rect x="784" width="14" y="578.8" height="16.2" rx="2" fill="#257de0"/>
+<rect x="804" width="14" y="595.0" height="11.3" rx="2" fill="#257de0"/>
+<rect x="824" width="14" y="579.9" height="15.1" rx="2" fill="#257de0"/>
+<text x="831.0" y="718.0" font-size="14" fill="#666666" text-anchor="middle" font-weight="400">2020</text>
+<rect x="844" width="14" y="579.7" height="15.3" rx="2" fill="#257de0"/>
+<text x="30.0" y="772.0" font-size="14" fill="#666666" text-anchor="start" font-weight="400">Vår beregning. Kilder: Nasjonalbudsjettene 2004–2027 (Finansdepartementet) og Norges Bank Investment Management.</text>
+</svg>

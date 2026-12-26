@@ -4,13 +4,13 @@
 
 ## Slik er dette laget
 
-- **Lars** valgte spørsmålet, kildene og perioden (fra 2001, og deretter 2020–2027), og ba om å få med perspektivmeldingene fra 2013 og 2017. **KI (Claude)** hentet dokumentene, fant og leste tallavsnittene, kontrollerte sidehenvisningene maskinelt, foreslo metoden og regnet.
+- **Lars** valgte spørsmålet, kildene og perioden (fra 2001, og deretter 2020–2027), og ba om å få med perspektivmeldingene fra 2013 og 2017 og om å dele opp fondsavviket. **KI (Claude)** hentet dokumentene, fant og leste tallavsnittene, kontrollerte sidehenvisningene maskinelt, foreslo metoden og regnet.
 - **Lest:** avsnittene og tabellene om handlingsrom i hver årgang, ikke hele dokumentene (lesestatus 2). Ingen ekspertlesere eller uavhengig faktasjekk er kjørt.
 - **Ikke dekket:** perspektivmeldingenes anslag etter 2030 og figurer uten oppgitte tall. Av de 782 svarene på budsjettspørsmål som nevner handlingsrom, er de 63 om finanspolitikken lest i fulltekst; 360 om andre temaer er bare sortert maskinelt. Tall for 2026 og 2027 er departementets anslag, ikke regnskap.
 
 ## Kort svar
 
-*Vår vurdering:* Departementet undervurderte ikke handlingsrommet hele tiden. Anslagene fra 2007 og 2008 traff godt. Anslagene fra 2010, 2011, 2013 og 2014 var 10–16 mrd. kroner for lave per år. Hovedgrunnen var oljepengene: Fondet vokste mye mer enn anslått. Skatteanslagene fra 2012 til 2014 traff innenfor 2 mrd.
+*Vår vurdering:* Departementet undervurderte ikke handlingsrommet hele tiden. Anslagene fra 2007 og 2008 traff godt. Anslagene fra 2010, 2011, 2013 og 2014 var 10–16 mrd. kroner for lave per år. Hovedgrunnen var oljepengene: Fondet vokste mye mer enn anslått, på grunn av oljepriser, børs og kronekurs i omtrent like store deler. Skatteanslagene fra 2012 til 2014 traff innenfor 2 mrd.
 
 Mønsteret gjentok seg etter 2019. Leddene i nasjonalbudsjettet for 2019 summerer til at rommet skulle vokse med rundt 7 mrd. i året. Fram til 2027 vokser det med rundt 19 mrd. i året uten Ukraina-støtten og 26 mrd. med den (2019-kroner). Igjen er forklaringen et større fond, ikke en høyere uttaksprosent.
 
@@ -29,6 +29,39 @@ Perspektivmeldingene bommet samme vei. Meldingene fra 2004, 2013 og 2017 ventet 
 **3. Skatteanslagene var for lave før 2011 og for høye rundt 2016.** Årgangene 2007–2010 ventet 8–9 mrd. i året, og utfallet ble 11–14. Årgangen 2016 ventet 18 ([Finansdepartementet 2015, NB 2016, s. 48](https://kudos.dfo.no/dokument/0cde0bec-6b42-4285-9b05-cf2c599bbe2a/filer/1966f25a-5caf-4e2d-8899-fdb8f725aab5.pdf#page=48)), og vi får 11.
 
 **4. Folketrygden ble først undervurdert, så overvurdert.** Årgangene 2007–2009 var for lave, og årgangene 2010–2016 for høye. I 2004 skrev departementet selv at utgiftene kan ha en tendens til å bli anslått noe lavt ([Finansdepartementet 2004, Gul bok 2005, s. 103](https://kudos.dfo.no/dokument/39ab313b-f04e-4cc1-bd50-bae5da462f70/filer/5663605f-1155-413e-b698-e083cc25aa94.pdf#page=103)). Dette funnet avhenger av prisomregningen, se under.
+
+## Hvorfor fondet ble større enn anslått
+
+*Vår vurdering:* Tre omtrent like store årsaker ga avviket: mer oljepenger inn, høyere avkastning og svakere krone. Ingen av dem alene forklarer mønsteret, og de slo til i ulike perioder. Bare den første handler om noe departementet selv la inn et eget anslag på. Kronekursen kan ingen anslå treffsikkert, og avkastningen svinger mye fra år til år. Mye av det ekstra handlingsrommet var altså flaks, ikke dårlige anslag.
+
+| Nasjonalbudsjett | Samlet avvik | Netto innskudd | Avkastning | Kronekurs | Startverdi og rest |
+|---|---|---|---|---|---|
+| 2004–2005 | 30,8 | 29,5 | 7,8 | −6,0 | −0,6 |
+| 2006–2009 | −7,6 | 1,6 | −9,6 | 0,8 | −0,4 |
+| 2010–2011 | 20,4 | 13,1 | 6,9 | −1,2 | 1,5 |
+| 2012–2015 | 38,8 | 0,0 | 14,3 | 18,9 | 5,7 |
+| 2016–2019 | 16,1 | −0,6 | 12,3 | 2,4 | 2,0 |
+| 2020–2021 | 25,0 | 11,2 | 0,2 | 7,5 | 6,1 |
+| **Alle 18** | **19,0** | **6,2** | **5,4** | **5,0** | **2,4** |
+
+*Avvik tre år fram i prosent av anslaget, snitt av årgangene. Vår beregning. Fem år fram er bildet likt: 39 prosent samlet, med 12 fra innskudd, 12 fra avkastning og 13 fra kronen.*
+
+![Fondsavviket delt på årsak](figur-fondsavvik.png)
+
+**Oljepengene: for lave prisanslag, og så gassprisen i 2022.** NB 2005 regnet med 230 kroner fatet i 2005 ([Finansdepartementet 2004, NB 2005, s. 34](https://kudos.dfo.no/dokument/e32727cc-da07-4426-bba0-f985d34b3cc4/filer/bf5df193-06ad-4337-aea5-6a0520f4feed.pdf#page=34)). Prisen ble 351 ([Finansdepartementet 2006, NB 2007, s. 19](https://kudos.dfo.no/dokument/6c548016-7099-4af5-92c8-8152523b78ae/filer/733c4c63-8ca2-43da-bd78-4aed5e2cb25c.pdf#page=19)). Prisanslaget for budsjettåret var for lavt i 15 av 22 budsjetter fra 2004 til 2025. I 2022 ga høye gasspriser ([Finansdepartementet 2022, NB 2023, s. 35](https://kudos.dfo.no/dokument/ab1926df-ee9c-43eb-aadd-887aaaf8f9cd/filer/3682768f-fc9c-447b-a21f-7e6f322c3790.pdf#page=35)) en innbetaling på 1 285 mrd. ([Finansdepartementet 2023, NB 2024, s. 164](https://kudos.dfo.no/dokument/c2bdf38d-cb42-4abc-9efa-d8f3f604e6e8/filer/6e9ada0c-c20d-4dae-b9b9-f83e951daf91.pdf#page=164)), mot 277 i budsjettet ([Finansdepartementet 2021, NB 2022, s. 215](https://kudos.dfo.no/dokument/84b7e4cd-4a2c-40cf-a948-78a0baa15492/filer/252f5201-56e9-44c8-82d3-88cbe5bac16e.pdf#page=215)).
+
+**Kronen: størst betydning i 2013–2015.** NB 2013 bommet med 2 506 mrd. tre år fram. Kronen sto for 1 662 av dem, avkastningen for 785. Departementet skrev selv at en svakere krone sto for om lag halvparten av fondets vekst disse årene ([Finansdepartementet 2016, NB 2017, s. 49](https://kudos.dfo.no/dokument/238e5ba5-89f7-4828-83e0-732b66ad131d/filer/cfb3c1bb-6ab5-4f9c-a930-789b22badda3.pdf#page=49)); vi får 46 prosent. Med uttaket på 2,7 prosent i 2016 svarer kronens bidrag til rundt 45 mrd. i året.
+
+**Avkastningen: høyere enn de 3 prosentene, nærmere de 4.** Realavkastningen har vært 4,8 prosent i året de siste 20 årene og 6,2 de siste 10 ([Finansdepartementet 2026, NB 2027, s. 80](https://kudos.dfo.no/dokument/a2ec6469-27ca-4e9a-8be3-66620699936c/filer/a2ec646a-70ed-4fb2-a464-766929a981b2.pdf#page=80)). *Vår vurdering:* Det var ikke urimelig å regne med 4 prosent. Anslagene etter 2017, som bygger på 3 prosent, har så langt vært forsiktige.
+
+**Kronegevinsten er alt i ferd med å forsvinne.** Ved utgangen av 2024 hadde kronekursen samlet lagt 3 547 mrd. til fondet ([Norges Bank Investment Management 2026, s. 15](https://www.nbim.no/contentassets/6db259ec684645ebbf171cacbe7cc7de/annual-report-2025.pdf#page=15)). Ved utgangen av september 2026 var det 1 493 mrd. ([Norges Bank Investment Management 2026](https://www.nbim.no/en/investments/the-funds-value/)). *Vår beregning:* Tre prosent av forskjellen er rundt 62 mrd. i året. Det samme leddet som ga ekstra rom etter 2013, kan altså ta det tilbake.
+
+### Slik er avviket delt
+
+- **Budsjettåret:** innbetaling og uttak står i hvert nasjonalbudsjett, med sidetall i [data/fondsstrommer.csv](data/fondsstrommer.csv). Resten av den anslåtte veksten er ventet avkastning. Den tilsvarer 6,1 prosent i året i NB 2010–2016 og 5,1 i NB 2017–2021, altså 4 og 3 prosent realavkastning pluss rundt 2 prosent prisvekst.
+- **Årene etter:** dokumentene oppgir bare fondsverdien. Vi bruker samme avkastningsprosent, og innskuddet er det som gjenstår. Med ett prosentpoeng høyere eller lavere avkastningsanslag flyttes rundt 2 prosentpoeng mellom innskudd og avkastning tre år fram. Kronebidraget endres ikke.
+- **Utfallet:** avkastning og kronevirkning er fondets egne tall ([Norges Bank Investment Management 2026](https://www.nbim.no/en/investments/the-funds-value/)). Vi har regnet som om departementet ventet uendret kronekurs. Det som ikke lar seg plassere, er høyst 1,5 prosent av anslaget.
+- **Få uavhengige observasjoner:** treårsvinduene overlapper. Med bare hvert tredje budsjett (seks stykker) blir innskudd 7,7, avkastning 6,7 og krone 3,9.
 
 ## Tallene 2002–2019
 
@@ -230,4 +263,4 @@ Utfall for folketrygden er også hentet fra [SSB, tabell 10486](https://www.ssb.
 
 ## Kjør på nytt
 
-`python3 beregn.py && python3 figurer.py`. Inndata ligger i `data/`. Fondstabellen i NB 2019 har trykkfeil for 2024 og 2025 (10 299,9 og 10 915,3). De er rettet til 11 299,9 og 11 915,3, som stemmer med tabellens egne 3 prosent.
+`python3 beregn.py && python3 fondsavvik.py && python3 figurer.py`. Inndata ligger i `data/`. Fondstabellen i NB 2019 har trykkfeil for 2024 og 2025 (10 299,9 og 10 915,3). De er rettet til 11 299,9 og 11 915,3, som stemmer med tabellens egne 3 prosent.
