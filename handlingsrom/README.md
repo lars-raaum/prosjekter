@@ -56,7 +56,7 @@ Vinduene overlapper, så avvikene i 2010–2014 er ikke fem uavhengige bommerter
 
 ## Slik er 2002–2019 regnet
 
-- **Handlingsrom** = vekst i skatteinntekter før skattelette + økt fondsbruk − vekst i folketrygden. Demografi i kommuner og helseforetak er ikke trukket fra.
+- **Handlingsrom** = vekst i skatteinntekter før skattelette + økt fondsbruk − vekst i folketrygden. Det er definisjonen i PM 2021 og PM 2024. Demografi i kommuner og helseforetak er ikke trukket fra, men vises i en egen tabell under 2020–2027.
 - **Utfall, skatt og fond:** strukturelle størrelser ([Finansdepartementet 2026, NB 2027, s. 159](https://kudos.dfo.no/dokument/a2ec6469-27ca-4e9a-8be3-66620699936c/filer/a2ec646a-70ed-4fb2-a464-766929a981b2.pdf#page=159)), omregnet med statsbudsjettets deflator ([Finansdepartementet 2025, NB 2026, s. 184](https://kudos.dfo.no/dokument/5c482f84-d938-4b97-b450-76164de851c5/filer/67b2d172-7591-4371-8bfc-9bc33f45d1a9.pdf#page=184)).
 - **Skattelette** er lagt tilbake med tallene fra budsjettforslagene, ikke fra endelige vedtak. Forslagene for 2015–2020 summerer til 24,8 mrd., mot oppgitte 25,5 mrd. siden 2013 ([Finansdepartementet 2019, NB 2020, s. 15](https://kudos.dfo.no/dokument/7a21a304-6e44-4890-82aa-6ec6879f7f96/filer/d558dcb7-3064-4059-aceb-98d0f10ce94b.pdf#page=15)).
 - **Folketrygd:** treårsanslagene i Gul bok mot Gul boks egen realvekst ([Finansdepartementet 2013, Gul bok 2014, s. 71](https://kudos.dfo.no/dokument/e3568e6f-2936-4ebf-8394-3370d0bd0f09/filer/5a7d88e8-b52b-4d68-b6e8-e6e66dbdb000.pdf#page=71)) ([Finansdepartementet 2015, Gul bok 2016, s. 63](https://kudos.dfo.no/dokument/54b89469-b850-484b-8f1a-c47ba4afc04a/filer/6f53c6a9-a354-40e4-83e9-83f1633c71e5.pdf#page=63)). Etter 2016 er snittveksten 1,8 prosent brukt ([Finansdepartementet 2019, Gul bok 2020, s. 60](https://kudos.dfo.no/dokument/14e5b131-787b-42b9-a1ee-3550fe1241d4/filer/b114fe4f-a7c8-4960-9f18-40ee16bbcf6f.pdf#page=60)).
@@ -69,7 +69,7 @@ Vinduene overlapper, så avvikene i 2010–2014 er ikke fem uavhengige bommerter
 
 **6. Fondets vekst forklarer hele økningen.** Uttaket er 2,8 prosent av fondet i 2019 og 2,7 prosent i 2027 ([Finansdepartementet 2026, NB 2027, s. 179](https://kudos.dfo.no/dokument/a2ec6469-27ca-4e9a-8be3-66620699936c/filer/a2ec646a-70ed-4fb2-a464-766929a981b2.pdf#page=179)). *Vår beregning:* Med samme prosent som i 2019 ville fondets vekst gitt 314 mrd. 2027-kroner mer. Faktisk økning er 293 mrd. NB 2019 ventet 11 915 mrd. i fondet ved inngangen til 2025, mens fasiten ble 19 735.
 
-**7. Skatten vokste mindre enn NB 2018–2021 ventet.** Fra 2019 til 2027 får vi rundt 10–11 mrd. i året, mot anslått 14,5 ([Finansdepartementet 2018, NB 2019, s. 57](https://kudos.dfo.no/dokument/8d478e8d-8359-4843-8992-df3067b962e4/filer/169402b2-8078-424a-80b1-15276805ff1f.pdf#page=57)). NB 2022 senket anslaget til 10 mrd. ([Finansdepartementet 2021, NB 2022, s. 65](https://kudos.dfo.no/dokument/84b7e4cd-4a2c-40cf-a948-78a0baa15492/filer/252f5201-56e9-44c8-82d3-88cbe5bac16e.pdf#page=65)), og det lå nærmere utfallet. Folketrygden vokste samtidig rundt 2 mrd. mer i året enn anslått i alle årganger fra NB 2018, målt med snittveksten i Gul bok.
+**7. Skatten vokste mindre enn NB 2018–2021 ventet.** Fra 2019 til 2027 får vi rundt 10–11 mrd. i året, mot anslått 14,5 ([Finansdepartementet 2018, NB 2019, s. 57](https://kudos.dfo.no/dokument/8d478e8d-8359-4843-8992-df3067b962e4/filer/169402b2-8078-424a-80b1-15276805ff1f.pdf#page=57)). NB 2022 senket anslaget til 10 mrd. ([Finansdepartementet 2021, NB 2022, s. 65](https://kudos.dfo.no/dokument/84b7e4cd-4a2c-40cf-a948-78a0baa15492/filer/252f5201-56e9-44c8-82d3-88cbe5bac16e.pdf#page=65)), og det lå nærmere utfallet. Folketrygden vokste samtidig rundt 2 mrd. mer i året enn anslått i årgangene NB 2018–2022 og PM 2024, målt med snittveksten i Gul bok. PM 2021 traff.
 
 **8. Ukraina-støtten tar en stor del av det nye rommet.** Bevilgningen øker fra 9 mrd. i 2022 til 84 mrd. i 2027 ([Finansdepartementet 2026, NB 2027, tab. 3.7](https://kudos.dfo.no/dokument/a2ec6469-27ca-4e9a-8be3-66620699936c/filer/a2ec646a-70ed-4fb2-a464-766929a981b2.pdf)). Uten den er uttaket 2,3 prosent av fondet i 2027.
 
@@ -87,10 +87,24 @@ Mrd. kroner per år i startårets priser, anslag → utfall uten koronatiltak 20
 | NB 2020 | 2020–2023 | 13,5 → 11,0 | 2,0 → 21,6 (−16,6) | 9,2 → 11,4 | 6,3 → 21,2 (−17,0) |
 | NB 2021 | 2021–2024 | 13,0 → 11,1 | 4,5 → 29,8 (4,3) | 8,2 → 10,6 | 9,3 → 30,3 (4,8) |
 | NB 2022 | 2022–2025 | 10,0 → 13,3 | 4,0 → 20,6 (40,7) | 8,6 → 10,9 | 5,4 → 23,0 (43,0) |
-| PM 2021 | 2023–2026 | 11,1 → 9,8 | 5,0 → 33,7 (53,5) | 9,5 → 11,9 | 6,5 → 31,7 (51,5) |
-| PM 2024 | 2024–2027 | 14,0 → 7,8 | 20,0 → 28,1 (45,0) | 10,3 → 12,2 | 23,7 → 23,7 (40,6) |
+| PM 2021 | 2023–2026 | 11,1 → 9,8 | 5,0 → 33,7 (53,5) | 12,2 → 11,9 | 3,9 → 31,7 (51,5) |
+| PM 2024 | 2024–2027 | 14,0 → 7,8 | 20,0 → 28,1 (45,0) | 10,0 → 12,2 | 24,0 → 23,7 (40,6) |
 
 \* PM 2017 tallfester bare fondsbruken. Skatt og folketrygd er lånt fra NB 2017, så summen er vår, ikke meldingens.
+
+### Med demografi trukket fra
+
+Departementet har brukt to definisjoner. NB 2017 og NB 2018 trekker også fra demografikostnader i kommuner og helseforetak ([Finansdepartementet 2016, NB 2017, s. 48](https://kudos.dfo.no/dokument/238e5ba5-89f7-4828-83e0-732b66ad131d/filer/cfb3c1bb-6ab5-4f9c-a930-789b22badda3.pdf#page=48)) ([Finansdepartementet 2017, NB 2018, s. 53](https://kudos.dfo.no/dokument/11931541-a190-4593-9063-7a8e06d60298/filer/3d7e71e7-a838-4e29-93e1-8fe23fc41734.pdf#page=53)). PM 2021 og PM 2024 trekker bare fra folketrygden, og viser demografi på en egen linje under ([Finansdepartementet 2021, PM 2021, s. 184](https://www.regjeringen.no/contentassets/91bdfca9231d45408e8107a703fee790/no/pdfs/stm202020210014000dddpdfs.pdf#page=184)) ([Finansdepartementet 2024, PM 2024, s. 140](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=140)). PM 2017 drøfter handlingsrommet fram mot 2030, men vi fant verken en definisjon eller en slik oppstilling der ([Finansdepartementet 2017, PM 2017, s. 207](https://kudos.dfo.no/dokument/134b2895-febc-464f-9e43-9f84d6328393/filer/cae115e8-a67c-4e97-8a92-c686330f83ce.pdf#page=207)).
+
+| Kilde | Vindu | Demografi | Handlingsrom etter demografi |
+|---|---|---|---|
+| NB 2017 | 2017–2019 | 4,0 → 3,9 | 6,5 → −1,4 |
+| PM 2017* | 2017–2027 | 4,0 → 3,9 | 5,8 → 9,7 (15,5) |
+| NB 2018 | 2018–2021 | 5,0 → 4,0 | 3,5 → −0,2 (29,7) |
+| PM 2021 | 2023–2026 | 4,4 → 4,8 | −0,6 → 26,9 (46,7) |
+| PM 2024 | 2024–2027 | 5,0 → 5,0 | 19,0 → 18,7 (35,6) |
+
+*Vår vurdering:* Demografi senker nivået med 4–5 mrd. i året, men endrer avviket mellom anslag og utfall med høyst 1 mrd. Utfallet for demografi er ikke målt. Vi bruker 5 mrd. 2024-kroner i året, som er departementets tall for 2011–2019 og omtrent det samme som ventes videre ([Finansdepartementet 2024, PM 2024, s. 139](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=139)). Nyere anslag er 6 mrd. ([Finansdepartementet 2026, Gul bok 2027, s. 77](https://www.regjeringen.no/contentassets/a3f3b731f8fe42408c1eedb031003a98/no/pdfs/prp202620270001guldddpdfs.pdf#page=77)). NB 2018 oppgir selv 4 mrd. fordi folketrygden er avrundet til 9. PM 2021 oppgir 4 mrd. før demografi og like mye i demografi.
 
 NB 2023, NB 2024 og NB 2025 ser ikke ut til å ha egne treårsanslag for skatt og fondsbruk. NB 2023 viser til PM 2021 ([Finansdepartementet 2022, NB 2023, s. 53](https://kudos.dfo.no/dokument/ab1926df-ee9c-43eb-aadd-887aaaf8f9cd/filer/3682768f-fc9c-447b-a21f-7e6f322c3790.pdf#page=53)). For de to siste vinduene brukes derfor perspektivmeldingene: ([Finansdepartementet 2021, PM 2021, s. 185](https://www.regjeringen.no/contentassets/91bdfca9231d45408e8107a703fee790/no/pdfs/stm202020210014000dddpdfs.pdf#page=185)) og ([Finansdepartementet 2024, PM 2024, s. 140](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=140)). PM 2024 er for ny til å dømmes, og treffet skjuler lavere skattevekst og høyere fondsbruk enn anslått.
 
@@ -113,8 +127,8 @@ NB 2023, NB 2024 og NB 2025 ser ikke ut til å ha egne treårsanslag for skatt o
 | NB 2020 | [s. 54](https://kudos.dfo.no/dokument/7a21a304-6e44-4890-82aa-6ec6879f7f96/filer/d558dcb7-3064-4059-aceb-98d0f10ce94b.pdf#page=54) | [s. 65](https://kudos.dfo.no/dokument/14e5b131-787b-42b9-a1ee-3550fe1241d4/filer/b114fe4f-a7c8-4960-9f18-40ee16bbcf6f.pdf#page=65) | Fond: uendret andel av fastlandsøkonomien |
 | NB 2021 | [s. 61](https://kudos.dfo.no/dokument/acc500ab-ebb2-41bd-b957-6f17fa25de2e/filer/bc2d3b3a-af22-4c41-9362-c0e26f82d105.pdf#page=61) og [s. 62](https://kudos.dfo.no/dokument/acc500ab-ebb2-41bd-b957-6f17fa25de2e/filer/bc2d3b3a-af22-4c41-9362-c0e26f82d105.pdf#page=62) | [s. 68](https://kudos.dfo.no/dokument/5bc42681-6821-4d39-bf4f-045e9063c661/filer/de9e49da-9c95-42ad-ba1f-a02347dbdbf0.pdf#page=68) | Fond: snitt neste tiår, etter at koronatiltakene er avviklet i 2022 |
 | NB 2022 | [s. 65](https://kudos.dfo.no/dokument/84b7e4cd-4a2c-40cf-a948-78a0baa15492/filer/252f5201-56e9-44c8-82d3-88cbe5bac16e.pdf#page=65) og [s. 66](https://kudos.dfo.no/dokument/84b7e4cd-4a2c-40cf-a948-78a0baa15492/filer/252f5201-56e9-44c8-82d3-88cbe5bac16e.pdf#page=66) | [s. 71](https://kudos.dfo.no/dokument/002616fe-72f9-44e7-afba-22bb0a20c735/filer/3f9256ba-4384-4c82-90c9-3fbcc889e3b1.pdf#page=71) | Skatt: 2023-2030. Fond: snitt neste tiår |
-| PM 2021 | [s. 185](https://www.regjeringen.no/contentassets/91bdfca9231d45408e8107a703fee790/no/pdfs/stm202020210014000dddpdfs.pdf#page=185) | [s. 69](https://kudos.dfo.no/dokument/ec0b5909-8e9e-497f-8dcc-e9a0ab47ea5c/filer/fd0c9a91-1801-45d6-aba7-dc58fd9aa688.pdf#page=69) | NB 2023 viser til PM 2021 (2023-2030, 2021-kroner). Folketrygd fra Gul bok 2023 |
-| PM 2024 | [s. 140](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=140) | [s. 68](https://kudos.dfo.no/dokument/b8016787-e230-4fed-aec9-160e3419dafc/filer/92dd7f2b-c993-4d3b-a907-a434f7edf1ba.pdf#page=68) | 2025-2029. Fond 31 minus buffer 11. Folketrygd fra Gul bok 2024 |
+| PM 2021 | [s. 185](https://www.regjeringen.no/contentassets/91bdfca9231d45408e8107a703fee790/no/pdfs/stm202020210014000dddpdfs.pdf#page=185) | – | NB 2023 viser til PM 2021 (2023–2030, 2021-kroner). Folketrygd er meldingens eget tall |
+| PM 2024 | [s. 140](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=140) | – | 2025–2029. Fond 31 minus buffer 11. Folketrygd er meldingens eget tall |
 
 ## Perspektivmeldingene 2004–2017
 

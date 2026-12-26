@@ -65,12 +65,17 @@ rad2 = []
 for r in les('anslag_2017_2024'):
     v = int(r['argang']); b = int(r['sluttaar']); p = D27[v] / D27[int(r['prisaar'])]; u = periode(v, b)
     lav = lambda k: (r[k + '_lav'] + r[k + '_hoy']) / 2 * (p if r['prisaar'] != v else 1)
-    A = lav('skatt') + lav('fond') - r['folketrygd_mrd']
+    ftr = r['folketrygd_mrd'] * p
+    A = lav('skatt') + lav('fond') - ftr
+    dA = r['demografi_mrd'] * p if r['demografi_mrd'] else None
+    dU = 5 * D27[v] / D27[2024]   # demografi: 5 mrd. 2024-kroner per år (PM 2024 tab. 7.1, 2011-2019, "om lag tilsvarende" til 2033)
     ro = lambda x: round(x, 1)
     rad2.append({'argang': v, 'kilde': r['kilde'], 'vindu': f'{v}-{b}', 'skatt_anslag': ro(lav('skatt')), 'skatt_utfall': ro(u['skatt']), 'skatt_utfall_ujustert': ro(u['skatt_brutto']),
                  'fond_anslag': ro(lav('fond')), 'fond_utfall': ro(u['fond']), 'fond_utfall_uten_korona_ukraina': ro(u['fond_rens']),
-                 'folketrygd_anslag': ro(r['folketrygd_mrd']), 'folketrygd_utfall': ro(u['folketrygd']), 'handlingsrom_anslag': ro(A),
-                 'handlingsrom_utfall': ro(u['skatt'] + u['fond'] - u['folketrygd']), 'handlingsrom_utfall_uten_korona_ukraina': ro(u['skatt'] + u['fond_rens'] - u['folketrygd'])})
+                 'folketrygd_anslag': ro(ftr), 'folketrygd_utfall': ro(u['folketrygd']), 'handlingsrom_anslag': ro(A),
+                 'handlingsrom_utfall': ro(u['skatt'] + u['fond'] - u['folketrygd']), 'handlingsrom_utfall_uten_korona_ukraina': ro(u['skatt'] + u['fond_rens'] - u['folketrygd']),
+                 'demografi_anslag': '' if dA is None else ro(dA), 'demografi_utfall': ro(dU), 'etter_demografi_anslag': '' if dA is None else ro(A - dA),
+                 'etter_demografi_utfall': ro(u['skatt'] + u['fond'] - u['folketrygd'] - dU), 'etter_demografi_utfall_uten_korona_ukraina': ro(u['skatt'] + u['fond_rens'] - u['folketrygd'] - dU)})
 
 # Perspektivmeldingene: oljepengebruk i prosent av trend-BNP for Fastlands-Norge
 PST = kol('strukturelt_underskudd_pst_trend_bnp')

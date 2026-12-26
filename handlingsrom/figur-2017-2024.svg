@@ -75,21 +75,21 @@
 <text x="553.6" y="458.0" font-size="16" fill="#191919" text-anchor="middle" font-weight="600">23</text>
 <text x="30.0" y="529.0" font-size="18" fill="#191919" text-anchor="start" font-weight="600">PM 2021</text>
 <text x="205.0" y="529.0" font-size="15" fill="#666666" text-anchor="end" font-weight="400">2023–2026</text>
-<line x1="423.6875" x2="778.0625" y1="523" y2="523" stroke="#e8e8e8" stroke-width="2"/>
-<line x1="423.6875" x2="622.1375" y1="523" y2="523" stroke="#b9b9b9" stroke-width="3"/>
-<circle cx="423.6875" cy="523" r="8" fill="#b9b9b9" stroke="#fff" stroke-width="2"/>
+<line x1="403.2125" x2="778.0625" y1="523" y2="523" stroke="#e8e8e8" stroke-width="2"/>
+<line x1="403.2125" x2="622.1375" y1="523" y2="523" stroke="#b9b9b9" stroke-width="3"/>
+<circle cx="403.2125" cy="523" r="8" fill="#b9b9b9" stroke="#fff" stroke-width="2"/>
 <circle cx="778.0625" cy="523" r="6" fill="#fff" stroke="#257de0" stroke-width="2"/>
 <circle cx="622.1375" cy="523" r="8" fill="#257de0" stroke="#fff" stroke-width="2"/>
-<text x="423.7" y="548.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">7</text>
+<text x="403.2" y="548.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">4</text>
 <text x="622.1" y="510.0" font-size="16" fill="#191919" text-anchor="middle" font-weight="600">32</text>
 <text x="30.0" y="581.0" font-size="18" fill="#191919" text-anchor="start" font-weight="600">PM 2024</text>
 <text x="205.0" y="581.0" font-size="15" fill="#666666" text-anchor="end" font-weight="400">2024–2027</text>
 <line x1="559.1375" x2="692.225" y1="575" y2="575" stroke="#e8e8e8" stroke-width="2"/>
-<line x1="559.1375" x2="559.1375" y1="575" y2="575" stroke="#b9b9b9" stroke-width="3"/>
-<circle cx="559.1375" cy="575" r="8" fill="#b9b9b9" stroke="#fff" stroke-width="2"/>
+<line x1="561.5" x2="559.1375" y1="575" y2="575" stroke="#b9b9b9" stroke-width="3"/>
+<circle cx="561.5" cy="575" r="8" fill="#b9b9b9" stroke="#fff" stroke-width="2"/>
 <circle cx="692.225" cy="575" r="6" fill="#fff" stroke="#257de0" stroke-width="2"/>
 <circle cx="559.1375" cy="575" r="8" fill="#257de0" stroke="#fff" stroke-width="2"/>
-<text x="559.1" y="600.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">24</text>
+<text x="561.5" y="600.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">24</text>
 <text x="559.1" y="562.0" font-size="16" fill="#191919" text-anchor="middle" font-weight="600">24</text>
 <text x="30.0" y="663.0" font-size="14" fill="#666666" text-anchor="start" font-weight="400">PM 2017 er målt over ti år, med skatt og folketrygd fra NB 2017. 2026–2027 er anslag. 2020–2023 er usikre.</text>
 <text x="30.0" y="683.0" font-size="14" fill="#666666" text-anchor="start" font-weight="400">Kilde: Finansdepartementet, egne beregninger.</text>
