@@ -4,7 +4,7 @@
 
 ## Kort svar
 
-**Valgt av Lars:** Avpolitiseringen bærer, med bommene som bakteppe. Buen og innvendingene står i [historie-ramateriale.md](historie-ramateriale.md).
+**Valgt av Lars:** Tre deler: meldingens betydning, hvordan bommene la bånd på planene, og hvordan det politiske rommet ble snevret inn. Åpning i Stortinget 10. mai 2021. Stoffet, innvendingene og scenene står i [historie-ramateriale.md](historie-ramateriale.md).
 
 *Vår vurdering:* Hovedlinjen holder. Tre steder bør formuleringen strammes inn: hvem som sa at velferdsreformenes tid er over, hva statsbudsjettet for 2023 beviser, og om oljepengene gikk til «tilfeldige» formål. 2,7 prosent er riktig, men poenget er et annet enn at 3 er byttet ut.
 
@@ -26,6 +26,8 @@ Mrd. kroner i hver meldings egne priser, så radene kan ikke legges sammen (funn
 **Pass på:** Mye av avviket var gasspris, børs og krone, som ingen kan spå. Kritikken bør derfor gjelde at ett tall ble brukt som om det var sikkert (funn 18–20). Varslene fra 2003 og 2004 slo til på kort sikt.
 
 ## 2. Et politisk problem
+
+**Transportplanen fra 2024 er det klareste beviset på at bommen la bånd på planer** (funn 35 i [README.md](README.md)).
 
 **Debatten i 2021: holder godt.** Ap sa at handlingsrommet krymper «til ingenting» fram til 2030, og Sanner svarte at det ville kreve tøffere prioriteringer fra alle partier ([Stortinget 2021, debatten 10. mai, PDF-side 32](https://www.stortinget.no/globalassets/pdf/referater/stortinget/2020-2021/refs-202021-05-10.pdf#page=32)). Begge sider brukte altså tallet. Ap sa også imot premisset: Tiden for nye velferdsreformer er ikke forbi ([Finanskomiteen 2021, Innst. 388 S, PDF-side 8](https://www.stortinget.no/globalassets/pdf/innstillinger/stortinget/2020-2021/inns-202021-388s.pdf#page=8)).
 
