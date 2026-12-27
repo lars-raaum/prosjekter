@@ -74,7 +74,7 @@ Lars har valgt tre deler og åpning i 2021. *Vår vurdering* av hva stoffet bær
 | **13. juni 2024** | Fem partier på Stortinget viser til 2021-meldingen ([Transport- og kommunikasjonskomiteen 2024, Innst. 439 S, PDF-side 33](https://www.stortinget.no/globalassets/pdf/innstillinger/stortinget/2023-2024/inns-202324-439s.pdf#page=33)) |
 | **9. august 2024** | Den nye meldingen kommer: stort handlingsrom i noen år ([Finansdepartementet 2024, PM 2024, s. 139](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=139)) |
 
-*Vår vurdering:* En plan for tolv år ble begrunnet med et tall som var tre år gammelt. Under fem måneder senere kom et nytt. Sammenlignbart, altså etter demografi, gikk rommet fra null til 19 mrd. i året for 2025–2029. **Pass på:** For hele 2025–2033, som ligner mer på planperioden, er det 11 mrd., og for 2030–2033 bare 4 (vår beregning fra [Finansdepartementet 2024, PM 2024, s. 140](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=140)).
+*Vår vurdering:* En plan for tolv år ble begrunnet med et tall som var tre år gammelt. Under fem måneder senere kom et nytt. Etter demografi gikk rommet fra null til 19 mrd. i året for 2025–2029, og da er også en ny buffer på 11 mrd. trukket fra. **Pass på:** For hele 2025–2033, som ligner mer på planperioden, er det 11 mrd., og for 2030–2033 bare 4 (vår beregning fra [Finansdepartementet 2024, PM 2024, s. 140](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=140)).
 
 ### Oppskriften sto i meldingen, og flere fulgte den
 
