@@ -4,6 +4,8 @@
 
 ## Kort svar
 
+**Valgt av Lars:** Avpolitiseringen bærer, med bommene som bakteppe. Buen og innvendingene står i [historie-ramateriale.md](historie-ramateriale.md).
+
 *Vår vurdering:* Hovedlinjen holder. Tre steder bør formuleringen strammes inn: hvem som sa at velferdsreformenes tid er over, hva statsbudsjettet for 2023 beviser, og om oljepengene gikk til «tilfeldige» formål. 2,7 prosent er riktig, men poenget er et annet enn at 3 er byttet ut.
 
 ## 1. Undervurderingen
@@ -58,7 +60,7 @@ Mrd. kroner i hver meldings egne priser, så radene kan ikke legges sammen (funn
 
 **Tydeligste eksempel:** Avdelingsdirektøren som ledet arbeidet med handlingsregelen, oppsummerte den i 2026. Svarene er å jobbe lenger, få flere i arbeid, få mer ut av ressursene og omprioritere. Skatt er ikke nevnt ([Skjæveland 2026, s. 18](https://www.regjeringen.no/contentassets/4555aa40fc5247de9473e99a5452fdfd/arbeidsnotat-handlingsregelen-25-ar.pdf#page=18)). Notatet er forfatterens syn, ikke departementets.
 
-**Skatten forsvant også i politikken.** SV pekte på at Ap gikk til valg på uendret skattenivå samtidig som regjeringen bekymret seg for hullet ([Finanskomiteen 2025, Innst. 180 S, PDF-side 9](https://www.stortinget.no/globalassets/pdf/innstillinger/stortinget/2024-2025/inns-202425-180s.pdf#page=9)). Høyre, Frp og Venstre vil ha skattene ned ([Finanskomiteen 2025, Innst. 180 S, PDF-side 32](https://www.stortinget.no/globalassets/pdf/innstillinger/stortinget/2024-2025/inns-202425-180s.pdf#page=32)). Motbeviset er budsjettet for 2023, som økte skattene med 46 mrd. (funn 21).
+**Heller ikke partiene løfter fram skatt som svar på hullet, med unntak på venstresiden.** SV pekte på at Ap gikk til valg på uendret skattenivå samtidig som regjeringen bekymret seg for hullet ([Finanskomiteen 2025, Innst. 180 S, PDF-side 9](https://www.stortinget.no/globalassets/pdf/innstillinger/stortinget/2024-2025/inns-202425-180s.pdf#page=9)). Høyre, Frp og Venstre vil ha skattene ned ([Finanskomiteen 2025, Innst. 180 S, PDF-side 32](https://www.stortinget.no/globalassets/pdf/innstillinger/stortinget/2024-2025/inns-202425-180s.pdf#page=32)). Motbeviset er budsjettet for 2023, som økte skattene med 46 mrd. (funn 21).
 
 ### Hva 2,7 prosent egentlig betyr
 
