@@ -1,12 +1,13 @@
 # Råmateriale: norsk historie sett fra perspektivmeldingene
 
-**Foreløpig.** Dette er fakta og sitater til Lars’ tredelte historie, ikke en ferdig tekst. Lars har valgt delene og åpningen, og skriver.
+**Foreløpig.** Dette er fakta og sitater til Lars’ tredelte historie, ikke en ferdig tekst. Lars har valgt delene og åpningen, løftet fram helse i del 3, og skriver.
 
 ## Slik er dette laget
 
 - **Lars** kom med ideen: hva meldingene trodde, hvordan det ble, og hvilke prioriteringer som sluttet å være politiske valg. Lars spurte også hvor ofte departementet har varslet at oljepengene ikke lenger ville øke. **KI (Claude)** søkte i dokumentene, sorterte varslene og skrev råmaterialet.
 - **Lest:** de seks perspektivmeldingene og nasjonalbudsjettene for 1997 og 2001–2027 er gjennomsøkt maskinelt, og treffene er lest i sammenheng (lesestatus 2). Budsjettene for 1998–2000 er ikke med. Hvert sitat er kontrollert mot siden det står på.
 - **Lest i utdrag til del 1 og 2 (lesestatus 2):** to transportplaner, oppdraget til den siste av dem, Hurdalsplattformen, Aps program for 2021–2025, LOs notat, NHOs høringsinnspill, Stortingets eget utredningsnotat og innstillingene. Sitatene derfra er kontrollert maskinelt på samme måte.
+- **Lest i utdrag til helse i del 3 (lesestatus 2):** debatten 4. april 2024, Innst. 213 S, 388 S og 180 S, to SSB-rapporter, NOU 2023: 8 og Finans Norges tall. Civitas notat om helseforsikringer (2024) er ikke åpnet, fordi nettstedet stopper automatisk henting.
 - **Ikke gjort:** leting i andre partiers programmer, full gjennomgang av alle langtidsplaner (vi har søkt i transport, forskning, helse, helsepersonell, sykehus og kortversjonen av forsvarsplanen), uavhengig faktasjekk, ekspertlesere og leting etter detaljer til scenene (hvem som var til stede, vær, avisforsider).
 
 ## Hovedlinjen: tre ting
@@ -17,7 +18,7 @@ Lars har valgt tre deler og åpning i 2021. *Vår vurdering* av hva stoffet bær
 |---|---|---|
 | **1. Viktigheten** | Meldingen er Overton-vinduet for seriøse aktører | **Ja, om tallet. Nei, om svarene.** Vi har ikke funnet noen som bestred de 4 mrd. i 2021. Men Ap, SV, Rødt og LO var uenige i hva som fulgte av dem |
 | **2. Bommene** | De har begrenset en strategisk, politisk styrt utvikling | **Ja, for planene. Nei, for pengebruken.** Transport er godt belagt, forskning og helsepersonell er støtte. Pengene ble brukt likevel, men uten å være planlagt |
-| **3. Avgrensningen** | Meldingene har snevret inn det politiske rommet, ikke bare det økonomiske | **Ja, best belagt.** Skatt, 2,7 og forsvaret ligger i selve 2024-meldingen. Ukraina-støtten er ikke tallfestet der. Den kom inn i budsjettene etterpå, og det gjorde minus 8 også |
+| **3. Avgrensningen** | Meldingene har snevret inn det politiske rommet, ikke bare det økonomiske | **Ja, best belagt.** Helse er det sterkeste eksempelet: Valget mellom privat og felles velstand ligger i en forutsetning om 0,1 prosent. Skatt, 2,7 og forsvaret ligger i selve 2024-meldingen. Ukraina-støtten er ikke tallfestet der. Den kom inn i budsjettene etterpå, og det gjorde minus 8 også |
 
 *Vår vurdering* av tråden mellom dem: Meldingen bestemmer hva det er seriøst å love. Den bommet på hvor mye det var råd til. Og da pengene kom, var det som kunne vært valg, blitt forutsetninger.
 
@@ -160,6 +161,57 @@ Ventet og faktisk fond er i prosent av BNP for Fastlands-Norge ved utgangen av 2
 
 *Vår vurdering:* Ingen av postene er gale å regne med. Men når noe trekkes fra før rommet regnes ut, slutter det å konkurrere med alt annet.
 
+### Helse: valget som ligger skjult i standarden
+
+Dette er Lars' eksempel: Holder ikke det offentlige tritt med folks kjøpekraft, kjøper de som har råd, private tjenester, og todelingen øker. *Vår vurdering:* Det er det sterkeste eksempelet i del 3, for her står valget mellom privat og felles velstand i selve regnestykket. Men det skiller seg fra forsvaret. Helse er ikke flyttet inn i regnestykket. Det som er blitt borte, er drøftingen av hva som skjer når folk får bedre råd.
+
+**Forutsetningen.** 2024-meldingen lar bruken av arbeidskraft per bruker øke med 0,1 prosent i året. Fra 2010 til 2020 var veksten 0,6 prosent ([Finansdepartementet 2024, PM 2024, s. 155](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=155)). Standarden skal vokse langsommere enn verdiskapingen per innbygger ([Finansdepartementet 2024, PM 2024, s. 141](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=141)). Med samme vekst som før blir hullet i 2060 13,8 prosent, ikke 6,2 ([Finansdepartementet 2024, PM 2024, s. 155](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=155)). Tallene gjelder alle offentlige tjenester, ikke bare helse.
+
+**Det meldingene sa om velstand og helse:**
+
+| Melding | Hva den sa |
+|---|---|
+| **PM 2004** | Regnet ikke med at ansvaret for å betale kunne gå fra det offentlige til den enkelte, og sa det åpent ([Finansdepartementet 2004, PM 2004, s. 89](https://kudos.dfo.no/dokument/d88fd190-8dc6-4b09-adec-261621df4d4a/filer/5f51a661-8984-468f-8272-726fca93bf27.pdf#page=89)) |
+| **PM 2009** | Rimelig å vente at økt velstand gir høyere standard på helse og omsorg ([Finansdepartementet 2009, PM 2009, s. 178](https://kudos.dfo.no/dokument/b65af91c-350a-4130-8fe0-d7b2520b92ca/filer/2616bfa2-8deb-4818-82f6-98e7cd6d2407.pdf#page=178)) |
+| **PM 2013** | Uendret standard er «en beregningsmessig forutsetning». Etterspørselen vil trolig øke med inntekten ([Finansdepartementet 2013, PM 2013, s. 136](https://kudos.dfo.no/dokument/000e08e4-1c2d-42ec-9b3e-cb0121f0bd09/filer/b975a838-7a8c-4997-9843-88f7bdca908d.pdf#page=136)). Ett prosentpoeng høyere vekst i helse løfter hullet til 16,3 prosent ([Finansdepartementet 2013, PM 2013, s. 140](https://kudos.dfo.no/dokument/000e08e4-1c2d-42ec-9b3e-cb0121f0bd09/filer/b975a838-7a8c-4997-9843-88f7bdca908d.pdf#page=140)) |
+| **PM 2017** | Mer privat ansvar vil lette presset på utgiftene, men kan «slå uheldig ut fordelingsmessig» ([Finansdepartementet 2017, PM 2017, s. 181](https://kudos.dfo.no/dokument/134b2895-febc-464f-9e43-9f84d6328393/filer/cae115e8-a67c-4e97-8a92-c686330f83ce.pdf#page=181)) |
+| **PM 2021** | Kaller 0,1 prosent «svært beskjedent» mot de siste 50 årene. Med gammel takt blir hullet 10,4 prosent, ikke 5,6 ([Finansdepartementet 2021, PM 2021, s. 194](https://www.regjeringen.no/contentassets/91bdfca9231d45408e8107a703fee790/no/pdfs/stm202020210014000dddpdfs.pdf#page=194)). Eget avsnitt om privat medfinansiering ([Finansdepartementet 2021, PM 2021, s. 287](https://www.regjeringen.no/contentassets/91bdfca9231d45408e8107a703fee790/no/pdfs/stm202020210014000dddpdfs.pdf#page=287)) |
+| **PM 2024** | Etterspørselen «er basert på befolkningsutviklingen» ([Finansdepartementet 2024, PM 2024, s. 14](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=14)). Vi har søkt etter privat helse, helseforsikring, medfinansiering, egen lomme og todeling, og fant ingenting |
+
+*Vår vurdering:* I 2009, 2013 og 2017 var bedre råd en grunn til at folk ville ha mer helse. Den koblingen fant vi ikke igjen i 2021 eller 2024. I 2024 følger behovet bare befolkningen, og dermed blir valget usynlig.
+
+**Merknaden som mistet et parti.** Det beste enkeltfunnet til historien:
+
+- **2021:** Ap, SV, MDG og Rødt skriver sammen at nordmenn «uansett vil etterspørre mer velferd», og at spørsmålet er om den skal betales i fellesskap eller av den enkelte. De vil stanse en utvikling mot todelt velferd med høyere skatt, særlig for de rikeste ([Finanskomiteen 2021, Innst. 388 S, PDF-side 54](https://www.stortinget.no/globalassets/pdf/innstillinger/stortinget/2020-2021/inns-202021-388s.pdf#page=54)).
+- **2025:** Avsnittet kommer tilbake ord for ord (vår maskinelle sammenligning). Nå står bare SV, Rødt og MDG bak ([Finanskomiteen 2025, Innst. 180 S, PDF-side 28](https://www.stortinget.no/globalassets/pdf/innstillinger/stortinget/2024-2025/inns-202425-180s.pdf#page=28)). Ap sitter i regjering med ansvar for meldingen.
+- **I samme innstilling** gjengir de tre partiene et svar fra regjeringen: Den venter at private helse- og omsorgstjenester vil øke, fordi folk vil ha gode helsetjenester, og at det kan gi uheldig konkurranse om fagfolkene ([Finanskomiteen 2025, Innst. 180 S, PDF-side 28](https://www.stortinget.no/globalassets/pdf/innstillinger/stortinget/2024-2025/inns-202425-180s.pdf#page=28)). Vi har ikke funnet selve svaret. *Vår vurdering:* Stemmer gjengivelsen, visste regjeringen om det Lars peker på, men det sto ikke i meldingen.
+
+**Avgiften som ble stemt ned.** Ap og Sp lovet i 2021 en avgift på private helseforsikringer for å hindre todeling ([Hurdalsplattformen 2021, PDF-side 9](https://www.regjeringen.no/contentassets/cb0adb6c6fee428caa81bd5b339501b0/no/pdfs/hurdalsplattformen.pdf#page=9)). 4. april 2024 foreslo Rødt det samme. Finansminister Trygve Slagsvold Vedum svarte at regjeringen var usikker på virkemiddelet, og at folk kanskje bare ville betale selv ([Stortinget 2024, debatten 4. april, PDF-side 28](https://www.stortinget.no/globalassets/pdf/referater/stortinget/2023-2024/refs-202324-04-04.pdf#page=28)). Forslaget falt med 89 mot 12 stemmer ([Stortinget 2024, debatten 4. april, PDF-side 44](https://www.stortinget.no/globalassets/pdf/referater/stortinget/2023-2024/refs-202324-04-04.pdf#page=44)). Fire måneder senere kom 2024-meldingen.
+
+**Scenen fra den debatten.** Tone Wilhelmsen Trøen (H) forteller om en politimann på 32 år som måtte vente halvannet år på en hofteoperasjon. Familien betalte selv ([Stortinget 2024, debatten 4. april, PDF-side 25](https://www.stortinget.no/globalassets/pdf/referater/stortinget/2023-2024/refs-202324-04-04.pdf#page=25)). *Merk:* Trøen brukte historien til å kreve mer kjøp av ledig kapasitet hos private, ikke høyere skatt.
+
+**Forløperen.** I 2005 sa Svein Roald Hansen (Ap) at regjeringen ikke våget å si det rett ut: De som kan betale godt, vil kunne kjøpe seg bedre og raskere tjenester ([Stortinget 2005, debatten 17. mars, PDF-side 16](https://www.stortinget.no/globalassets/pdf/referater/stortinget/2004-2005/s050317.pdf#page=16)). Hansen er samme person som går igjen i åpningen i 2021.
+
+**Hva valget koster.** *Vår beregning* av husholdningenes kjøpekraft per innbygger fram til 2060, etter samme metode som i funn 34:
+
+| Melding | Uten skatteøkning | Skatt dekker hullet | Skatt dekker hullet, og standarden vokser som før |
+|---|---|---|---|
+| PM 2021 | +57 % | +39 % | +24 % |
+| PM 2024 | +29 % | +13 % | −8 % |
+
+I 2021 kunne folk altså fått begge deler. Med vekstanslagene fra 2024 går det ikke: Skal standarden på alle offentlige tjenester vokse som før, og alt dekkes med skatt på husholdningene, synker det de har igjen til eget forbruk. Til gjengjeld får de tjenestene. *Vår vurdering:* Valget er altså ekte, men det er dyrere enn i 2021.
+
+**Det som taler mot:**
+
+1. **Todelingen synes ikke i betalingen ennå.** Den private andelen av helseutgiftene falt fra 17,0 prosent i 2004 til 13,8 i 2023 ([SSB 2026, tabell 10812](https://www.ssb.no/statbank/table/10812)). Grunnen er at det offentlige har mer enn holdt tritt: Offentlige helseutgifter per innbygger økte med 74 prosent i perioden, husholdningenes forbruk med 43 (vår beregning, regnet med prisveksten på forbruk). *Vår vurdering:* Det gjør poenget skarpere. Meldingen forutsetter at det som har holdt todelingen nede, skal ta slutt.
+2. **Forsikringene vokser, men er små i kroner.** 884 500 hadde behandlingsforsikring ved utgangen av 2025, 5 prosent flere enn året før ([Finans Norge 2026](https://www.finansnorge.no/artikler/2026/02/lavere-vekst-i-forsikringspremiene/)). Det er nesten 16 prosent av befolkningen (vår beregning). Men utbetalingene var under 0,5 prosent av helsekostnadene i 2021 ([Sykehusutvalget 2023, NOU 2023: 8, PDF-side 26](https://www.regjeringen.no/contentassets/dc00b0a95cf349748bf94d49189b6b2f/no/pdfs/nou202320230008000dddpdfs.pdf#page=26)).
+3. **Skillet går først og fremst ved arbeidsgiveren.** Nesten 80 prosent har forsikringen gjennom jobben eller en annen kollektiv avtale ([Finans Norge 2026](https://www.finansnorge.no/artikler/2026/02/lavere-vekst-i-forsikringspremiene/)). Todelingen handler da mer om hvor du jobber enn om hvor mye du tjener.
+4. **Penger skaffer ikke folk.** 2024-meldingen venter 180 000 flere i helse og omsorg, men bare 75 000 flere i jobb totalt ([Finansdepartementet 2024, PM 2024, s. 14](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=14)). *Svaret:* SSB-forskere skriver at private tilbud mest sannsynlig vil vokse hvis det offentlige holder igjen ([SSB 2023, Rapporter 2023/3, PDF-side 83](https://www.ssb.no/arbeid-og-lonn/sysselsetting/artikler/arbeidsinnsats-i-offentlig-helse-og-omsorg-fremskrivninger-og-historikk/_/attachment/inline/1be624e3-60a4-40d1-8cf3-431b4ef7d43c:acc9617f7d756c7410e2495cc77136f6cc310df6/RAPP2023-03.pdf#page=83)). Da trengs de samme folkene, bare betalt på en annen måte.
+
+*Trygg formulering:* «Meldingen spør om vi har råd til helse. Den spør ikke hvem som skal betale.»
+
+### Forsvaret, skatten og resten: slik ble de forutsetninger
+
 | Hva | Før | Nå |
 |---|---|---|
 | **Skatt som svar** | 2004: hullet i 2060 regnet om til et skattenivå på nesten 60 prosent ([Finansdepartementet 2004, PM 2004, s. 93](https://kudos.dfo.no/dokument/d88fd190-8dc6-4b09-adec-261621df4d4a/filer/5f51a661-8984-468f-8272-726fca93bf27.pdf#page=93)). 2009: «et nærliggende alternativ» ([Finansdepartementet 2009, PM 2009, s. 192](https://kudos.dfo.no/dokument/b65af91c-350a-4130-8fe0-d7b2520b92ca/filer/2616bfa2-8deb-4818-82f6-98e7cd6d2407.pdf#page=192)). 2017: ett av fire svar ([Finansdepartementet 2017, PM 2017, s. 226](https://kudos.dfo.no/dokument/134b2895-febc-464f-9e43-9f84d6328393/filer/cae115e8-a67c-4e97-8a92-c686330f83ce.pdf#page=226)) | 2024: regner på flere i arbeid og mer effektiv drift, ikke på skatt ([Finansdepartementet 2024, PM 2024, s. 145](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=145)). Rommet er definert som plass til utgifter «eller reduserte skatter» ([Finansdepartementet 2024, PM 2024, s. 139](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=139)) |
@@ -167,11 +219,12 @@ Ventet og faktisk fond er i prosent av BNP for Fastlands-Norge ved utgangen av 2
 | **Demografien** | Trukket fra i 2016 ([Finansdepartementet 2016, NB 2017, s. 48](https://kudos.dfo.no/dokument/238e5ba5-89f7-4828-83e0-732b66ad131d/filer/cfb3c1bb-6ab5-4f9c-a930-789b22badda3.pdf#page=48)), men satt under streken igjen i 2021 ([Finansdepartementet 2021, PM 2021, s. 185](https://www.regjeringen.no/contentassets/91bdfca9231d45408e8107a703fee790/no/pdfs/stm202020210014000dddpdfs.pdf#page=185)) | Trekkes fra først ([Finansdepartementet 2025, NB 2026, s. 38](https://kudos.dfo.no/dokument/5c482f84-d938-4b97-b450-76164de851c5/filer/67b2d172-7591-4371-8bfc-9bc33f45d1a9.pdf#page=38)) |
 | **Forsvaret** | 2009: timene i Forsvaret «opprettholdes på dagens nivå» ([Finansdepartementet 2009, PM 2009, s. 138](https://kudos.dfo.no/dokument/b65af91c-350a-4130-8fe0-d7b2520b92ca/filer/2616bfa2-8deb-4818-82f6-98e7cd6d2407.pdf#page=138)). 2021: en plan som må få plass i rommet ([Finansdepartementet 2021, PM 2021, s. 186](https://www.regjeringen.no/contentassets/91bdfca9231d45408e8107a703fee790/no/pdfs/stm202020210014000dddpdfs.pdf#page=186)) | **2024-meldingen:** «innarbeidet i referanseforløpet» ([Finansdepartementet 2024, PM 2024, s. 140](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=140)). Rommet vises både før og etter forsvar. **Budsjettet for 2026:** trekkes fra først ([Finansdepartementet 2025, NB 2026, s. 38](https://kudos.dfo.no/dokument/5c482f84-d938-4b97-b450-76164de851c5/filer/67b2d172-7591-4371-8bfc-9bc33f45d1a9.pdf#page=38)), rundt 14 mrd. i året i 2028–2030 |
 | **Ukraina** | 2024-meldingen nevner en flerårig støtte, men ikke noe beløp ([Finansdepartementet 2024, PM 2024, s. 22](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=22)). 35 mrd. vedtatt for 2025. Påslaget på 50 mrd. ble regnet som midlertidig ([Finansdepartementet 2025, NB 2026, s. 53](https://kudos.dfo.no/dokument/5c482f84-d938-4b97-b450-76164de851c5/filer/67b2d172-7591-4371-8bfc-9bc33f45d1a9.pdf#page=53)) | 85 mrd. hvert år ut 2030, teknisk videreført ([Finansdepartementet 2026, Prop. 1 S Statsbudsjettet 2027, s. 71](https://www.regjeringen.no/contentassets/a3f3b731f8fe42408c1eedb031003a98/no/pdfs/prp202620270001guldddpdfs.pdf#page=71)) |
+| **Standarden på helse** | 2009–2017: Bedre råd gjør at folk vil ha mer ([Finansdepartementet 2017, PM 2017, s. 170](https://kudos.dfo.no/dokument/134b2895-febc-464f-9e43-9f84d6328393/filer/cae115e8-a67c-4e97-8a92-c686330f83ce.pdf#page=170)) | 2024: Behovet følger bare befolkningen ([Finansdepartementet 2024, PM 2024, s. 14](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=14)) |
 | **Transportplan, bistand, forskning** | Ambisjoner | Fortsatt ambisjoner ([Finansdepartementet 2026, Prop. 1 S Statsbudsjettet 2027, s. 78](https://www.regjeringen.no/contentassets/a3f3b731f8fe42408c1eedb031003a98/no/pdfs/prp202620270001guldddpdfs.pdf#page=78)) |
 
 Rekken er ikke rett: Folketrygden har vært trukket fra siden tidlig på 2000-tallet, og demografien gikk inn, ut og inn igjen (funn 32 i [notatet](README.md)). *Vår beregning:* Regnet som i 2021 ville minus 8 mrd. i NB 2027 vært rundt pluss 30.
 
-**Forsvar mot transport, i selve meldingene.** Dette er det beste paret, for det krever ingen omvei om budsjettene:
+**Forsvar mot transport, i selve meldingene.** Dette er det tydeligste eksempelet på at noe er flyttet:
 
 - **2021:** Forsvarsplanen og transportplanen står rett etter hverandre, som to ambisjoner som ikke kan innfris uten å kutte noe annet ([Finansdepartementet 2021, PM 2021, s. 186](https://www.regjeringen.no/contentassets/91bdfca9231d45408e8107a703fee790/no/pdfs/stm202020210014000dddpdfs.pdf#page=186)).
 - **2024:** Forsvaret er med i beregningen fra start. Vei og bane er eksempelet på det som ikke får plass: Vokser de som i 2009–2019, sprekker rommet ([Finansdepartementet 2024, PM 2024, s. 140](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=140)).
