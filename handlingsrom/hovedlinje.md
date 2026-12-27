@@ -27,7 +27,7 @@ Mrd. kroner i hver meldings egne priser, så radene kan ikke legges sammen (funn
 
 ## 2. Et politisk problem
 
-**Transportplanen fra 2024 er det klareste beviset på at bommen la bånd på planer** (funn 35 i [README.md](README.md)).
+**Transportplanen fra 2024 er det klareste beviset på at bommen la bånd på planer.** Helsepersonellkommisjonen brukte det samme tallet i 2023. PM 2021 ba selv om at nye planer ble tilpasset ([Finansdepartementet 2021, PM 2021, s. 186](https://www.regjeringen.no/contentassets/91bdfca9231d45408e8107a703fee790/no/pdfs/stm202020210014000dddpdfs.pdf#page=186)). Se funn 35 i [README.md](README.md).
 
 **Debatten i 2021: holder godt.** Ap sa at handlingsrommet krymper «til ingenting» fram til 2030, og Sanner svarte at det ville kreve tøffere prioriteringer fra alle partier ([Stortinget 2021, debatten 10. mai, PDF-side 32](https://www.stortinget.no/globalassets/pdf/referater/stortinget/2020-2021/refs-202021-05-10.pdf#page=32)). Begge sider brukte altså tallet. Ap sa også imot premisset: Tiden for nye velferdsreformer er ikke forbi ([Finanskomiteen 2021, Innst. 388 S, PDF-side 8](https://www.stortinget.no/globalassets/pdf/innstillinger/stortinget/2020-2021/inns-202021-388s.pdf#page=8)).
 
@@ -56,8 +56,8 @@ Mrd. kroner i hver meldings egne priser, så radene kan ikke legges sammen (funn
 |---|---|---|
 | Skatt er borte som måte å dekke hullet på | Ja, som regnestykke. Nei, som ord | PM 2004, 2009, 2017 og 2021 satte tall på det. PM 2024 regner bare på flere i arbeid og mer effektiv ressursbruk ([Finansdepartementet 2024, PM 2024, s. 145](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=145)), men nevner høyere skatt ([Finansdepartementet 2024, PM 2024, s. 144](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=144)) |
 | Folketrygden tas for gitt | Ja, men det er ikke nytt | Trukket fra siden tidlig på 2000-tallet (funn 32) |
-| Så forsvaret | Ja, fra NB 2026 | Rundt 14 mrd. i året i 2028–2030 (funn 29–30) |
-| Så Ukraina på 85 mrd. | Ja, fra NB 2027 | Teknisk forutsatt i 2028–2030. Programrammen i regjeringens forslag gir plass til 15–20 mrd. i året etter 2027 (funn 28) |
+| Så forsvaret | Ja, og det står i selve PM 2024 | PM 2021: en ambisjon på linje med transportplanen ([Finansdepartementet 2021, PM 2021, s. 186](https://www.regjeringen.no/contentassets/91bdfca9231d45408e8107a703fee790/no/pdfs/stm202020210014000dddpdfs.pdf#page=186)). PM 2024: med i beregningen fra start, mens vei og bane ikke får plass ([Finansdepartementet 2024, PM 2024, s. 140](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=140)). Fra NB 2026 trekkes det fra før rommet oppgis: rundt 14 mrd. i året i 2028–2030 (funn 29–30) |
+| Så Ukraina på 85 mrd. | Ja, men i budsjettet, ikke i meldingen | PM 2024 nevner støtten uten beløp ([Finansdepartementet 2024, PM 2024, s. 22](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=22)). NB 2027: teknisk forutsatt i 2028–2030. Programrammen i regjeringens forslag gir plass til 15–20 mrd. i året etter 2027 (funn 28) |
 | 2,7 og ikke 3 | Ja, men presiser | Se under |
 
 **Tydeligste eksempel:** Avdelingsdirektøren som ledet arbeidet med handlingsregelen, oppsummerte den i 2026. Svarene er å jobbe lenger, få flere i arbeid, få mer ut av ressursene og omprioritere. Skatt er ikke nevnt ([Skjæveland 2026, s. 18](https://www.regjeringen.no/contentassets/4555aa40fc5247de9473e99a5452fdfd/arbeidsnotat-handlingsregelen-25-ar.pdf#page=18)). Notatet er forfatterens syn, ikke departementets.
