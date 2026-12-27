@@ -159,3 +159,42 @@ for k, q in ((B['PM 2004'][-1][1], ('PM 2004', 'Før pensjonsreformen')), (5.75,
     s += [t(690, y(k) + 3, q[0], INK, z=17, w=600), t(690, y(k) + 23, q[1], z=15)]
 s += [t(30, 642, 'Lest av fra figurene i meldingene. PM 2017 viser ikke banen. Kilde: Perspektivmeldingene 2004, 2009, 2013, 2021 og 2024.', z=14), '</svg>']
 open('figur-inndekningsbehov.svg', 'w').write('\n'.join(s))
+
+# Oljepengebruken siden varslene: løpende og faste priser mot vedtatt budsjett for 2027
+U = {int(r['ar']): r for r in les('utfall')}
+VEDT = float(U[2027]['strukturelt_underskudd']) + 7.416  # budsjettavtalen, Innst. 2 S (2026–2027), PDF-side 17
+N = {a: float(r['strukturelt_underskudd']) for a, r in U.items() if a >= 2001}
+R_ = {a: v / float(U[a]['budsjettdeflator_2027']) for a, v in N.items()}
+N[2027] = R_[2027] = VEDT
+H = 690; x = lambda a: 80 + (a - 2001) / 26 * 730; y = lambda v: 590 - v / 650 * 460
+s = topp(H, 'Oljepengebruken er reelt nesten fire ganger så stor som i 2011', ['Strukturelt oljekorrigert underskudd, mrd. kroner. 2027 er vedtatt budsjett.', 'Punktene er årene der nasjonalbudsjettet varslet klart at rommet var lite eller ble mindre.'])
+for v in range(0, 601, 100):
+    s += [f'<line x1="80" x2="810" y1="{y(v)}" y2="{y(v)}" stroke="{GRID}"/>', t(70, y(v) + 5, v, a='end')]
+for a in (2001, 2005, 2010, 2015, 2020, 2025): s.append(t(x(a), 616, a, a='middle'))
+for D, c in ((N, OR), (R_, BL)):
+    s.append(f'<polyline fill="none" stroke="{c}" stroke-width="3" stroke-linejoin="round" points="' + ' '.join(f'{x(a):.1f},{y(v):.1f}' for a, v in sorted(D.items())) + '"/>')
+for r in les('varsler'):
+    a = int(r['argang'])
+    if r['varsel'] == 'klart' and a < 2026: s.append(f'<circle cx="{x(a):.1f}" cy="{y(R_[a]):.1f}" r="6" fill="{BL}" stroke="#fff" stroke-width="2"/>')
+s += [f'<circle cx="{x(2027):.1f}" cy="{y(VEDT):.1f}" r="7" fill="{INK}" stroke="#fff" stroke-width="2"/>', t(x(2027) + 12, y(VEDT) + 6, '616', INK, z=18, w=600),
+      t(x(2016) - 14, y(R_[2016]) - 14, 'Faste 2027-priser', INK, 'end', 18, 600), t(x(2015) + 4, y(N[2015]) + 34, 'Løpende priser', INK, 'start', 18, 600),
+      t(x(2011) + 8, y(R_[2011]) - 78, 'NB 2011: Hoveddelen av', INK, 'end', 15), t(x(2011) + 8, y(R_[2011]) - 60, 'innfasingen «ligger bak oss»', INK, 'end', 15), f'<line x1="{x(2011):.1f}" x2="{x(2011):.1f}" y1="{y(R_[2011]) - 53:.1f}" y2="{y(R_[2011]) - 9:.1f}" stroke="{SEK}"/>',
+      t(x(2011), y(R_[2011]) + 24, f'{R_[2011]:.0f}', INK, 'middle', 15, 600), t(x(2011) + 4, y(N[2011]) + 24, f'{N[2011]:.0f}', INK, 'middle', 15, 600),
+      t(x(2020.5), y(R_[2020]) - 14, 'Korona', a='middle', z=15), t(x(2025) - 10, y(R_[2025]) - 6, 'Økt Ukraina-støtte', a='end', z=15),
+      t(30, 650, 'Vedtatt 2027 er regjeringens forslag pluss 7,4 mrd. i budsjettavtalen. 84 mrd. er Ukraina-støtte (forslaget).', z=14),
+      t(30, 672, 'Kilde: NB 2027, tabell 5.15, og Innst. 2 S (2026–2027). Vår beregning.', z=14), '</svg>']
+open('figur-oljepengebruk.svg', 'w').write('\n'.join(s))
+
+# Sysselsettingen: målet og utviklingen, 20–64 år
+D = {int(r['ar']): float(r['sysselsatte_pst_20_64']) for r in les('sysselsetting') if r['sysselsatte_pst_20_64']}
+H = 560; x = lambda a: 80 + (a - 2009) / 26 * 730; y = lambda v: 460 - (v - 78) / 5.5 * 330
+s = topp(H, 'Målet er 82 prosent i jobb. Andelen går feil vei', ['Sysselsatte i alderen 20–64 år, prosent av befolkningen. Aksen starter på 78.'])
+for v in range(78, 84):
+    s += [f'<line x1="80" x2="810" y1="{y(v)}" y2="{y(v)}" stroke="{GRID}"/>', t(70, y(v) + 5, v, a='end')]
+for a in (2009, 2015, 2020, 2025, 2030, 2035): s.append(t(x(a), 488, a, a='middle'))
+s += [f'<polyline fill="none" stroke="{BL}" stroke-width="3" stroke-linejoin="round" points="' + ' '.join(f'{x(a):.1f},{y(v):.1f}' for a, v in sorted(D.items())) + '"/>',
+      f'<polyline fill="none" stroke="{SEK}" stroke-width="2" stroke-dasharray="6 5" points="' + ' '.join(f'{x(a):.1f},{y(v):.1f}' for a, v in ((2023, D[2023]), (2030, 82), (2035, 83))) + '"/>']
+for a, v, l, dx, dy, an in ((2009, D[2009], '80,9', 0, -14, 'start'), (2025, D[2025], '79,5', 0, 26, 'middle'), (2030, 82, 'Mål 2030: 82', 10, 26, 'start'), (2035, 83, 'Mål 2035: 83', 0, -16, 'end')):
+    s += [f'<circle cx="{x(a):.1f}" cy="{y(v):.1f}" r="6" fill="{BL if a < 2026 else "#fff"}" stroke="{"#fff" if a < 2026 else SEK}" stroke-width="2"/>', t(x(a) + dx, y(v) + dy, l, INK, an, 16, 600)]
+s += [t(x(2027.2), y(81.2) + 26, 'Målet i PM 2024', z=15), t(30, 524, 'Tallene før 2021 er justert for bruddet i undersøkelsen. Kilde: SSB, tabell 13618, og Perspektivmeldingen 2024, s. 19.', z=14), '</svg>']
+open('figur-sysselsetting.svg', 'w').write('\n'.join(s))

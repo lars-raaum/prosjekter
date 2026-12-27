@@ -128,9 +128,25 @@ Allerede høsten 1996 ventet departementet at inntektene ville avta «etter årh
 
 *Klassifiseringen er vår* ([data/varsler.csv](data/varsler.csv)). Oljepengebruken er det strukturelle underskuddet, medregnet Ukraina-støtten. Hoppet i 2020 er koronatiltakene. Kilde: ([Finansdepartementet 2026, NB 2027, s. 179](https://kudos.dfo.no/dokument/a2ec6469-27ca-4e9a-8be3-66620699936c/filer/a2ec646a-70ed-4fb2-a464-766929a981b2.pdf#page=179)).
 
+**Så mye har oljepengebruken økt siden varslene.** Målt til vedtatt budsjett for 2027, 616 mrd. kroner:
+
+![Oljepengebruken i løpende og faste priser](figur-oljepengebruk.png)
+
+| Varselet i budsjettet for | Bruk da, løpende → 2027 | Bruk da, 2027-kroner → 2027 | Reelt, ganger | Reelt uten korona og Ukraina, ganger |
+|---|---|---|---|---|
+| 2004: «ikke rom for» vesentlig mer | 39 → 616 | 86 → 616 | 7,1 | 6,2 |
+| 2011: «ligger bak oss» | 93 → 616 | 156 → 616 | 3,9 | 3,4 |
+| 2017: mindre enn før | 216 → 616 | 311 → 616 | 2,0 | 1,7 |
+| 2021: «vesentlig mindre» | 342 → 616 | 441 → 616 | 1,4 | 1,7 |
+| 2024: «klart mindre rom» | 409 → 616 | 458 → 616 | 1,3 | 1,2 |
+
+*Vår beregning* fra [data/oljepengebruk_siden_varsel.csv](data/oljepengebruk_siden_varsel.csv), der alle 18 varslene står. Kilde: ([Finansdepartementet 2026, NB 2027, s. 179](https://kudos.dfo.no/dokument/a2ec6469-27ca-4e9a-8be3-66620699936c/filer/a2ec646a-70ed-4fb2-a464-766929a981b2.pdf#page=179)). Vedtatt 2027 er regjeringens forslag på 608,4 mrd. pluss 7,4 mrd. i budsjettavtalen mellom Ap, SV, Sp og Rødt ([Finanskomiteen 2026, Innst. 2 S (2026–2027), PDF-side 17](https://www.stortinget.no/globalassets/pdf/innstillinger/stortinget/2026-2027/inns-202627-002s.pdf#page=17)). **Forbehold:** Vi har ikke funnet et offisielt nytt tall for det strukturelle underskuddet etter vedtaket.
+
+*Vår vurdering:* Andelen av økonomien er det redeligste målet, fordi både priser og økonomi har vokst. Den er tredoblet siden 2011, fra 4,2 til rundt 12,8 prosent. Bruk 2011 i teksten, ikke 2004. Fra 2004 blir gangetallet størst, men varselet da gjaldt bare «de nærmeste årene», og det slo til.
+
 **De beste punktene:**
 
-- **«Bak oss», 2010.** Da departementet skrev at hoveddelen av innfasingen lå bak oss, var oljepengebruken en tredel av dagens nivå: 4,2 prosent av fastlandsøkonomien i 2011, mot 12,7 i 2026. Selv uten Ukraina-støtten er 2026 på 10,9.
+- **«Bak oss», 2010.** Da departementet skrev at hoveddelen av innfasingen lå bak oss, var oljepengebruken en tredel av dagens nivå: 4,2 prosent av fastlandsøkonomien i 2011, mot rundt 12,8 i vedtatt budsjett for 2027. Selv uten Ukraina-støtten er 2027 på rundt 11.
 - **Toppen som flyttet seg.** Budsjettet for 2019 innrømmer det: Året før så det ut til at toppen for oljepengebruken var nådd, men nå var den «skjøvet litt ut i tid» ([Finansdepartementet 2018, NB 2019, s. 53](https://kudos.dfo.no/dokument/8d478e8d-8359-4843-8992-df3067b962e4/filer/169402b2-8078-424a-80b1-15276805ff1f.pdf#page=53)).
 - **Toppen som alt var passert.** Høsten 2001 ventet departementet at oljeproduksjonen ville nå toppen «neste år» ([Finansdepartementet 2001, NB 2002, s. 38](https://kudos.dfo.no/dokument/1d241c80-c4b6-4547-8470-c85e4a7ea97b/filer/8962df13-12b6-417a-891d-fcaefcffd7b6.pdf#page=38)). I ettertid var toppen i 2000 ([Finansdepartementet 2024, PM 2024, s. 49](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=49)). Likevel var samlet produksjon av olje og gass i 2024 den høyeste siden 2008 ([Finansdepartementet 2025, NB 2026, s. 56](https://kudos.dfo.no/dokument/5c482f84-d938-4b97-b450-76164de851c5/filer/67b2d172-7591-4371-8bfc-9bc33f45d1a9.pdf#page=56)).
 - **Klipp og lim.** Budsjettene for 2021 og 2022 har samme setning om et rom «vesentlig mindre enn vi har vært vant til» ([Finansdepartementet 2020, NB 2021, s. 12](https://kudos.dfo.no/dokument/acc500ab-ebb2-41bd-b957-6f17fa25de2e/filer/bc2d3b3a-af22-4c41-9362-c0e26f82d105.pdf#page=12)) ([Finansdepartementet 2021, NB 2022, s. 10](https://kudos.dfo.no/dokument/84b7e4cd-4a2c-40cf-a948-78a0baa15492/filer/252f5201-56e9-44c8-82d3-88cbe5bac16e.pdf#page=10)).
@@ -170,7 +186,7 @@ Ventet og faktisk fond er i prosent av BNP for Fastlands-Norge ved utgangen av 2
 | **Demografien** | Trukket fra i 2016 ([Finansdepartementet 2016, NB 2017, s. 48](https://kudos.dfo.no/dokument/238e5ba5-89f7-4828-83e0-732b66ad131d/filer/cfb3c1bb-6ab5-4f9c-a930-789b22badda3.pdf#page=48)), men satt under streken igjen i 2021 ([Finansdepartementet 2021, PM 2021, s. 185](https://www.regjeringen.no/contentassets/91bdfca9231d45408e8107a703fee790/no/pdfs/stm202020210014000dddpdfs.pdf#page=185)) | Trekkes fra først ([Finansdepartementet 2025, NB 2026, s. 38](https://kudos.dfo.no/dokument/5c482f84-d938-4b97-b450-76164de851c5/filer/67b2d172-7591-4371-8bfc-9bc33f45d1a9.pdf#page=38)) |
 | **Forsvaret** | 2009: timene i Forsvaret «opprettholdes på dagens nivå» ([Finansdepartementet 2009, PM 2009, s. 138](https://kudos.dfo.no/dokument/b65af91c-350a-4130-8fe0-d7b2520b92ca/filer/2616bfa2-8deb-4818-82f6-98e7cd6d2407.pdf#page=138)). 2021: en plan som må få plass i rommet ([Finansdepartementet 2021, PM 2021, s. 186](https://www.regjeringen.no/contentassets/91bdfca9231d45408e8107a703fee790/no/pdfs/stm202020210014000dddpdfs.pdf#page=186)) | **2024-meldingen:** «innarbeidet i referanseforløpet» ([Finansdepartementet 2024, PM 2024, s. 140](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=140)). Rommet vises både før og etter forsvar. **Budsjettet for 2026:** trekkes fra først ([Finansdepartementet 2025, NB 2026, s. 38](https://kudos.dfo.no/dokument/5c482f84-d938-4b97-b450-76164de851c5/filer/67b2d172-7591-4371-8bfc-9bc33f45d1a9.pdf#page=38)), rundt 14 mrd. i året i 2028–2030 |
 | **Ukraina** | 2024-meldingen nevner en flerårig støtte, men ikke noe beløp ([Finansdepartementet 2024, PM 2024, s. 22](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=22)). 35 mrd. vedtatt for 2025. Påslaget på 50 mrd. ble regnet som midlertidig ([Finansdepartementet 2025, NB 2026, s. 53](https://kudos.dfo.no/dokument/5c482f84-d938-4b97-b450-76164de851c5/filer/67b2d172-7591-4371-8bfc-9bc33f45d1a9.pdf#page=53)) | 85 mrd. hvert år ut 2030, teknisk videreført ([Finansdepartementet 2026, Prop. 1 S Statsbudsjettet 2027, s. 71](https://www.regjeringen.no/contentassets/a3f3b731f8fe42408c1eedb031003a98/no/pdfs/prp202620270001guldddpdfs.pdf#page=71)) |
-| **Standarden på helse** | 2009–2017: Bedre råd gjør at folk vil ha mer ([Finansdepartementet 2017, PM 2017, s. 170](https://kudos.dfo.no/dokument/134b2895-febc-464f-9e43-9f84d6328393/filer/cae115e8-a67c-4e97-8a92-c686330f83ce.pdf#page=170)) | 2024: Behovet følger bare befolkningen ([Finansdepartementet 2024, PM 2024, s. 14](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=14)) |
+| **Standarden på helse** | 2009–2017: Bedre råd gjør at folk vil ha mer ([Finansdepartementet 2017, PM 2017, s. 170](https://kudos.dfo.no/dokument/134b2895-febc-464f-9e43-9f84d6328393/filer/cae115e8-a67c-4e97-8a92-c686330f83ce.pdf#page=170)) | 2024: Behovet følger nesten bare befolkningen ([Finansdepartementet 2024, PM 2024, s. 14](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=14)). Bruken av arbeidskraft øker med 0,1 prosent i året utover det ([Finansdepartementet 2024, PM 2024, s. 155](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=155)) |
 | **Transportplan, bistand, forskning** | Ambisjoner | Fortsatt ambisjoner ([Finansdepartementet 2026, Prop. 1 S Statsbudsjettet 2027, s. 78](https://www.regjeringen.no/contentassets/a3f3b731f8fe42408c1eedb031003a98/no/pdfs/prp202620270001guldddpdfs.pdf#page=78)) |
 
 Rekken er ikke rett: Folketrygden har vært trukket fra siden tidlig på 2000-tallet, og demografien gikk inn, ut og inn igjen (funn 32 i [notatet](README.md)). *Vår beregning:* Regnet som i 2021 ville minus 8 mrd. i NB 2027 vært rundt pluss 30.
@@ -188,6 +204,59 @@ Rekken er ikke rett: Folketrygden har vært trukket fra siden tidlig på 2000-ta
 **Bildet som viser det på én linje.** Høsten 2004 sto langtidsplanen for Forsvaret i samme oppramsing som transportplanen, forskningen, barnehagene og bistanden: løfter som ikke var regnet med ([Finansdepartementet 2004, NB 2005, s. 62](https://kudos.dfo.no/dokument/e32727cc-da07-4426-bba0-f985d34b3cc4/filer/bf5df193-06ad-4337-aea5-6a0520f4feed.pdf#page=62)). Høsten 2026 er forsvaret flyttet inn i regnestykket ([Finansdepartementet 2026, NB 2027, s. 44](https://kudos.dfo.no/dokument/a2ec6469-27ca-4e9a-8be3-66620699936c/filer/a2ec646a-70ed-4fb2-a464-766929a981b2.pdf#page=44)). Transportplan, bistand og forskning står fortsatt utenfor ([Finansdepartementet 2026, Prop. 1 S Statsbudsjettet 2027, s. 78](https://www.regjeringen.no/contentassets/a3f3b731f8fe42408c1eedb031003a98/no/pdfs/prp202620270001guldddpdfs.pdf#page=78)).
 
 Spørsmålet historien kan bære: Hvem bestemte at forsvaret er en forutsetning og jernbanen en ambisjon? *Vår vurdering:* Stortinget vedtok forsvarsplanen, men rekkefølgen i regnestykket er departementets.
+
+### Flere valg som ligger i regnestykket
+
+**Svaret:** Ja, vi fant fire til som veier tungt. Men de er ikke smuglet inn. De står i tekst, bokser og fotnoter. *Vår vurdering:* Kritikken bør være at de ikke stilles som valg, ikke at de er skjult.
+
+| Forutsetning | Hva den betyr | Hvilken vei |
+|---|---|---|
+| **Tjenestene skal bli litt bedre** | 3,5 av hullets 6,2 prosentenheter i 2060 ([Finansdepartementet 2024, PM 2024, s. 141](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=141)). Det meste, 2,2, kommer av at innkjøp og investeringer vokser raskere enn bemanningen ([Finansdepartementet 2024, PM 2024, s. 156](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=156)) | Hullet blir større |
+| **Effektivisering frigjør ingen penger** | Gevinsten går til bedre tjenester, ikke «til andre formål» ([Finansdepartementet 2024, PM 2024, s. 150](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=150)). ¼ prosent lavere bemanning i året ville kuttet hullet med 3,2 prosentenheter, altså halvparten ([Finansdepartementet 2024, PM 2024, s. 150](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=150)) | Hullet blir større |
+| **Skattene faller, og ingen retter det opp** | Ny regnemåte i 2024: Med uendrede regler vokser skattene saktere enn økonomien. Det øker hullet med 1,0 ([Finansdepartementet 2024, PM 2024, s. 153](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=153)). Hele hullet økte med 0,6 fra 2021, fra 5,6 til 6,2 | Hullet blir større |
+| **Strømstøtten føres videre** | Vedtatt ut 2029, men «teknisk forutsatt» på 2027-nivå ([Finansdepartementet 2026, Prop. 1 S Statsbudsjettet 2027, s. 71](https://www.regjeringen.no/contentassets/a3f3b731f8fe42408c1eedb031003a98/no/pdfs/prp202620270001guldddpdfs.pdf#page=71)). Samme grep som for Ukraina-støtten, også for 2030 | Rommet blir mindre |
+
+**Mønsteret.** *Vår vurdering:* Utgifter føres videre av seg selv: forsvar, Ukraina, strøm og bedre tjenester. Inntekter og effektivisering gjør det ikke. Da oppstår hullet i regnestykket før noen har valgt noe.
+
+**Motfunn som må med:**
+
+- **Den første forutsetningen går mot hovedlinjen.** Departementet legger inn mer velferd enn befolkningen krever, ikke mindre. Det blir likevel et brudd, fordi veksten er langt lavere enn før.
+- **Noen valg gjør hullet mindre.** Eldre jobber lenger og er friskere. I 2021 trakk det hullet ned med 3,5 prosentenheter ([Finansdepartementet 2021, PM 2021, s. 190](https://www.regjeringen.no/contentassets/91bdfca9231d45408e8107a703fee790/no/pdfs/stm202020210014000dddpdfs.pdf#page=190)).
+- **Noen utgifter mangler i minus 8.** Kostnaden ved mer transport, bistand og forskning er ikke lagt inn ([Finansdepartementet 2026, Prop. 1 S Statsbudsjettet 2027, s. 78](https://www.regjeringen.no/contentassets/a3f3b731f8fe42408c1eedb031003a98/no/pdfs/prp202620270001guldddpdfs.pdf#page=78)). Rommet kan altså også være overvurdert.
+- **2021-meldingen innrømmet det andre punktet selv:** Beregningen kan «i noen grad» overvurdere behovet ([Finansdepartementet 2021, PM 2021, s. 190](https://www.regjeringen.no/contentassets/91bdfca9231d45408e8107a703fee790/no/pdfs/stm202020210014000dddpdfs.pdf#page=190)).
+
+*Kan ikke legges sammen:* Bidragene overlapper, og andre poster trekker hullet ned.
+
+### Arbeid: svaret som har stått der hele tiden
+
+**Svaret:** Premisset stemmer. Flere i jobb har vært med i alle seks meldingene, og i 2013 var arbeidslinjen «hovedstrategien» ([Finansdepartementet 2013, PM 2013, s. 14](https://kudos.dfo.no/dokument/000e08e4-1c2d-42ec-9b3e-cb0121f0bd09/filer/b975a838-7a8c-4997-9843-88f7bdca908d.pdf#page=14)). Arbeidsinnsatsen har holdt seg, men den ekstra økningen som skulle fylle hullet, har ikke kommet.
+
+![Andelen i jobb mot målet](figur-sysselsetting.png)
+
+| Melding | Hva mer arbeid skulle gi |
+|---|---|
+| 2004 | Høy sysselsetting må «tillegges stor vekt» ([Finansdepartementet 2004, PM 2004, s. 101](https://kudos.dfo.no/dokument/d88fd190-8dc6-4b09-adec-261621df4d4a/filer/5f51a661-8984-468f-8272-726fca93bf27.pdf#page=101)) |
+| 2009 | Pensjonsreformen kan gi over 10 prosent flere timer i 2060 og kutte hullet med 5 prosent av fastlandsøkonomien ([Finansdepartementet 2009, PM 2009, s. 145](https://kudos.dfo.no/dokument/b65af91c-350a-4130-8fe0-d7b2520b92ca/filer/2616bfa2-8deb-4818-82f6-98e7cd6d2407.pdf#page=145)) |
+| 2013 | Hovedstrategien. 8 prosent flere timer er regnet ut ([Finansdepartementet 2013, PM 2013, s. 133](https://kudos.dfo.no/dokument/000e08e4-1c2d-42ec-9b3e-cb0121f0bd09/filer/b975a838-7a8c-4997-9843-88f7bdca908d.pdf#page=133)) |
+| 2017 | 10 prosent mer arbeid kutter hullet med 1¼ prosentenhet per tiår ([Finansdepartementet 2017, PM 2017, s. 221](https://kudos.dfo.no/dokument/134b2895-febc-464f-9e43-9f84d6328393/filer/cae115e8-a67c-4e97-8a92-c686330f83ce.pdf#page=221)) |
+| 2021 | 10 prosent flere i jobb kutter hullet i 2060 med 4,1 prosentenheter ([Finansdepartementet 2021, PM 2021, s. 195](https://www.regjeringen.no/contentassets/91bdfca9231d45408e8107a703fee790/no/pdfs/stm202020210014000dddpdfs.pdf#page=195)) |
+| 2024 | Et tallfestet mål: fra 80½ til 82 prosent i 2030 og 83 i 2035 ([Finansdepartementet 2024, PM 2024, s. 19](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=19)). Tiltakene tilsvarer 80 prosent av hullet ([Finansdepartementet 2024, PM 2024, s. 149](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=149)) |
+
+**Slik gikk det:**
+
+- **Målet er lenger unna enn da det ble satt.** Andelen i jobb blant 20–64-åringer falt fra 80,4 prosent i 2023 til 79,5 i 2025 ([SSB 2026, tabell 13618](https://www.ssb.no/statbank/table/13618)). For å nå 2030-målet må sysselsettingen opp med 130 000 på fem år ([Finansdepartementet 2026, NB 2027, s. 105](https://kudos.dfo.no/dokument/a2ec6469-27ca-4e9a-8be3-66620699936c/filer/a2ec646a-70ed-4fb2-a464-766929a981b2.pdf#page=105)).
+- **De eldre leverte.** Andelen i jobb blant 55–74-åringer økte fra 49,6 prosent i 2009 til 51,1 i 2025. I kjernegruppen 25–54 falt den fra 85,8 til 83,3 (samme tabell).
+- **Uføretrygden gikk feil vei.** Mottakerne økte fra 328 000 i 2015 til 389 000 i 2025, fra 9,7 til 10,7 prosent av befolkningen 18–67 år ([SSB 2026, tabell 11714](https://www.ssb.no/statbank/table/11714)). 2004-meldingen ventet rundt 425 000 først i 2060, med uendret andel uføre i hvert alderstrinn ([Finansdepartementet 2004, PM 2004, s. 79](https://kudos.dfo.no/dokument/d88fd190-8dc6-4b09-adec-261621df4d4a/filer/5f51a661-8984-468f-8272-726fca93bf27.pdf#page=79)).
+- **Timene per innbygger står stille.** De var 742 i 2013 og 744 i 2025 (vår beregning fra [SSB 2026, tabell 09174](https://www.ssb.no/statbank/table/09174) og [06913](https://www.ssb.no/statbank/table/06913)).
+
+**Motfunn som må med:**
+
+- **Det gikk bedre enn meldingene regnet med uten tiltak.** 2004-meldingen ventet at timene per innbygger skulle synke med 0,19 prosent i året fram til 2060 ([Finansdepartementet 2004, PM 2004, s. 88](https://kudos.dfo.no/dokument/d88fd190-8dc6-4b09-adec-261621df4d4a/filer/5f51a661-8984-468f-8272-726fca93bf27.pdf#page=88)). De økte med 0,29 i året fram til 2025 (vår beregning). Men anslaget er et snitt til 2060, og den tyngste aldringen gjenstår.
+- **Aldring forklarer det meste av fallet for hele gruppen 15–74 år.** Andelen falt fra 70,8 prosent i 2009 til 69,6 i 2025. Med 2009-andelene i tre aldersgrupper hadde den blitt 69,9 (vår beregning). For kjernegruppen holder den forklaringen ikke.
+
+*Vår vurdering:* Strategien har holdt hullet i sjakk, men ikke lukket det. Det passer inn i hovedlinjen: Da skatt falt ut som svar i 2024, ble arbeid stående som det største, og der har den ekstra gevinsten hittil uteblitt.
+
+*Trygg formulering:* «Flere i arbeid har vært svaret siden 2004. Andelen i jobb er lavere nå enn i 2009.»
 
 ### Heller ikke nå er innfasingen over
 
@@ -297,6 +366,7 @@ Lars har valgt å slutte her. Setningen er regjeringens egen, fra august 2024: M
 - **Bruddet er at veksten bremser,** ikke at standarden faller. Den skal fortsatt øke litt.
 - **Det er en forutsetning, ikke et vedtak.** Skriv «regner med» eller «legger til grunn», ikke «vil» eller «har bestemt».
 - **Den var ikke ny.** Solberg-regjeringen brukte samme tall i 2021 og kalte det «svært beskjedent» mot de siste 50 årene ([Finansdepartementet 2021, PM 2021, s. 194](https://www.regjeringen.no/contentassets/91bdfca9231d45408e8107a703fee790/no/pdfs/stm202020210014000dddpdfs.pdf#page=194)). Bruddet tilhører altså begge regjeringene.
+- **Ordene er heller ikke nye.** Også 2021-meldingen skrev «et markert brudd med utviklingen de siste 40 årene» ([Finansdepartementet 2021, PM 2021, s. 190](https://www.regjeringen.no/contentassets/91bdfca9231d45408e8107a703fee790/no/pdfs/stm202020210014000dddpdfs.pdf#page=190)). Der gjaldt det null vekst i standarden, og derfor la den på litt. *Vår vurdering:* Skriv at regjeringen «gjentok» ordene i 2024, ikke at den fant dem på.
 
 **Den sterkeste innvendingen, som er vrien i punkt 5:** Meldingene har varslet brudd før. I 2017 het det «Nå brytes trendene» ([Finansdepartementet 2017, PM 2017, s. 6](https://kudos.dfo.no/dokument/134b2895-febc-464f-9e43-9f84d6328393/filer/cae115e8-a67c-4e97-8a92-c686330f83ce.pdf#page=6)), og så ble fondet langt større enn meldingen ventet. *Vår vurdering:* Det kan skje igjen, og da er spørsmålet om noen har bestemt hva pengene skal gå til. Slik peker slutten tilbake på del 2.
 

@@ -496,6 +496,27 @@ PM 2009 bommet altså motsatt vei på inntekten og oljepengene: Landet fikk om l
 
 Hele stoffet, med debatten om forsikringsavgiften i 2024, står i [historie-ramateriale.md](historie-ramateriale.md).
 
+**37. Oljepengebruken er reelt nesten fire ganger så stor som da innfasingen skulle ligge «bak oss».** Den var 93 mrd. kroner i 2011, eller 156 mrd. i 2027-kroner ([Finansdepartementet 2026, NB 2027, s. 179](https://kudos.dfo.no/dokument/a2ec6469-27ca-4e9a-8be3-66620699936c/filer/a2ec646a-70ed-4fb2-a464-766929a981b2.pdf#page=179)). Vedtatt budsjett for 2027 gir 616 mrd.: regjeringens forslag på 608,4 pluss 7,4 i budsjettavtalen ([Finanskomiteen 2026, Innst. 2 S (2026–2027), PDF-side 17](https://www.stortinget.no/globalassets/pdf/innstillinger/stortinget/2026-2027/inns-202627-002s.pdf#page=17)). Som andel av fastlandsøkonomien er den tredoblet, fra 4,2 til rundt 12,8 prosent (vår beregning). Uten Ukraina-støtten er den 3,4 ganger så stor.
+
+![Oljepengebruken i løpende og faste priser](figur-oljepengebruk.png)
+
+*Forbehold:* Vi har ikke funnet et offisielt tall for det strukturelle underskuddet etter vedtaket. Alle 18 varslene står i [data/oljepengebruk_siden_varsel.csv](data/oljepengebruk_siden_varsel.csv).
+
+**38. Flere i arbeid har vært svaret siden 2004. Innsatsen har holdt seg, men løftet har ikke kommet.** PM 2013 kalte arbeidslinjen hovedstrategien ([Finansdepartementet 2013, PM 2013, s. 14](https://kudos.dfo.no/dokument/000e08e4-1c2d-42ec-9b3e-cb0121f0bd09/filer/b975a838-7a8c-4997-9843-88f7bdca908d.pdf#page=14)). PM 2024 satte et mål: 82 prosent av 20–64-åringene i jobb i 2030, fra 80½ i 2023 ([Finansdepartementet 2024, PM 2024, s. 19](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=19)). I 2025 var andelen 79,5 prosent, mot 80,9 i 2009 ([SSB 2026, tabell 13618](https://www.ssb.no/statbank/table/13618)). De eldre leverte, men kjernegruppen 25–54 falt fra 85,8 til 83,3 (samme tabell). Mottakerne av uføretrygd økte fra 328 000 i 2015 til 389 000 i 2025 ([SSB 2026, tabell 11714](https://www.ssb.no/statbank/table/11714)).
+
+![Andelen i jobb mot målet](figur-sysselsetting.png)
+
+*Motfunn:* Det gikk bedre enn PM 2004 regnet med uten tiltak. Den ventet 0,19 prosent færre timer per innbygger i året fram til 2060 ([Finansdepartementet 2004, PM 2004, s. 88](https://kudos.dfo.no/dokument/d88fd190-8dc6-4b09-adec-261621df4d4a/filer/5f51a661-8984-468f-8272-726fca93bf27.pdf#page=88)), og fram til 2025 økte de med 0,29 i året (vår beregning, [data/timeverk_mot_melding.csv](data/timeverk_mot_melding.csv)). Men mye av aldringen gjenstår. *Vår vurdering:* Strategien har holdt hullet i sjakk, men ikke lukket det.
+
+**39. Fire andre valg ligger i regnestykket som forutsetninger.** De står åpent, men stilles ikke som valg.
+
+- **Tjenestene skal bli litt bedre.** Det tilsvarer 3,5 av hullets 6,2 prosentenheter i 2060 ([Finansdepartementet 2024, PM 2024, s. 141](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=141)).
+- **Effektivisering frigjør ingen penger.** Gevinsten går til bedre tjenester. ¼ prosent lavere bemanning i året ville halvert hullet ([Finansdepartementet 2024, PM 2024, s. 150](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=150)).
+- **Skattene faller som andel av økonomien, og ingen retter det opp.** Det er nytt i 2024 og øker hullet med 1,0 ([Finansdepartementet 2024, PM 2024, s. 153](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=153)).
+- **Strømstøtten føres videre på 2027-nivå** også i 2030, selv om den er vedtatt bare ut 2029 ([Finansdepartementet 2026, Prop. 1 S Statsbudsjettet 2027, s. 71](https://www.regjeringen.no/contentassets/a3f3b731f8fe42408c1eedb031003a98/no/pdfs/prp202620270001guldddpdfs.pdf#page=71)).
+
+*Vår vurdering:* Utgifter føres videre av seg selv, mens inntekter og effektivisering ikke gjør det. *Motfunn:* Den første forutsetningen gir mer velferd enn befolkningen krever, og noen valg trekker hullet ned, særlig at eldre jobber lenger og er friskere ([Finansdepartementet 2021, PM 2021, s. 190](https://www.regjeringen.no/contentassets/91bdfca9231d45408e8107a703fee790/no/pdfs/stm202020210014000dddpdfs.pdf#page=190)). Bidragene overlapper og kan ikke legges sammen.
+
 ## Det som kan endre svaret
 
 - **Nivåene i perspektivmeldingene er revidert siden.** PM 2004 startet på 4,5 prosent i 2004, mens dagens tall for samme år er 2,7. PM 2009 startet på 3½ i 2007, mot 2,4 nå. Regnet som økning bommet de derfor mer enn nivåene viser.
@@ -536,4 +557,4 @@ Utfall for folketrygden er også hentet fra [SSB, tabell 10486](https://www.ssb.
 
 ## Kjør på nytt
 
-`python3 beregn.py && python3 fondsavvik.py && python3 pmavvik.py && python3 realinntekt.py && python3 kjopekraft.py && python3 helse.py && python3 figurer.py`. Inndata ligger i `data/`. Fondstabellen i NB 2019 har trykkfeil for 2024 og 2025 (10 299,9 og 10 915,3). De er rettet til 11 299,9 og 11 915,3, som stemmer med tabellens egne 3 prosent.
+`python3 beregn.py && python3 fondsavvik.py && python3 pmavvik.py && python3 realinntekt.py && python3 kjopekraft.py && python3 helse.py && python3 oljepengebruk.py && python3 sysselsetting.py && python3 figurer.py`. Inndata ligger i `data/`. Fondstabellen i NB 2019 har trykkfeil for 2024 og 2025 (10 299,9 og 10 915,3). De er rettet til 11 299,9 og 11 915,3, som stemmer med tabellens egne 3 prosent.

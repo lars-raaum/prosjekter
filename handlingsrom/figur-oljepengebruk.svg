@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 690" width="900" height="690" font-family="Inter, Arial, sans-serif">
+<rect width="900" height="690" fill="#fff"/>
+<text x="30" y="42" font-size="25" font-weight="600" fill="#191919">Oljepengebruken er reelt nesten fire ganger så stor som i 2011</text>
+<text x="30" y="72" font-size="17" fill="#666666">Strukturelt oljekorrigert underskudd, mrd. kroner. 2027 er vedtatt budsjett.</text>
+<text x="30" y="96" font-size="17" fill="#666666">Punktene er årene der nasjonalbudsjettet varslet klart at rommet var lite eller ble mindre.</text>
+<line x1="80" x2="810" y1="590.0" y2="590.0" stroke="#e8e8e8"/>
+<text x="70.0" y="595.0" font-size="16" fill="#666666" text-anchor="end" font-weight="400">0</text>
+<line x1="80" x2="810" y1="519.2307692307693" y2="519.2307692307693" stroke="#e8e8e8"/>
+<text x="70.0" y="524.2" font-size="16" fill="#666666" text-anchor="end" font-weight="400">100</text>
+<line x1="80" x2="810" y1="448.46153846153845" y2="448.46153846153845" stroke="#e8e8e8"/>
+<text x="70.0" y="453.5" font-size="16" fill="#666666" text-anchor="end" font-weight="400">200</text>
+<line x1="80" x2="810" y1="377.6923076923077" y2="377.6923076923077" stroke="#e8e8e8"/>
+<text x="70.0" y="382.7" font-size="16" fill="#666666" text-anchor="end" font-weight="400">300</text>
+<line x1="80" x2="810" y1="306.9230769230769" y2="306.9230769230769" stroke="#e8e8e8"/>
+<text x="70.0" y="311.9" font-size="16" fill="#666666" text-anchor="end" font-weight="400">400</text>
+<line x1="80" x2="810" y1="236.15384615384613" y2="236.15384615384613" stroke="#e8e8e8"/>
+<text x="70.0" y="241.2" font-size="16" fill="#666666" text-anchor="end" font-weight="400">500</text>
+<line x1="80" x2="810" y1="165.38461538461536" y2="165.38461538461536" stroke="#e8e8e8"/>
+<text x="70.0" y="170.4" font-size="16" fill="#666666" text-anchor="end" font-weight="400">600</text>
+<text x="80.0" y="616.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">2001</text>
+<text x="192.3" y="616.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">2005</text>
+<text x="332.7" y="616.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">2010</text>
+<text x="473.1" y="616.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">2015</text>
+<text x="613.5" y="616.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">2020</text>
+<text x="753.8" y="616.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">2025</text>
+<polyline fill="none" stroke="#f47230" stroke-width="3" stroke-linejoin="round" points="80.0,579.4 108.1,568.9 136.2,566.5 164.2,562.6 192.3,560.0 220.4,560.2 248.5,559.9 276.5,553.0 304.6,528.6 332.7,521.0 360.8,524.5 388.8,510.6 416.9,500.4 445.0,484.2 473.1,468.4 501.2,446.2 529.2,437.1 557.3,444.7 585.4,426.1 613.5,335.0 641.5,348.1 669.6,361.1 697.7,337.6 725.8,300.3 753.8,230.9 781.9,177.1 810.0,154.2"/>
+<polyline fill="none" stroke="#257de0" stroke-width="3" stroke-linejoin="round" points="80.0,563.7 108.1,539.6 136.2,536.1 164.2,528.9 192.3,525.2 220.4,527.9 248.5,530.0 276.5,520.4 304.6,478.8 332.7,469.3 360.8,479.3 388.8,459.9 416.9,447.9 445.0,426.9 473.1,407.0 501.2,378.5 529.2,369.6 557.3,386.2 585.4,366.7 613.5,248.3 641.5,278.1 669.6,309.5 697.7,295.5 725.8,266.2 753.8,203.8 781.9,162.9 810.0,154.2"/>
+<circle cx="164.2" cy="528.9" r="6" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="192.3" cy="525.2" r="6" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="332.7" cy="469.3" r="6" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="360.8" cy="479.3" r="6" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="529.2" cy="369.6" r="6" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="557.3" cy="386.2" r="6" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="585.4" cy="366.7" r="6" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="613.5" cy="248.3" r="6" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="641.5" cy="278.1" r="6" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="669.6" cy="309.5" r="6" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="697.7" cy="295.5" r="6" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="725.8" cy="266.2" r="6" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="810.0" cy="154.2" r="7" fill="#191919" stroke="#fff" stroke-width="2"/>
+<text x="822.0" y="160.2" font-size="18" fill="#191919" text-anchor="start" font-weight="600">616</text>
+<text x="487.2" y="364.5" font-size="18" fill="#191919" text-anchor="end" font-weight="600">Faste 2027-priser</text>
+<text x="477.1" y="502.4" font-size="18" fill="#191919" text-anchor="start" font-weight="600">Løpende priser</text>
+<text x="368.8" y="401.3" font-size="15" fill="#191919" text-anchor="end" font-weight="400">NB 2011: Hoveddelen av</text>
+<text x="368.8" y="419.3" font-size="15" fill="#191919" text-anchor="end" font-weight="400">innfasingen «ligger bak oss»</text>
+<line x1="360.8" x2="360.8" y1="426.3" y2="470.3" stroke="#666666"/>
+<text x="360.8" y="503.3" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">156</text>
+<text x="364.8" y="548.5" font-size="15" fill="#191919" text-anchor="middle" font-weight="600">93</text>
+<text x="627.5" y="234.3" font-size="15" fill="#666666" text-anchor="middle" font-weight="400">Korona</text>
+<text x="743.8" y="197.8" font-size="15" fill="#666666" text-anchor="end" font-weight="400">Økt Ukraina-støtte</text>
+<text x="30.0" y="650.0" font-size="14" fill="#666666" text-anchor="start" font-weight="400">Vedtatt 2027 er regjeringens forslag pluss 7,4 mrd. i budsjettavtalen. 84 mrd. er Ukraina-støtte (forslaget).</text>
+<text x="30.0" y="672.0" font-size="14" fill="#666666" text-anchor="start" font-weight="400">Kilde: NB 2027, tabell 5.15, og Innst. 2 S (2026–2027). Vår beregning.</text>
+</svg>
