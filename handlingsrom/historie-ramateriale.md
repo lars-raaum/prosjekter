@@ -10,6 +10,8 @@
 
 ## Forslag til bue
 
+Lars' egen hovedlinje, prøvd punkt for punkt, står i [hovedlinje.md](hovedlinje.md).
+
 *Vår vurdering:* Historien om et land som i tretti år ble fortalt at toppen var nær, og som hver gang fikk mer. Varselet var riktig om retningen, men feil om tidspunktet. Da det store, uventede rommet kom i 2022, var mye av det brukt før departementet oppga et nytt tall. Og mens alle ventet på knapphet, ble stadig mer av budsjettet flyttet fra «det vi velger» til «det som er gitt».
 
 ## Refrenget: «mindre enn vi er blitt vant til»
@@ -99,6 +101,6 @@ Spørsmålet historien kan bære: Hvem bestemte at forsvaret er en forutsetning 
 1. **Stortinget, 10. mai 2021.** Eigil Knutsen (Ap) og finansminister Jan Tore Sanner (H) diskuterer hva som skal vike når rommet krymper ([Stortinget 2021, debatten 10. mai, PDF-side 32](https://www.stortinget.no/globalassets/pdf/referater/stortinget/2020-2021/refs-202021-05-10.pdf#page=32)). Året etter stenger Russland gassen ([Finansdepartementet 2024, PM 2024, s. 13](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=13)), og pengene strømmer inn. *Sterkest for det demokratiske poenget: Begge sider bygde på det samme tallet, og det var feil.*
 2. **Statsråd, 9. januar 2009.** Midt i finanskrisen godkjennes en melding om 2060. Den ender som den som traff best på oljepengebruken, av feil grunn. *Sterkest for ironien.*
 3. **Høsten 2010: «ligger bak oss».** Én setning i budsjettet, og så klippet til høsten 2026 og «nærmer seg slutten». *Sterkest for refrenget, og enklest å fortelle kort.*
-4. **Stortinget, 17. mars 2005.** Den første perspektivmeldingen debatteres. Svein Roald Hansen (Ap) spør: «Skal den private velstanden vokse sterkt, mens spleiselaget … forvitrer?» ([Stortinget 2005, debatten 17. mars, PDF-side 16](https://www.stortinget.no/globalassets/pdf/referater/stortinget/2004-2005/s050317.pdf#page=16)). Jan Tore Sanner (H) deltar i den samme debatten ([Stortinget 2005, debatten 17. mars, PDF-side 17](https://www.stortinget.no/globalassets/pdf/referater/stortinget/2004-2005/s050317.pdf#page=17)), og står bak PM 2021 som finansminister 16 år senere. *Sterkest for spørsmålet om skatt er et valg (funn 34 i hovednotatet).*
+4. **Stortinget, 17. mars 2005.** Den første perspektivmeldingen debatteres. Svein Roald Hansen (Ap) spør: «Skal den private velstanden vokse sterkt, mens spleiselaget … forvitrer?» ([Stortinget 2005, debatten 17. mars, PDF-side 16](https://www.stortinget.no/globalassets/pdf/referater/stortinget/2004-2005/s050317.pdf#page=16)). Jan Tore Sanner (H) deltar i den samme debatten ([Stortinget 2005, debatten 17. mars, PDF-side 17](https://www.stortinget.no/globalassets/pdf/referater/stortinget/2004-2005/s050317.pdf#page=17)), og står bak PM 2021 som finansminister 16 år senere. Svein Roald Hansen er også tilbake i 2021, nå med ordene «Tiden for nye velferdsreformer er ikke over» ([Stortinget 2021, debatten 10. mai, PDF-side 47](https://www.stortinget.no/globalassets/pdf/referater/stortinget/2020-2021/refs-202021-05-10.pdf#page=47)). *Sterkest for spørsmålet om skatt er et valg (funn 34 i hovednotatet).*
 
 *Vår anbefaling:* Åpne med nummer 1, og bruk nummer 3 som refreng gjennom teksten.
