@@ -436,6 +436,38 @@ PM 2009 bommet altså motsatt vei på inntekten og oljepengene: Landet fikk om l
 
 *Vår vurdering:* Hullet i 2060 er ikke en spådom som kan slå til eller bomme, for det måles på nytt fra dagens nivå hver gang. Rom som brukes, forsvinner ut av regnestykket, og hullet står igjen. Pensjonsreformen er det eneste enkelttiltaket vi har funnet som flyttet tallet kraftig. Uten den ville hullet trolig vært minst 3 prosentpoeng større enn de 5,8 i nasjonalbudsjettet for 2027. Pensjonskommisjonen anslo selv 3 prosentpoeng lavere utgifter i 2050 ([Finansdepartementet 2004, PM 2004, s. 105](https://kudos.dfo.no/dokument/d88fd190-8dc6-4b09-adec-261621df4d4a/filer/5f51a661-8984-468f-8272-726fca93bf27.pdf#page=105)).
 
+**34. Skatt kunne dekket hele hullet, og folk ville trolig likevel fått bedre råd. Men regnestykket er blitt trangere for hver melding siden 2009.**
+
+*Meldingene sier det nesten selv.* PM 2021 regnet ut at skattesatsen på husholdningenes inntekter måtte øke fra 24,6 prosent i 2021 til 32,5 i 2060 for å dekke hullet ([Finansdepartementet 2021, PM 2021, s. 192](https://www.regjeringen.no/contentassets/91bdfca9231d45408e8107a703fee790/no/pdfs/stm202020210014000dddpdfs.pdf#page=192)). Samtidig skulle fastlandsøkonomien vokse med 1,1 prosent i året per innbygger ([Finansdepartementet 2021, PM 2021, s. 74](https://www.regjeringen.no/contentassets/91bdfca9231d45408e8107a703fee790/no/pdfs/stm202020210014000dddpdfs.pdf#page=74)). *Vår beregning:* Følger inntektene den veksten, ville kjøpekraften økt med 37 prosent fram til 2060 med skatteøkningen, mot 53 prosent uten. Vi har ikke funnet at meldingen setter de to tallene sammen.
+
+*Det samme regnestykket for alle seks.* Økning i husholdningenes kjøpekraft per innbygger fram til 2060, prosent:
+
+| Melding | Uten skatteøkning | Hullet dekkes med skatt | Vekst som går med, år | Forsiktig anslag: uten | Forsiktig anslag: med |
+|---|---|---|---|---|---|
+| PM 2004 | +176 | +138 | 8 | +161 | +125 |
+| PM 2009 | +144 | +127 | 4 | +132 | +116 |
+| PM 2013 | +118 | +91 | 8 | +98 | +74 |
+| PM 2017 | +71 | +53 | 9 | +50 | +34 |
+| PM 2021 | +57 | +39 | 11 | +50 | +34 |
+| PM 2024 | +29 | +13 | 20 | +4 | −10 |
+
+*Slik er det regnet (vår beregning):* De to første kolonnene lar inntekten følge ventet vekst i fastlands-BNP per innbygger. Det forsiktige anslaget bruker landets disponible realinntekt i stedet (funn 33). Husholdningenes andel av økonomien holdes som i startåret ([SSB 2026, tabell 10799](https://www.ssb.no/statbank/table/10799)). Vi antar at ingen jobber mindre på grunn av skatten. PM 2017 regnet med at hver prosent høyere skattenivå gir 0,1 prosent lavere arbeidstilbud, slik at hullet blir større ([Finansdepartementet 2017, PM 2017, s. 225](https://kudos.dfo.no/dokument/134b2895-febc-464f-9e43-9f84d6328393/filer/cae115e8-a67c-4e97-8a92-c686330f83ce.pdf#page=225)). Det trekker kjøpekraften ned. På den andre siden går en del av pengene tilbake til husholdningene som pensjoner og tjenester, og det er ikke regnet med. Merk PM 2024: Med det forsiktige anslaget synker kjøpekraften. Det anslaget preges av at olje- og gassprisene ventes å falle fra et høyt nivå, og det rammer trolig mest staten.
+
+*Fasiten så langt:* Husholdningenes realinntekt per innbygger økte med 48 prosent fra 2003 til 2025 ([SSB 2026, tabell 10799](https://www.ssb.no/statbank/table/10799)). PM 2004 ventet omtrent det samme for landet, 45–48 prosent på den tiden (vår beregning).
+
+*Poenget ble tatt opp i Stortinget i 2005.* I debatten om PM 2004 spurte Svein Roald Hansen (Ap): «Skal den private velstanden vokse sterkt, mens spleiselaget … forvitrer?» ([Stortinget 2005, debatten 17. mars, PDF-side 16](https://www.stortinget.no/globalassets/pdf/referater/stortinget/2004-2005/s050317.pdf#page=16)). Øystein Djupedal (SV) pekte på at levestandarden ville bli omtrent dobbelt så høy på 50 år, mens det offentlige tilbudet ville sakke akterut ([Stortinget 2005, debatten 17. mars, PDF-side 10](https://www.stortinget.no/globalassets/pdf/referater/stortinget/2004-2005/s050317.pdf#page=10)). I innstillingen skrev Ap at landet ville bli «langt rikere i 2060 enn i dag», og SV at det verken var sannsynlig eller fornuftig at alt gikk til privat forbruk ([Finanskomiteen 2005, Innst. S. nr. 139, s. 21](https://www.stortinget.no/globalassets/pdf/innstillinger/stortinget/2004-2005/inns-200405-139.pdf#page=21)). Frp, Sp og Kystpartiet kritiserte regjeringen for å ta det nesten for gitt at veksten skulle tas ut i lønn og privat konsum ([Finanskomiteen 2005, Innst. S. nr. 139, s. 16](https://www.stortinget.no/globalassets/pdf/innstillinger/stortinget/2004-2005/inns-200405-139.pdf#page=16)).
+
+*Men de foreslo ikke høyere skatt.* Ap, SV og Sp argumenterte mot store skattelettelser og for et «relativt høyt skattenivå», og viste selv til at mobilitet over grensene setter tak for skattene ([Finanskomiteen 2005, Innst. S. nr. 139, s. 23](https://www.stortinget.no/globalassets/pdf/innstillinger/stortinget/2004-2005/inns-200405-139.pdf#page=23)). Regjeringspartiene H, KrF og V mente at større skatteøkninger ville svekke skattegrunnlaget ([Finanskomiteen 2005, Innst. S. nr. 139, s. 23](https://www.stortinget.no/globalassets/pdf/innstillinger/stortinget/2004-2005/inns-200405-139.pdf#page=23)). Frp og Kystpartiet ville ikke ha høyere skatt ([Finanskomiteen 2005, Innst. S. nr. 139, s. 17](https://www.stortinget.no/globalassets/pdf/innstillinger/stortinget/2004-2005/inns-200405-139.pdf#page=17)).
+
+*Slik har meldingene behandlet skatt som valg:*
+
+- **PM 2004** oppga at skattenivået måtte opp fra om lag 47 til nesten 60 prosent av fastlands-BNP ([Finansdepartementet 2004, PM 2004, s. 93](https://kudos.dfo.no/dokument/d88fd190-8dc6-4b09-adec-261621df4d4a/filer/5f51a661-8984-468f-8272-726fca93bf27.pdf#page=93)).
+- **PM 2009** hadde et eget avsnitt om skattefinansiering, og kalte økt beskatning et nærliggende alternativ ([Finansdepartementet 2009, PM 2009, s. 192](https://kudos.dfo.no/dokument/b65af91c-350a-4130-8fe0-d7b2520b92ca/filer/2616bfa2-8deb-4818-82f6-98e7cd6d2407.pdf#page=192)).
+- **PM 2017** satte økt skatt opp som ett av fire handlingsalternativer, med tall ([Finansdepartementet 2017, PM 2017, s. 226](https://kudos.dfo.no/dokument/134b2895-febc-464f-9e43-9f84d6328393/filer/cae115e8-a67c-4e97-8a92-c686330f83ce.pdf#page=226)).
+- **PM 2024** regner på to retningsvalg for å lukke hullet, flere i arbeid og mer effektiv ressursbruk ([Finansdepartementet 2024, PM 2024, s. 145](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=145)). Høyere skatt nevnes som det som kan bli nødvendig senere ([Finansdepartementet 2024, PM 2024, s. 134](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=134)).
+
+*Vår vurdering:* Hullet er et fordelingsspørsmål mellom privat forbruk og felles velferd, ikke et bevis på at velferden blir uråd å betale. Departementet burde vist kjøpekraften før og etter skatt ved siden av hullet i hver melding. Argumentet var likevel sterkere i 2005 enn nå. Da ville skatten kostet rundt 8 av 57 års vekst, i PM 2024 rundt 20 av 37. Skatten virker også på arbeid og investeringer, og meldingene bruker nettopp det som begrunnelse for å prioritere arbeid og effektivisering.
+
 ## Det som kan endre svaret
 
 - **Nivåene i perspektivmeldingene er revidert siden.** PM 2004 startet på 4,5 prosent i 2004, mens dagens tall for samme år er 2,7. PM 2009 startet på 3½ i 2007, mot 2,4 nå. Regnet som økning bommet de derfor mer enn nivåene viser.
@@ -476,4 +508,4 @@ Utfall for folketrygden er også hentet fra [SSB, tabell 10486](https://www.ssb.
 
 ## Kjør på nytt
 
-`python3 beregn.py && python3 fondsavvik.py && python3 pmavvik.py && python3 realinntekt.py && python3 figurer.py`. Inndata ligger i `data/`. Fondstabellen i NB 2019 har trykkfeil for 2024 og 2025 (10 299,9 og 10 915,3). De er rettet til 11 299,9 og 11 915,3, som stemmer med tabellens egne 3 prosent.
+`python3 beregn.py && python3 fondsavvik.py && python3 pmavvik.py && python3 realinntekt.py && python3 kjopekraft.py && python3 figurer.py`. Inndata ligger i `data/`. Fondstabellen i NB 2019 har trykkfeil for 2024 og 2025 (10 299,9 og 10 915,3). De er rettet til 11 299,9 og 11 915,3, som stemmer med tabellens egne 3 prosent.
