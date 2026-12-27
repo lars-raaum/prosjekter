@@ -370,6 +370,24 @@ Samme ord betyr altså ulike ting i PM 2024 og NB 2026. Minus 8 mrd. i NB 2027 k
 
 ![Varslene mot faktisk oljepengebruk](figur-varsler.png)
 
+**32. Stadig mer er trukket fra før «handlingsrommet» regnes ut, men ikke i en rett linje.** Folketrygden har vært med siden tidlig på 2000-tallet. Demografien kom inn, gikk ut i PM 2021 og kom inn igjen. Forsvar og Ukraina kom sist:
+
+| Når | Hva som er trukket fra i anslaget framover |
+|---|---|
+| NB 2005 | Folketrygden og andre bundne utgifter. Forsvarsplan, transportplan, forskning og bistand holdes utenfor ([Finansdepartementet 2004, NB 2005, s. 62](https://kudos.dfo.no/dokument/e32727cc-da07-4426-bba0-f985d34b3cc4/filer/bf5df193-06ad-4337-aea5-6a0520f4feed.pdf#page=62)) |
+| NB 2014 og NB 2015 | Folketrygden. Demografien i kommuner og helseforetak får eget tall, 4–5 mrd., men det gis ingen samlet sum ([Finansdepartementet 2013, NB 2014, s. 60](https://kudos.dfo.no/dokument/ec579c91-eee5-49e0-ba1a-1ac0fa608d9e/filer/7897971e-d283-4bb4-9cea-02d8a0a66dae.pdf#page=60)), ([Finansdepartementet 2014, NB 2015, s. 57](https://kudos.dfo.no/dokument/091a3b81-54e7-4779-8408-295900a0f33a/filer/42c4571c-37dd-466b-a1ce-9f4ab73076c0.pdf#page=57)) |
+| NB 2017 og NB 2018 | Folketrygden og demografien, i samme regnestykke ([Finansdepartementet 2016, NB 2017, s. 48](https://kudos.dfo.no/dokument/238e5ba5-89f7-4828-83e0-732b66ad131d/filer/cfb3c1bb-6ab5-4f9c-a930-789b22badda3.pdf#page=48)), ([Finansdepartementet 2017, NB 2018, s. 53](https://kudos.dfo.no/dokument/11931541-a190-4593-9063-7a8e06d60298/filer/3d7e71e7-a838-4e29-93e1-8fe23fc41734.pdf#page=53)) |
+| PM 2021 | Bare folketrygden. Demografien står under streken ([Finansdepartementet 2021, PM 2021, s. 185](https://www.regjeringen.no/contentassets/91bdfca9231d45408e8107a703fee790/no/pdfs/stm202020210014000dddpdfs.pdf#page=185)) |
+| PM 2024 | Folketrygden og en buffer på 0,3 prosent av fondet. En egen linje viser rommet etter demografi og forsvar ([Finansdepartementet 2024, PM 2024, s. 140](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=140)) |
+| NB 2026 | Folketrygden, demografien og forsvaret. Ukraina-støtten er lagt inn med 35 mrd., og 50 mrd. holdes utenfor ([Finansdepartementet 2025, NB 2026, s. 52](https://kudos.dfo.no/dokument/5c482f84-d938-4b97-b450-76164de851c5/filer/67b2d172-7591-4371-8bfc-9bc33f45d1a9.pdf#page=52)) |
+| NB 2027 | Det samme, men med hele Ukraina-støtten på 85 mrd. ([Finansdepartementet 2026, NB 2027, s. 46](https://kudos.dfo.no/dokument/a2ec6469-27ca-4e9a-8be3-66620699936c/filer/a2ec646a-70ed-4fb2-a464-766929a981b2.pdf#page=46)) |
+
+Uttaket har gått samme vei: 4 prosent fra 2001 ([Finansdepartementet 2001, NB 2002, s. 60](https://kudos.dfo.no/dokument/1d241c80-c4b6-4547-8470-c85e4a7ea97b/filer/8962df13-12b6-417a-891d-fcaefcffd7b6.pdf#page=60)), 3 prosent fra 2017 ([Finansdepartementet 2017, PM 2017, s. 19](https://kudos.dfo.no/dokument/134b2895-febc-464f-9e43-9f84d6328393/filer/cae115e8-a67c-4e97-8a92-c686330f83ce.pdf#page=19)) og 2,7 prosent i normale tider, tallfestet i NB 2024 ([Finansdepartementet 2023, NB 2024, s. 59](https://kudos.dfo.no/dokument/c2bdf38d-cb42-4abc-9efa-d8f3f604e6e8/filer/6e9ada0c-c20d-4dae-b9b9-f83e951daf91.pdf#page=59)). Det siste er ikke en ny handlingsregel, for målet er fortsatt 3 prosent over tid ([Finansdepartementet 2026, NB 2027, s. 34](https://kudos.dfo.no/dokument/a2ec6469-27ca-4e9a-8be3-66620699936c/filer/a2ec646a-70ed-4fb2-a464-766929a981b2.pdf#page=34)). Endringen fra 4 til 3 krevde heller ikke kutt da den kom, for uttaket lå alt på eller under 3 prosent ([Finansdepartementet 2018, NB 2019, s. 57](https://kudos.dfo.no/dokument/8d478e8d-8359-4843-8992-df3067b962e4/filer/169402b2-8078-424a-80b1-15276805ff1f.pdf#page=57)).
+
+*Vår beregning:* Regnet på samme måte som PM 2021, med 3 prosent uttak og bare folketrygden trukket fra, ville minus 8 mrd. i NB 2027 vært rundt pluss 30 mrd. i året. Av forskjellen på 38 mrd. kommer 23 fra uttaket. Resten, 15, er demografi og forsvar på 20 mrd., minus et fall på rundt 5 i andre bundne utgifter. De 23 er et engangsløft fordelt på tre år, ikke varig vekst.
+
+*Vår vurdering:* Hvert steg har en god begrunnelse. Samlet gjør de likevel at det samme ordet betyr noe annet i 2026 enn i 2021. Departementet bør vise en fast trapp i hvert dokument: brutto, etter folketrygd, etter demografi og etter forsvar og Ukraina-støtte.
+
 ## Det som kan endre svaret
 
 - **Nivåene i perspektivmeldingene er revidert siden.** PM 2004 startet på 4,5 prosent i 2004, mens dagens tall for samme år er 2,7. PM 2009 startet på 3½ i 2007, mot 2,4 nå. Regnet som økning bommet de derfor mer enn nivåene viser.
