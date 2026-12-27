@@ -145,3 +145,17 @@ for a, dx, yy, l in ((2004, -30, 395, ('NB 2004: «ikke rom for noen', 'vesentli
     s += [f'<line x1="{x(a):.1f}" x2="{x(a):.1f}" y1="{yy+28}" y2="{y(D[a])-11:.1f}" stroke="{GR}"/>'] + [t(x(a) + dx, yy + 20 * i, q, INK, z=16).replace('<text', '<text stroke="#fff" stroke-width="6" paint-order="stroke"') for i, q in enumerate(l)]
 s += [t(30, 642, 'Ukraina-støtten er med. 2026 og 2027 er anslag. Kilde: Nasjonalbudsjettene 2001–2027. Vår klassifisering (data/varsler.csv).', z=14), '</svg>']
 open('figur-varsler.svg', 'w').write('\n'.join(s))
+
+# 9: inndekningsbehovet i hver perspektivmelding, avlest
+B = {}
+for r in les('inndekningsbehov'): B.setdefault(r['kilde'], []).append((int(r['ar']), float(r['pst_fastlands_bnp_avlest'])))
+H = 660; x = lambda a: 75 + (a - 2007) / 53 * 600; y = lambda v: 145 + (9 - v) / 16 * 430
+s = topp(H, 'Hullet i 2060 ble mer enn halvert i 2009, men vokste igjen', ['Udekket finansieringsbehov i offentlige finanser, prosent av fastlands-BNP. Over null må skattene opp', 'eller utgiftene ned. Under null er det rom. Målt mot startåret i hver melding.'])
+for v in range(-6, 10, 3): s += [f'<line x1="75" x2="675" y1="{y(v)}" y2="{y(v)}" stroke="{SEK if v == 0 else GRID}"/>', t(65, y(v) + 5, str(v).replace('-', '−'), a='end')]
+for a in range(2010, 2061, 10): s.append(t(x(a), y(-7) + 24, a, a='middle'))
+for k, f in (('PM 2013', BL), ('PM 2021', BL), ('PM 2024', BL), ('PM 2004', GR), ('PM 2009', OR)):
+    s += [f'<polyline fill="none" stroke="{f}" stroke-width="{3.5 if f == OR else 2.5}" stroke-linejoin="round" points="' + ' '.join(f'{x(a):.1f},{y(v):.1f}' for a, v in B[k]) + '"/>', f'<circle cx="{x(2060)}" cy="{y(B[k][-1][1]):.1f}" r="5" fill="{f}" stroke="#fff" stroke-width="2"/>']
+for k, q in ((B['PM 2004'][-1][1], ('PM 2004', 'Før pensjonsreformen')), (5.75, ('PM 2013, 2021 og 2024', 'Reformen er med')), (B['PM 2009'][-1][1], ('PM 2009', 'Reformen legges inn'))):
+    s += [t(690, y(k) + 3, q[0], INK, z=17, w=600), t(690, y(k) + 23, q[1], z=15)]
+s += [t(30, 642, 'Lest av fra figurene i meldingene. PM 2017 viser ikke banen. Kilde: Perspektivmeldingene 2004, 2009, 2013, 2021 og 2024.', z=14), '</svg>']
+open('figur-inndekningsbehov.svg', 'w').write('\n'.join(s))

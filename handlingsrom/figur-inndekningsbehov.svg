@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 660" width="900" height="660" font-family="Inter, Arial, sans-serif">
+<rect width="900" height="660" fill="#fff"/>
+<text x="30" y="42" font-size="25" font-weight="600" fill="#191919">Hullet i 2060 ble mer enn halvert i 2009, men vokste igjen</text>
+<text x="30" y="72" font-size="17" fill="#666666">Udekket finansieringsbehov i offentlige finanser, prosent av fastlands-BNP. Over null må skattene opp</text>
+<text x="30" y="96" font-size="17" fill="#666666">eller utgiftene ned. Under null er det rom. Målt mot startåret i hver melding.</text>
+<line x1="75" x2="675" y1="548.125" y2="548.125" stroke="#e8e8e8"/>
+<text x="65.0" y="553.1" font-size="16" fill="#666666" text-anchor="end" font-weight="400">−6</text>
+<line x1="75" x2="675" y1="467.5" y2="467.5" stroke="#e8e8e8"/>
+<text x="65.0" y="472.5" font-size="16" fill="#666666" text-anchor="end" font-weight="400">−3</text>
+<line x1="75" x2="675" y1="386.875" y2="386.875" stroke="#666666"/>
+<text x="65.0" y="391.9" font-size="16" fill="#666666" text-anchor="end" font-weight="400">0</text>
+<line x1="75" x2="675" y1="306.25" y2="306.25" stroke="#e8e8e8"/>
+<text x="65.0" y="311.2" font-size="16" fill="#666666" text-anchor="end" font-weight="400">3</text>
+<line x1="75" x2="675" y1="225.625" y2="225.625" stroke="#e8e8e8"/>
+<text x="65.0" y="230.6" font-size="16" fill="#666666" text-anchor="end" font-weight="400">6</text>
+<line x1="75" x2="675" y1="145.0" y2="145.0" stroke="#e8e8e8"/>
+<text x="65.0" y="150.0" font-size="16" fill="#666666" text-anchor="end" font-weight="400">9</text>
+<text x="109.0" y="599.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">2010</text>
+<text x="222.2" y="599.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">2020</text>
+<text x="335.4" y="599.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">2030</text>
+<text x="448.6" y="599.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">2040</text>
+<text x="561.8" y="599.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">2050</text>
+<text x="675.0" y="599.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">2060</text>
+<polyline fill="none" stroke="#257de0" stroke-width="2.5" stroke-linejoin="round" points="120.3,386.9 222.2,428.0 278.8,453.3 335.4,429.1 448.6,345.2 561.8,286.4 675.0,221.6"/>
+<circle cx="675.0" cy="221.6" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<polyline fill="none" stroke="#257de0" stroke-width="2.5" stroke-linejoin="round" points="233.5,386.9 278.8,381.8 335.4,375.3 448.6,334.5 561.8,278.8 675.0,237.5"/>
+<circle cx="675.0" cy="237.5" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<polyline fill="none" stroke="#257de0" stroke-width="2.5" stroke-linejoin="round" points="267.5,386.9 278.8,387.4 335.4,403.3 448.6,344.9 561.8,283.9 675.0,223.2"/>
+<circle cx="675.0" cy="223.2" r="5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<polyline fill="none" stroke="#b9b9b9" stroke-width="2.5" stroke-linejoin="round" points="109.0,432.0 222.2,411.1 335.4,361.3 448.6,280.7 561.8,240.1 675.0,168.1"/>
+<circle cx="675.0" cy="168.1" r="5" fill="#b9b9b9" stroke="#fff" stroke-width="2"/>
+<polyline fill="none" stroke="#f47230" stroke-width="3.5" stroke-linejoin="round" points="75.0,386.9 222.2,551.9 335.4,506.2 448.6,430.1 561.8,366.7 675.0,300.9"/>
+<circle cx="675.0" cy="300.9" r="5" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<text x="690.0" y="171.1" font-size="17" fill="#191919" text-anchor="start" font-weight="600">PM 2004</text>
+<text x="690.0" y="191.1" font-size="15" fill="#666666" text-anchor="start" font-weight="400">Før pensjonsreformen</text>
+<text x="690.0" y="235.3" font-size="17" fill="#191919" text-anchor="start" font-weight="600">PM 2013, 2021 og 2024</text>
+<text x="690.0" y="255.3" font-size="15" fill="#666666" text-anchor="start" font-weight="400">Reformen er med</text>
+<text x="690.0" y="303.9" font-size="17" fill="#191919" text-anchor="start" font-weight="600">PM 2009</text>
+<text x="690.0" y="323.9" font-size="15" fill="#666666" text-anchor="start" font-weight="400">Reformen legges inn</text>
+<text x="30.0" y="642.0" font-size="14" fill="#666666" text-anchor="start" font-weight="400">Lest av fra figurene i meldingene. PM 2017 viser ikke banen. Kilde: Perspektivmeldingene 2004, 2009, 2013, 2021 og 2024.</text>
+</svg>
