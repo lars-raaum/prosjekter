@@ -1,6 +1,6 @@
 # Råmateriale: norsk historie sett fra perspektivmeldingene
 
-**Foreløpig.** Dette er fakta og sitater til Lars’ tredelte historie, ikke en ferdig tekst. Lars har valgt delene og åpningen, bestemt at helse avslutter del 3, og skriver.
+**Foreløpig.** Dette er fakta og sitater til Lars’ tredelte historie, ikke en ferdig tekst. Lars har valgt delene og åpningen, bestemt at helse avslutter del 3 og at «et markert brudd» er sluttpoenget, og skriver.
 
 ## Slik er dette laget
 
@@ -275,6 +275,28 @@ Prosentene for hele perioden 2024–2060 er vår beregning ut fra de årlige tal
 4. **Penger skaffer ikke folk.** 2024-meldingen venter 180 000 flere i helse og omsorg, men bare 75 000 flere i jobb totalt ([Finansdepartementet 2024, PM 2024, s. 14](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=14)). *Svaret:* SSB-forskere skriver at private tilbud mest sannsynlig vil vokse hvis det offentlige holder igjen ([SSB 2023, Rapporter 2023/3, PDF-side 83](https://www.ssb.no/arbeid-og-lonn/sysselsetting/artikler/arbeidsinnsats-i-offentlig-helse-og-omsorg-fremskrivninger-og-historikk/_/attachment/inline/1be624e3-60a4-40d1-8cf3-431b4ef7d43c:acc9617f7d756c7410e2495cc77136f6cc310df6/RAPP2023-03.pdf#page=83)). Da trengs de samme folkene, bare betalt på en annen måte.
 
 *Trygg formulering:* «Meldingen spør om vi har råd til helse. Den spør ikke hvem som skal betale.»
+
+### Sluttpoenget: «et markert brudd»
+
+Lars har valgt å slutte her. Setningen er regjeringens egen, fra august 2024: Mer nøktern vekst i standarden vil være «et markert brudd med utviklingen de siste 40 årene» ([Finansdepartementet 2024, PM 2024, s. 133](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=133)).
+
+**Hvorfor den bærer.** *Vår vurdering:* Hele historien handler om valg som ble til forutsetninger. Her sier meldingen selv hvor stor forutsetningen er, men i kapittelet om ulikhet, ikke der pengene regnes ut.
+
+**Byggesteiner i mulig rekkefølge:**
+
+1. **2005, spørsmålet.** Svein Roald Hansen (Ap): «Skal den private velstanden vokse sterkt, mens spleiselaget … forvitrer?» ([Stortinget 2005, debatten 17. mars, PDF-side 16](https://www.stortinget.no/globalassets/pdf/referater/stortinget/2004-2005/s050317.pdf#page=16)).
+2. **2021, svaret fra Ap.** Hansen er i salen i åpningsscenen. Partiet skriver sammen med SV, MDG og Rødt at folk vil ha mer velferd uansett, og at spørsmålet er hvem som betaler ([Finanskomiteen 2021, Innst. 388 S, PDF-side 54](https://www.stortinget.no/globalassets/pdf/innstillinger/stortinget/2020-2021/inns-202021-388s.pdf#page=54)).
+3. **2024, bruddet.** Regjeringen av Ap og Sp skriver setningen.
+4. **2025, tausheten.** Avsnittet fra 2021 kommer tilbake uten Ap ([Finanskomiteen 2025, Innst. 180 S, PDF-side 28](https://www.stortinget.no/globalassets/pdf/innstillinger/stortinget/2024-2025/inns-202425-180s.pdf#page=28)).
+
+**Slik holder den:**
+
+- **Den gjelder alle offentlige tjenester,** ikke bare helse.
+- **Bruddet er at veksten bremser,** ikke at standarden faller. Den skal fortsatt øke litt.
+- **Det er en forutsetning, ikke et vedtak.** Skriv «regner med» eller «legger til grunn», ikke «vil» eller «har bestemt».
+- **Den var ikke ny.** Solberg-regjeringen brukte samme tall i 2021 og kalte det «svært beskjedent» mot de siste 50 årene ([Finansdepartementet 2021, PM 2021, s. 194](https://www.regjeringen.no/contentassets/91bdfca9231d45408e8107a703fee790/no/pdfs/stm202020210014000dddpdfs.pdf#page=194)). Bruddet tilhører altså begge regjeringene.
+
+**Den sterkeste innvendingen, og en mulig vri:** Meldingene har varslet brudd før. I 2017 het det «Nå brytes trendene» ([Finansdepartementet 2017, PM 2017, s. 6](https://kudos.dfo.no/dokument/134b2895-febc-464f-9e43-9f84d6328393/filer/cae115e8-a67c-4e97-8a92-c686330f83ce.pdf#page=6)), og så ble fondet langt større enn meldingen ventet. *Vår vurdering:* Det kan skje igjen, og da er spørsmålet om noen har bestemt hva pengene skal gå til. Slik peker slutten tilbake på del 2.
 
 ## Tråder å flette inn
 
