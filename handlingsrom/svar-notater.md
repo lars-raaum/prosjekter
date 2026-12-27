@@ -104,6 +104,14 @@ Forslag:
 - **Bufferen kommer fra en modell.** Forfatterne skriver at den ikke er «en naturlig konstant» ([Finansdepartementet 2025, arbeidsnotat 2025/2, PDF-side 18](https://www.regjeringen.no/contentassets/4555aa40fc5247de9473e99a5452fdfd/arbeidsnotat_2025_2.pdf#page=18)). Avhengig av forutsetningene viser figuren deres alt fra 0,1 til 0,5 (avlest av oss, [Finansdepartementet 2025, arbeidsnotat 2025/2, PDF-side 20](https://www.regjeringen.no/contentassets/4555aa40fc5247de9473e99a5452fdfd/arbeidsnotat_2025_2.pdf#page=20)). Med dagens større fond er den fortsatt rundt 0,3.
 - **Hver tidel er 22 mrd. i året** (vår beregning).
 
+**Den skarpeste kritikken** kommer fra Olav Slettebø i SSB, som skriver på egne vegne ([Slettebø 2025, Samfunnsøkonomen nr. 5](https://www.samfunnsokonomen.no/nyheter/5200-milliarder-opp-i-royk/)). Kommentaren er ikke fagfellevurdert. Han mener bufferen bør avskaffes:
+
+- **Merforbruket den skal dekke, har ikke oppstått.** Uttaket var i snitt 3,5 prosent i 2001–2017, da regelen var 4, og 2,9 i 2018–2023, da den var 3. Vi får de samme tallene fra [data/utfall.csv](data/utfall.csv), og pandemien er med.
+- **Regnemåten gjør rommet mindre.** Bare 2,7 prosent regnes som inntekt, men fondet krymper som om 3 prosent ble brukt. Han regner at fondet dermed blir anslått 5 200 mrd. lavere i 2060. Perspektivmeldingen sier selv at bufferen settes til side «beregningsteknisk» ([Finansdepartementet 2024, PM 2024, s. 137](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=137)).
+- **Dagens generasjon får mindre,** og rikere generasjoner etter oss får mer.
+
+*Departementets svar:* Pengene forsvinner ikke, de antas brukt i kriser ([Finansdepartementet 2024, PM 2024, s. 137](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=137)). *Vår vurdering:* Slettebøs historiske tall er sterke, men fondet vokste kraftig i perioden, og det holdt prosenten nede. Tallene viser derfor ikke hva som skjer etter et varig fondsfall. Slettebø argumenterer i samme tekst for mer Ukraina-støtte.
+
 *Vår vurdering:* Ikke skriv at tallet er tatt ut av luften. Skriv at det er et valg om hvor mye risiko vi tar, og at det står som en regnestørrelse.
 
 ## 7. Standarden: «Begynte dette i 2021?»
