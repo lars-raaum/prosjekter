@@ -134,7 +134,7 @@ open('figur-pm2021.svg', 'w').write('\n'.join(s))
 VA = {int(r['argang']): r['varsel'] for r in les('varsler')}
 H = 660; x = lambda a: 70 + (a - 2001) / 26 * 730; y = lambda v: 575 - v / 14 * 400
 s = topp(H, 'Varselet kom igjen og igjen, mens pengebruken steg', ['Oljepengebruk i budsjettåret, prosent av trend-BNP for Fastlands-Norge. Hvert punkt er', 'et budsjettår, farget etter hva nasjonalbudsjettet sa om rommet framover.'])
-s += [f'<circle cx="38" cy="124" r="7" fill="{OR}"/>', t(52, 130, 'Lite eller mindre rom framover'), f'<circle cx="318" cy="124" r="6" fill="#fff" stroke="{OR}" stroke-width="3"/>', t(332, 130, 'Mildere: veksten vil avta'), f'<circle cx="548" cy="124" r="6" fill="{GR}"/>', t(562, 130, 'Ikke noe slikt varsel for de nærmeste årene')]
+s += [f'<circle cx="38" cy="124" r="7" fill="{OR}"/>', t(52, 130, 'Lite eller mindre rom framover'), f'<circle cx="318" cy="124" r="6" fill="#fff" stroke="{OR}" stroke-width="3"/>', t(332, 130, 'Mildere: først etter hvert'), f'<circle cx="548" cy="124" r="6" fill="{GR}"/>', t(562, 130, 'Ikke noe slikt varsel for de nærmeste årene')]
 for v in range(0, 15, 2): s += [f'<line x1="70" x2="800" y1="{y(v)}" y2="{y(v)}" stroke="{GRID}"/>', t(60, y(v) + 5, v, a='end')]
 for a in range(2005, 2028, 5): s.append(t(x(a), 602, a, a='middle'))
 s.append(f'<polyline fill="none" stroke="{SEK}" stroke-width="2" points="' + ' '.join(f'{x(q[0]):.1f},{y(q[1]):.1f}' for q in A) + '"/>')

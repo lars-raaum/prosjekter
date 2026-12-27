@@ -1,0 +1,390 @@
+del,linje_i_teksten_for_rettelser,pastand,kilde_og_side,farge,avvik,merknad
+A,8,"Seks perspektivmeldinger (2004, 2009, 2013, 2017, 2021, 2024)","40, 41, 42, 43, 01, 04",grønn,,Utredningsnotatet (11 s. 3) teller fem fram til 2021; 2024 er den sjette
+A,7-9,"Arbeidsprosess: hva som er lest, søkt maskinelt og kontrollert",ingen,ikke åpnet,,"Påstander om eget arbeid, kan ikke kontrolleres mot kilde"
+A,10,Debatten 4. april 2024 og Innst. 213 S gjaldt helseforsikringer,55 s. 3,grønn,,
+A,10,"26 høringsinnspill (ordsøk), Civita-notat stengt",ingen,ikke åpnet,,Ikke kontrollert
+A,19,Ingen funnet som bestred de 4 mrd. i 2021,"54 s. 55, 54 s. 8, 02 s. 22-23",gul,"mangler motfunn, uten henvisning","Tallet 4 ble ikke bestridt direkte, men SV og MDG skrev at anslagene er svært følsomme for fondsavkastningen og at 2010-2020-avkastning ville gitt «en voldsom økning i handlingsrommene». Ap: «ingen størrelser ... er utenfor noen form for politisk kontroll»"
+A,19,"Ap, SV, Rødt og LO var uenige i hva som fulgte","02 s. 14, 22, 29; 08 s. 36; 54 s. 54-55",grønn,uten henvisning,"Belagt i kildene, men uten henvisning i cellen"
+A,20,Pengene ble brukt uten å være planlagt (også l. 90-92),04 s. 22; 19 s. 8; 35 s. 13,gul,"selvmotsigelse, vurdering","Nansen-programmet er flerårig og forsvarsplanen er tolvårig (611 mrd., tekstens l. 84). En stor del av økningen er altså planlagt"
+A,21,"Forutsetningen på 0,1 prosent, «uten å bli stilt som et valg»","04 s. 155, 144",gul,"strekker kilden, uten henvisning","0,1 pst. er riktig, men boks 7.4 regner på alternativet: 0,6 pst. gir inndekningsbehov 13,8 pst. Det stilles ikke som privat mot felles"
+A,21,"2,7 ligger i 2024-meldingen",04 s. 137,gul,"avledet tall, uten henvisning","Meldingen oppgir 3 pst. og en buffer på 0,3 pst.; 2,7 er regnet ut av forfatteren"
+A,21,Forsvaret ligger i 2024-meldingen,04 s. 140,grønn,uten henvisning,«innarbeidet i referanseforløpet»
+A,21,Ukraina-støtten er ikke tallfestet i 2024-meldingen,04 s. 22,grønn,uten henvisning,"Bare Nansen-programmet omtalt, uten beløp"
+A,21,Ukraina-støtten «kom inn i budsjettene etterpå»,35 s. 13; data/utfall.csv,rød,"feil rekkefølge, uten henvisning",NB 2024 (oktober 2023) foreslo 15 mrd. for 2024 gjennom Nansen-programmet. Støtten var i budsjettene før meldingen august 2024
+A,21,Minus 8 kom i budsjettene etter 2024-meldingen,ikke kontrollert her,ikke åpnet,,"Hører til en annen del (l. 192, 225)"
+A,25,"10. mai 2021, klokka 15.13",02 s. 32,grønn,,Knutsens replikk er merket [15:13:38]
+A,27,"Fire måneder før valget, midt i pandemien",02,grønn,uten henvisning,Valget var 13. september 2021
+A,27,4 mrd. i året fram til 2030,"01 s. 185, tab. 7.1",grønn,,"Gjelder 2023-2030, 2021-kroner, før demografi (som tar vel 4 mrd.)"
+A,27,Sidetall «s.» for Finansdepartementets dokumenter,"01, 04, 09",gul,henvisning,"«s.» er PDF-side: PM 2021 s. 185/186 = trykt 183/184; PM 2024 s. 13/136/139/140 = trykt 11/134/137/138; NB 2023 s. 53 = trykt 51. Andre kilder merkes «PDF-side». Gjelder l. 27, 33, 43, 68, 71, 77"
+A,28,Knutsen: «til ingenting» og «triste nyheter for politikere som har ambisjoner for Norge»,02 s. 32,grønn,,Ordrett. Fortsettelsen er et angrep på Høyres formuesskattekutt
+A,29,Sanner gir Knutsen rett; ikke rom for store skattelettelser,02 s. 32-33,gul,upresist,"Sanner bekrefter at rommet «blir mindre fremover», ikke at det blir borte. Han forsvarer rett etter nedtrapping av skatt på arbeidende kapital"
+A,30,Krangler om 7 eller 15 mrd. i formuesskatt,02 s. 32-33,grønn,uten henvisning,"Tallene er Knutsens: 7 for Høyre, 15 samlet med Frp"
+A,30,Begge bruker det samme tallet som våpen,02 s. 32-33,gul,vurdering strekker kilden,Bare Knutsen bruker rommet som våpen. Sanner svarer med Aps «skattegaranti til utenlandske eiere» og behovet for verdiskaping
+A,31,Hansen (Ap): 2017-meldingen sa det samme,02 s. 42,grønn,,Kl. 16.14. Brukt til å kritisere regjeringen
+A,31,Grande (Ap): «et handlingsrom på 0 kr»,02 s. 39,grønn,,"Ordrett. Kl. 15.55, altså før Hansen"
+A,32,Moxnes ba departementet om regnestykket,02 s. 29; 03,grønn,,"Spørsmål 1330, svar 24. februar 2021"
+A,32,"60 prosent mer, så det finnes «et stort politisk handlingsrom»",02 s. 29,gul,sitat uten vilkår,"60 pst. gjelder «hvis vi jobber like mye som i dag». Rommet gjelder «hvis vi veksler inn deler av anslått vekst i privat forbruk» mot velferd og fritid, og poenget er 30-timersuke. Kl. 14.50, før replikken 15.13"
+A,32,Departementets svar støtter tallet,03 s. 3 (figur),grønn,,"Basisforløpet ender rundt 1,63 i 2060"
+A,33,Samme høst var Ap i regjering,06,grønn,uten henvisning,
+A,33,I 2022 stengte Russland gassen,04 s. 13,grønn,,Kilden: «i all hovedsak gasstilførselen til Europa»
+A,33,"Rommet ble 51 mrd. i året, 32 uten Ukraina",37 s. 158-159; data/resultat_2017_2024.csv,gul,"tall, uten henvisning, ikke merket som egen beregning","Etterregnet: 51,5 (51,54) og 31,7. Avrundes til 52. Gjelder bare 2023-2026, 2026 er anslag, i 2023-kroner. I 2021-kroner, som 4 mrd., er det rundt 47 og 29"
+A,39,Ap-programmet: gjennomføring avhenger av handlingsrommet,05 s. 9,grønn,,"Står i skattekapitlet, men gjelder «programmet»"
+A,40,Hurdalsplattformen: forbehold om økonomisk handlingsrom,06 s. 8,grønn,,"«I hvor stor grad vi lykkes med å nå målene, vil avhenge av det økonomiske handlingsrommet»"
+A,37-40,Overskriften «Hva de gjorde med tallet» for Ap-programmet og Hurdalsplattformen,"05, 06 (hele)",rød,aktør tillagt mer enn kilden sier,Ingen av dokumentene nevner perspektivmeldingen eller tallet. Søk gir null treff. Forbeholdene er generelle
+A,41,NHO: «hele handlingsrommet fram til 2030»,07,grønn,,Ordrett. Kilden sier «veksten i dagens velferdsordninger»
+A,42,LO gjengir 4 mrd. uten å bestride tallet,08 s. 19,grønn,,
+A,42,LO bruker det mot skattekutt,08 s. 36,gul,upresist,"LO bruker det mindre rommet og meldingen, ikke tallet: «tiden for skattekutt er passert for lenge siden»"
+A,43,NB 2023 gjentar 4 mrd.,09 s. 53,grønn,,
+A,44,Samferdselsdepartementet bygger transportplanen på meldingen,"15 s. 18, 12",gul,strekker kilden,"Meldingen er kilde for ett av flere premisser. Planen begrunnes også med tilstand, klima, natur, prisvekst og krigen"
+A,45,"Ap, H, Sp, SV og V viser til 2021-meldingen",10 s. 33,grønn,,Uten tallet: inntektene «forventes å vokse mindre»
+A,47,Rødt brukte departementets egne tall,02 s. 29; 03,grønn,,"Tallene gjelder privat inntekt i 2060, ikke de 4 mrd."
+A,49,Erstattet langtidsprogrammene; mer politiske; framskriver,11 s. 3,grønn,,
+A,49,Synet er hentet fra Aftenposten 2004,"11 s. 3, note 2",grønn,,"Kåre Vallebrokk, 21.11.2004. Avisen ikke åpnet"
+A,49,Utrederne: lite konkrete om løsninger,11 s. 3,grønn,,
+A,53,Limi 2021: går ikke alltid som framskrevet,02 s. 16,grønn,,
+A,53,Limi 2025: samme,12 s. 111-112,grønn,,Setningen fortsetter på s. 112
+A,53,Kaski: «er ikke en fasit på framtiden»,02 s. 22,grønn,,Ordrett
+A,54,Partiene er også bundet av handlingsregelen,06 s. 8,gul,"uten henvisning, generalisert",Her bare belagt for Ap og Sp: «Vi legger handlingsregelen til grunn»
+A,65,"NTP 2022-2033: mindre rom, nye tiltak innenfor rammene",13 s. 16,gul,upresist,"Kilden sier «measures», ikke nye tiltak. Bare engelsk sammendrag er lest"
+A,66,"6. september 2022: opptrapping trolig ikke mulig, vri bort fra store prosjekter","14 s. 1, 5",grønn,,
+A,66,Departementet bestiller en ny plan,"14 s. 1, 5",gul,upresist,Brevet er et utredningsoppdrag til etatene. Arbeidet var i gang med brev 13. mai og 22. juni 2022
+A,67,"Oktober 2022: gjentar 4 mrd., fondet bedre enn ventet",09 s. 53,gul,henvisning,"Riktig, men viser til eget notat i stedet for NB 2023"
+A,68,Fondet avlest i første halvdel av mars 2024,04 s. 136 note 1,grønn,,"Snitt for perioden, framskrevet til 2025"
+A,68,"24, 19 og 11 mrd. i 2025-2029","04 s. 140, tab. 7.1",grønn,,"24 og 11 står i tabellen; 19 er 24 minus 5, egen utregning"
+A,69,NTP mars 2024: «ble beregnet til null»,"15 s. 7, 18",grønn,,Ordrett. 22. mars 2024
+A,70,13. juni 2024: fem partier viser til 2021-meldingen,"10 s. 33, 118",grønn,,Datoen er innstillingens
+A,71,9. august 2024: stort handlingsrom i noen år,"04 s. 7, 139",grønn,,Samme avsnitt: mer enn halveres i 2030-2033
+A,73,Tolvårsplanen ble begrunnet med et tre år gammelt tall,15 s. 18,grønn,vurdering,"Ett av flere premisser, se l. 44"
+A,73,Under fem måneder senere kom et nytt,15 s. 7; 04 s. 7,grønn,uten henvisning,22. mars til 9. august 2024
+A,73,Sammenlignbart gikk rommet fra null til 19 mrd.,01 s. 185; 04 s. 140,gul,utvalgt periode,19 gjelder bare 2025-2029. Etter demografi er det 11 i 2025-2033 og 4 i 2030-2033. Planen går til 2036. Ulike prisår
+A,77,«tilpasses den forventede budsjettsituasjonen»,01 s. 186,grønn,,Ordrett
+A,81,"Kommisjonen gjengir figuren, 2. februar 2023","16 s. 3, 49",grønn,,Figur 2.18
+A,81,«tilsvarende kutt i andre poster»,16 s. 49-50,grønn,,Setningen begynner på s. 49
+A,82,"Forskning: innenfor dagens rammer, 23. september 2022","17 s. 7, 14",grønn,,
+A,82,Mer omprioritering enn før,17 s. 17,grønn,,«i større grad enn tidligere»
+A,82,Oppgir ikke 2021-meldingen akkurat der,"17 s. 14, 17, 23",grønn,,"Meldingen vises til på s. 23, om yrkesaktive"
+A,83,Helseplanen nevner mindre økonomisk rom ved evaluering,"18 s. 9, 159",grønn,,1. mars 2024
+A,83,Den eneste omtalen vi fant,18 s. 18,gul,ufullstendig,S. 18: «Samfunnet står overfor store endringer som påvirker handlingsrommet innenfor alle sektorer» og «reduserte inntekter fra petroleumsindustrien»
+A,84,611 mrd. mer over tolv år,"19 s. 3, 8",grønn,,
+A,84,Ingen omtale av rommet i kortversjonen,19 (søk),grønn,,Selve proposisjonen er ikke undersøkt
+A,86,"Transporten uendret ramme, forsvaret 611 mrd. mer","15 s. 152; 19 s. 3, 8",gul,ulik målestokk,"611 måles mot videreført 2024-budsjett, transporten mot forrige plan. Mot 2024-budsjettet øker transporten fra 90,0 til 100,7 mrd. i året, rundt 128 mrd. over tolv år"
+A,88,Personellmangel begrenser uavhengig av økonomien,16 s. 17,grønn,,
+A,88,Med riktig tall ville den trolig konkludert likt,16 s. 17,gul,vurdering skrevet som fakta,"Rimelig slutning, men ikke merket som vurdering"
+A,92,Hva rommet gikk til i 2014-2021 står i hovedlinje.md,hovedlinje.md l. 44-51,grønn,,Tabellen finnes; tallene ikke kontrollert
+A,96,Rammen reelt på samme nivå; fra nytt til vedlikehold,"15 s. 12, 152",grønn,,"Statlige midler 100,7 i begge. Med bompenger 112,3 til 109,0. Drift 34 til 40 pst., store investeringer 44 til 34 pst."
+A,97,"Begrunnet også med klima, natur og slitasje",15 s. 12,grønn,,
+A,97,Prisene på bygging hadde steget kraftig,15 s. 152,grønn,,
+A,98,"Ny melding på vei, stor usikkerhet",15 s. 18,grønn,,
+B,102,18 av 27 nasjonalbudsjetter 2001–2027 varsler lite/mindre rom,"18 varselsbudsjetter + NB 2002, 2006–2009, 2014, 2025 (lastet i tillegg)",gul,telling,De 18 er bekreftet. NB 2025 s. 126 sier også «Handlingsrommet i budsjettene forventes å bli mindre på 2030-tallet» og er utelatt: med samme mål som for 2020 blir det minst 19. NB 2001 og 2003 ikke kontrollert. Teksten har ingen henvisning på linjen
+B,102,"14 klart, 4 mildere",data/varsler.csv,gul,kriterium mangler,"Summen stemmer, men skillet er ikke definert og brukt ulikt: 2012 og 2015 («mindre rom») er mildere, 2017 («trolig mindre») og 2026 («trolig nokså begrenset») er klare"
+B,102,2017–2024: varsel i alle åtte,NB 2017–2024,grønn,,Alle åtte har varselet
+B,102,Avtakende oljeinntekter/saktere fondsvekst i alle unntatt NB 2002,"NB 2002 s. 6, 58, 70, 71",rød,faktafeil,NB 2002 s. 6: «Etter hvert avtar imidlertid petroleumsinntektene». S. 71: «Petroleumsinntektene antas imidlertid å falle utover i dette århundret.» Unntaket er feil. 2001 og 2003 ikke kontrollert
+B,106,NB 1997: inntektene ventes å avta «etter århundreskiftet»,NB 1997 s. 64,grønn,,Kilden: «Etter århundreskiftet … samtidig som statens inntekter fra petroleumsvirksomheten ventes å avta»
+B,110,Varselssitatet i NB 2004,NB 2004 s. 9,grønn,,"Ordrett, handler om det teksten sier"
+B,110,NB 2004 lagt fram av Bondevik II,NB 2004 tittelblad,grønn,,Tilrådingen navngir regjeringen
+B,110,"Oljepengebruk 2004, prosent","NB 2027 s. 179, tab. 5.15",grønn,,Tallet stemmer. Kilden sier andel av trend-BNP
+B,111,Varselssitatet i NB 2005,NB 2005 s. 62,gul,annen betydning,"Ordrett, men gjelder samlet handlingsrom 2006–2008 (skattevekst minus bindinger), ikke oljepengene"
+B,111,NB 2005 lagt fram av Bondevik II,NB 2005 tittelblad,grønn,,Tilrådingen navngir regjeringen
+B,111,"Oljepengebruk 2005, prosent","NB 2027 s. 179, tab. 5.15",grønn,,Tallet stemmer. Kilden sier andel av trend-BNP
+B,112,Varselssitatet i NB 2010,NB 2010 s. 9,gul,klassifisering,"Ordrett, men om krisebruken i 2009–2010: «Slik kan handlingsfriheten i budsjettpolitikken gjenopprettes». Beskriver brukt rom, midlertidig"
+B,112,NB 2010 lagt fram av Stoltenberg II,NB 2010 tittelblad,grønn,,Tilrådingen navngir regjeringen
+B,112,"Oljepengebruk 2010, prosent","NB 2027 s. 179, tab. 5.15",grønn,,Tallet stemmer. Kilden sier andel av trend-BNP
+B,113,Varselssitatet i NB 2011,NB 2011 s. 10,grønn,,"Ordrett, handler om det teksten sier"
+B,113,NB 2011 lagt fram av Stoltenberg II,NB 2011 tittelblad,grønn,,Tilrådingen navngir regjeringen
+B,113,"Oljepengebruk 2011, prosent","NB 2027 s. 179, tab. 5.15",grønn,,Tallet stemmer. Kilden sier andel av trend-BNP
+B,114,Varselssitatet i NB 2012,NB 2012 s. 8,grønn,,"Ordrett, handler om det teksten sier"
+B,114,NB 2012 lagt fram av Stoltenberg II,NB 2012 tittelblad,grønn,,Tilrådingen navngir regjeringen
+B,114,"Oljepengebruk 2012, prosent","NB 2027 s. 179, tab. 5.15",grønn,,Tallet stemmer. Kilden sier andel av trend-BNP
+B,115,Varselssitatet i NB 2013,NB 2013 s. 8,grønn,,"Ordrett, handler om det teksten sier"
+B,115,NB 2013 lagt fram av Stoltenberg II,NB 2013 tittelblad,grønn,,Tilrådingen navngir regjeringen
+B,115,"Oljepengebruk 2013, prosent","NB 2027 s. 179, tab. 5.15",grønn,,Tallet stemmer. Kilden sier andel av trend-BNP
+B,116,Varselssitatet i NB 2015,NB 2015 s. 57,grønn,,"Ordrett, handler om det teksten sier"
+B,116,NB 2015 lagt fram av Solberg,NB 2015 tittelblad,grønn,,Tilrådingen navngir regjeringen
+B,116,"Oljepengebruk 2015, prosent","NB 2027 s. 179, tab. 5.15",grønn,,Tallet stemmer. Kilden sier andel av trend-BNP
+B,117,Varselssitatet i NB 2016,NB 2016 s. 50,gul,svakt sitat,"Ordrett, men om fondets vekst, ikke rommet. To setninger senere: «rommet for å øke det strukturelle underskuddet fra ett år til det neste etter hvert bli mindre»"
+B,117,NB 2016 lagt fram av Solberg,NB 2016 tittelblad,grønn,,Tilrådingen navngir regjeringen
+B,117,"Oljepengebruk 2016, prosent","NB 2027 s. 179, tab. 5.15",grønn,,Tallet stemmer. Kilden sier andel av trend-BNP
+B,118,Varselssitatet i NB 2017,NB 2017 s. 48,gul,klassifisering,"Ordrett. Gjelder samlet handlingsrom, «usikkert, men vil trolig være mindre». Samme styrke som 2012, som er mildere"
+B,118,NB 2017 lagt fram av Solberg,NB 2017 tittelblad,grønn,,Tilrådingen navngir regjeringen
+B,118,"Oljepengebruk 2017, prosent","NB 2027 s. 179, tab. 5.15",grønn,,Tallet stemmer. Kilden sier andel av trend-BNP
+B,119,Varselssitatet i NB 2018,NB 2018 s. 6,grønn,,"Ordrett, handler om det teksten sier"
+B,119,NB 2018 lagt fram av Solberg,NB 2018 tittelblad,grønn,,Tilrådingen navngir regjeringen
+B,119,"Oljepengebruk 2018, prosent","NB 2027 s. 179, tab. 5.15",grønn,,Tallet stemmer. Kilden sier andel av trend-BNP
+B,120,Varselssitatet i NB 2019,NB 2019 s. 11,gul,annet subjekt,"Ordrett, men subjektet er petroleumsinntektene og realavkastningen. Rommet står rett etter: «svært begrenset»"
+B,120,NB 2019 lagt fram av Solberg,NB 2019 tittelblad,grønn,,Tilrådingen navngir regjeringen
+B,120,"Oljepengebruk 2019, prosent","NB 2027 s. 179, tab. 5.15",grønn,,Tallet stemmer. Kilden sier andel av trend-BNP
+B,121,Varselssitatet i NB 2020,NB 2020 s. 117,gul,svakt sitat,"Ordrett, men bisetning i kapittel om ressursbruk med henvisning til PM 2017. S. 9: «Rommet for ytterligere økt bruk av oljeinntekter er dermed svært begrenset»"
+B,121,NB 2020 lagt fram av Solberg,NB 2020 tittelblad,grønn,,Tilrådingen navngir regjeringen
+B,121,"Oljepengebruk 2020, prosent","NB 2027 s. 179, tab. 5.15",grønn,,Tallet stemmer. Kilden sier andel av trend-BNP
+B,122,Varselssitatet i NB 2021,NB 2021 s. 12,grønn,,"Ordrett, handler om det teksten sier"
+B,122,NB 2021 lagt fram av Solberg,NB 2021 tittelblad,grønn,,Tilrådingen navngir regjeringen
+B,122,"Oljepengebruk 2021, prosent","NB 2027 s. 179, tab. 5.15",grønn,,Tallet stemmer. Kilden sier andel av trend-BNP
+B,123,Varselssitatet i NB 2022,NB 2022 s. 10,grønn,,"Ordrett, handler om det teksten sier"
+B,123,NB 2022 lagt fram av Solberg,NB 2022 tittelblad,grønn,,Tilrådingen navngir regjeringen
+B,123,"Oljepengebruk 2022, prosent","NB 2027 s. 179, tab. 5.15",grønn,,Tallet stemmer. Kilden sier andel av trend-BNP
+B,124,Varselssitatet i NB 2023,NB 2023 s. 125,gul,annen betydning,"Ordrett, men i skattekapittelet, uten omtale av oljepenger. S. 132 sier «Handlingsrommet i budsjettene forventes å bli mindre i årene fremover»"
+B,124,NB 2023 lagt fram av Støre,NB 2023 tittelblad,grønn,,Tilrådingen navngir regjeringen
+B,124,"Oljepengebruk 2023, prosent","NB 2027 s. 179, tab. 5.15",grønn,,Tallet stemmer. Kilden sier andel av trend-BNP
+B,125,Varselssitatet i NB 2024,NB 2024 s. 43,grønn,,"Ordrett, handler om det teksten sier"
+B,125,NB 2024 lagt fram av Støre,NB 2024 tittelblad,grønn,,Tilrådingen navngir regjeringen
+B,125,"Oljepengebruk 2024, prosent","NB 2027 s. 179, tab. 5.15",grønn,,Tallet stemmer. Kilden sier andel av trend-BNP
+B,126,Varselssitatet i NB 2026,NB 2026 s. 38,gul,periode mangler,"Ordrett, men gjelder 2027–2029 og rommet etter demografi og forsvar"
+B,126,NB 2026 lagt fram av Støre,NB 2026 tittelblad,grønn,,Tilrådingen navngir regjeringen
+B,126,"Oljepengebruk 2026, prosent","NB 2027 s. 179, tab. 5.15",grønn,,Tallet stemmer. Kilden sier andel av trend-BNP
+B,127,Varselssitatet i NB 2027,NB 2027 s. 44,gul,opphav,"Ordrett, men kilden sier at fremskrivinger i Perspektivmeldingen 2024 «indikerer» dette"
+B,127,NB 2027 lagt fram av Støre,NB 2027 tittelblad,grønn,,Tilrådingen navngir regjeringen
+B,127,"Oljepengebruk 2027, prosent","NB 2027 s. 179, tab. 5.15",grønn,,Tallet stemmer. Kilden sier andel av trend-BNP
+B,129,Klassifiseringen er vår,data/varsler.csv,grønn,,Merket som egen
+B,129,"Oljepengebruken = strukturelt underskudd, medregnet Ukraina-støtten",NB 2027 s. 179 og 43,grønn,,S. 179 nevner ikke Ukraina. Det følger av s. 43 og NB 2026 s. 43
+B,129,Hoppet i 2020 er koronatiltakene,"data/utfall.csv (126,3 mrd.)",grønn,uten henvisning,"Økning 129 mrd. løpende. Koronabeløpet 126,3 er forfatterens tall og ikke gjenfunnet"
+B,131,Vedtatt budsjett 2027: 616 mrd.,NB 2027 s. 179 + Innst. 2 S s. 17,grønn,vår beregning,"608,43 + 7,416 = 615,8"
+B,137,"2004: 39/86 → 616, 7,1 og 6,2 ganger",NB 2027 s. 179,grønn,,"Regnet på nytt: 7,14 og 6,16"
+B,138,"2011: 93/156 → 616, 3,9 og 3,4 ganger",NB 2027 s. 179,grønn,,"3,94 og 3,40. Teksten kutter «Hoveddelen» i kortsitatet"
+B,139,"2017: 216/311 → 616, 2,0 og 1,7 ganger",NB 2027 s. 179,grønn,,"1,98 og 1,71"
+B,140,"2021: 342/441 → 616, 1,4 og 1,7 ganger","NB 2027 s. 179, NB 2022 s. 68, NB 2027 s. 43",grønn,,"1,40 og 1,69"
+B,141,"2024: 409/458 → 616, 1,3 og 1,2 ganger",NB 2027 s. 179 og 43,grønn,,"1,35 og 1,24"
+B,143,"Regjeringens forslag 608,4 mrd.","NB 2027 s. 179, Innst. 2 S s. 7 og 16",grønn,,
+B,143,"7,4 mrd. i avtalen mellom Ap, SV, Sp og Rødt",Innst. 2 S s. 17,grønn,,"«Sum endring oljepengebruk 7 416», mot regjeringens forslag, i merknad fra Ap, SV, Sp og Rødt. 10 855,4 − 3 438,7 − 1,0 = 7 415,7"
+B,143,Ikke noe offisielt nytt tall for strukturelt underskudd,"Innst. 2 S, søkt i hele",grønn,,"Bare forslaget: 608,4 mrd. og 12,6 pst. (s. 7 og 16). Senere dokumenter ikke kontrollert"
+B,145,"Tredoblet siden 2011, 4,2 → rundt 12,8 pst.",NB 2027 s. 179,grønn,vår beregning,"12,6 × 615,8/608,4 = 12,75. 3,04 ganger"
+B,145,2004-varselet gjaldt «de nærmeste årene» og slo til,"NB 2004 s. 9, NB 2027 s. 179",grønn,,"Fast pris 86,3 → 84,8 i 2007"
+B,149,"Da departementet skrev «bak oss», var bruken en tredel av dagens nivå: 4,2 pst. i 2011","NB 2027 s. 157, tab. 1.3 og s. 179",gul,etterpåtall,"4,2 er dagens reviderte tall. Departementets anslag for 2011 var da 6,3 pst. (NB11), altså halvparten av 12,8. Forslaget var 128,1 mrd. (NB 2011 s. 10), mot 92,6 nå"
+B,149,Uten Ukraina-støtten rundt 11 pst. i 2027,NB 2027 s. 43 og 179,grønn,vår beregning,"11,0"
+B,150,Toppen «skjøvet litt ut i tid»,NB 2019 s. 53,grønn,,Ordrett. Gjelder andel av økonomien
+B,151,NB 2002: oljeproduksjonen når toppen «neste år»,NB 2002 s. 38,grønn,,Samme melding s. 143: olje og gass samlet topper i 2003
+B,151,Oljetoppen var i 2000,PM 2024 s. 49,grønn,,
+B,151,Produksjonen i 2024 høyest siden 2008,NB 2026 s. 56,grønn,,«økte i fjor til sitt høyeste nivå siden 2008»
+B,152,Samme setning i NB 2021 og NB 2022,"NB 2021 s. 12, NB 2022 s. 10",grønn,,Hele setningen er lik
+B,153,Høsten 2026: innfasingen «nærmer seg slutten»,NB 2027 s. 44,gul,opphav,Som linje 127: tillagt fremskrivinger i PM 2024
+B,157,"Bruken falt svakt 2004–2007, som ventet","NB 2027 s. 179, NB 2004 s. 65",grønn,uten henvisning,"Gjelder faste priser (86,3 → 84,8) og andel (2,7 → 2,4). I løpende kroner steg den. NB 2004 ventet fast beløp"
+B,157,2016-varselet slo til fram til 2019,NB 2027 s. 179,grønn,uten henvisning,"7,4 → 7,2 pst., 311 → 316 mrd."
+B,158,"Uttak 2,7 pst. i 2027 mot 4 pst. i starten","NB 2027 s. 179, PM 2017 s. 19",grønn,uten henvisning,
+B,159,NB 2027 venter null vekst i rommet,NB 2027 s. 46,gul,upresist,"Kilden: «teknisk beregnet inndekningsbehov på 8 mrd. kroner» for 2028–2030, altså under null"
+B,159,Ukraina-støtten og forsvaret er regnet inn først,NB 2027 s. 44–46,grønn,,85 mrd. og langtidsplanen ligger inne. README ikke tilgjengelig
+B,163,"Fondstallene er ventet i meldingene, regnestykker i notatet","PM 2004 s. 90, PM 2017 s. 213, NB 2023 s. 71",gul,beregning ikke merket,"Bare PM 2009 og PM 2013 viser fondet i figur. 173, 280 og 329 er regnet baklengs fra bruksbanen. 2024-raden måler i kroner, ikke andel"
+B,167,"19. november 2004, Bondevik II",PM 2004,grønn,,Tilrådingsdato
+B,167,Rommet «framstår som begrenset» alt nå,PM 2004 s. 6,grønn,,
+B,167,Olje til 180 kroner,PM 2004 s. 9,grønn,,"2004-kroner, på lang sikt"
+B,167,Alderspensjon 6 → 16 pst. i 2060 uten reform,PM 2004 s. 6,grønn,,
+B,167,"Oljen ble 2,5 ganger så dyr",data/pm_forutsetninger.csv,ikke åpnet,uten henvisning,Ingen kilde for faktisk pris i materialet
+B,167,Fondet 173 → 479,"PM 2004 s. 90, SSB 09189",grønn,vår beregning,"6,62/0,04 × 1,046 = 173. 21 258/4 439,8 = 479"
+B,168,"9. januar 2009, Stoltenberg II",PM 2009,grønn,,
+B,168,Finanskrisen påvirker «i begrenset grad»,PM 2009 s. 10,grønn,,
+B,168,Betydelig rom fram til 2020,PM 2009 s. 136,grønn,,Om lag 6 pst. av fastlands-BNP
+B,168,Et tiår med sterke børser,data/pm_fondsavvik.csv,grønn,uten henvisning,Avkastningen er største ledd i forfatterens egen oppdeling
+B,168,Fondet 248 → 479,PM 2009 s. 135 fig. 7.5,grønn,,Avlest av figur
+B,168,Oljepengebruken traff nesten,"PM 2009 s. 135, NB 2027 s. 179",gul,upresist,"Ventet 9½ pst. i 2025, ble 11,6. Bare uten Ukraina-støtten (9,8) traff den nesten"
+B,169,"8. februar 2013, Stoltenberg II",PM 2013,grønn,,
+B,169,Rundt 5 mrd. i året mot 2025,PM 2013 s. 133,grønn,,Før vedtatte og varslede planer
+B,169,Så ikke: kronefallet,data/pm_fondsavvik.csv,gul,motsier egne tall,"Egen oppdeling: avkastning 78, krone 69, innbetaling 46 prosentpoeng"
+B,169,Oljeprisen traff i snitt,data/pm_forutsetninger.csv,ikke åpnet,uten henvisning,525 mot 510 i egne data. Ingen kilde i materialet
+B,169,Fondet 220 → 479,PM 2013 s. 132 fig. 7.12A,grønn,,Avlest av figur
+B,170,"31. mars 2017, Solberg",PM 2017,grønn,,
+B,170,«Nå brytes trendene» etter «en gyllen periode»,PM 2017 s. 6,grønn,,
+B,170,Fra 4 til 3 prosent,PM 2017 s. 19,grønn,,S. 19 oppgir 3 pst.
+B,170,"Pandemien, gassprisene og krigen",data/pm_fondsavvik.csv,grønn,uten henvisning,Høy avkastning (85 prosentpoeng) er nesten like stor som innbetalingene (102) og mangler
+B,170,Fondet 280 → 479,PM 2017 s. 213 fig. 11.4B,grønn,vår beregning,"8,13/0,03 × 1,033 = 280"
+B,171,"12. februar 2021, Solberg",PM 2021,grønn,,
+B,171,4 mrd. i året,PM 2021 s. 185 tab. 7.1,grønn,,"2021-kroner, snitt 2023–2030"
+B,171,Gassprisene og krigen året etter,PM 2024 s. 13 og 49,grønn,uten henvisning,
+B,171,"51 mrd. i året, 32 uten Ukraina-støtten",data/resultat_2017_2024.csv,gul,pris og periode,"2023-kroner for 2023–2026, mot 4 mrd. i 2021-kroner for 2023–2030. I 2021-kroner 47 og 29. Folketrygdleddet 11,9 lar seg ikke gjenskape: SSB-serien i utfall.csv gir om lag 18"
+B,171,Fondet 329 → 479,NB 2023 s. 71 fig. 3.23,grønn,vår beregning,"9,5/0,03 × 1,038 = 329"
+B,172,"9. august 2024, Støre",PM 2024,grønn,,
+B,172,"Stort rom noen år, stramt etter 2030",PM 2024 s. 139,grønn,,2030–2033: «mer enn halveres»
+B,172,Buffer for kriser,PM 2024 s. 139,grønn,,55 mrd. 2024-kroner årlig
+B,172,Ukraina-støtten 85 mrd. i 2025,NB 2027 s. 43 tab. 3.7,grønn,uten henvisning,
+B,172,PM 2024 oppgir ikke beløpet,"PM 2024, søkt i hele",grønn,,S. 22 nevner Nansen-programmet uten beløp
+B,172,Fondet 10 pst. større enn ventet,"PM 2024 s. 136 og 178, NB 2027 s. 179",gul,måletidspunkt,"10 pst. gjelder inngangen til 2025 (19 735 mot 17 900). Utgangen av 2025: 21 258 mot 18 914, 12 pst."
+C,176,SV og Kystpartiet 2005: rommet «nærmest ikke-eksisterende»,44 s. 8,grønn,,Ordrett. «mest opptatt av å vise at …»
+C,176,SV 2025: framskrivingene skjuler de politiske valgene,45 s. 9,grønn,,"«de reelle politiske valgene vi står overfor, ikke kommer frem i lyset». Én SV-representant (dette medlem)"
+C,176,LO 2021 «signalord» som del av «samme kritikk»,08 s. 38,gul,strekker kilden,"Sitatet stemmer, men LO kritiserer omtalen av kutt og privatisering, ikke at framskrivinger gjør valg til gitte størrelser"
+C,184,2004: hullet i 2060 = skattenivå nesten 60 pst.,40 s. 93,grønn,,"Av fastlands-BNP, mot om lag 47 pst. i 2003"
+C,184,2009: «et nærliggende alternativ»,41 s. 192,grønn,,Samme avsnitt advarer mot realøkonomiske kostnader ved skatt
+C,184,2017: skatt ett av fire svar,43 s. 226,grønn,,Figur 11.15. S. 223–225 framhever ulempene
+C,184,"Før/nå hopper over 2021. Skatt som svar «før», borte «nå» (2024)","01 s. 187, 192, 199, 203–204; 04 s. 134, 144",gul,skjev sammenligning,"PM 2021 regnet også hullet om til skatt (24,6 → 32,5 pst. i 2060, s. 192), men hadde ingen skattestrategi (s. 199, 203). PM 2024 nevner fortsatt «økninger i skatte- og avgiftsnivået» som inndekning (s. 144)"
+C,184,"2024 regner på flere i arbeid og mer effektiv drift, ikke skatt",04 s. 145–150,grønn,,Figur 7.16 og 7.17 og tabell 7.3 og 7.4 har ingen skatt
+C,184,Rommet = utgifter «eller reduserte skatter»,04 s. 139,grønn,,Ordrett
+C,185,4 prosent fra 2001,36 s. 39,grønn,mangler henvisning,
+C,185,3 prosent fra 2017,43 s. 19,grønn,,
+C,185,"Fra 2024 en buffer på 0,3, altså 2,7 i normale år",04 s. 137; 35 s. 59; 01 s. 179–181,gul,upresist om hva som er nytt,"Tallet kom i NB 2024 (okt. 2023, s. 59). Prinsippet sto i PM 2021: «må vi i normalår … ligge under 3 pst.» (s. 179), uttak «i underkant av 3 pst.» fram til 2040 (s. 180) og fondet satt ned 5 pst. (s. 181)"
+C,185,"3 i stedet for 2,7 i 2030 gir rundt 23 mrd. mer i året","37 s. 45, 179",grønn,,Kontrollregnet: 22–23. Engangsløft i nivå fordelt på tre år
+C,186,Demografi trukket fra i 2016,29 s. 48,grønn,,Tabell 3.6
+C,186,Demografi under streken i 2021,01 s. 185,grønn,,Tabell 7.1
+C,186,Trekkes nå fra først,"36 s. 38, 52",grønn,,"Klarere på s. 52. PM 2024 satte den også under streken (04 s. 139–140), det sier ikke raden"
+C,187,2009: timene i Forsvaret «opprettholdes på dagens nivå»,41 s. 138,grønn,,Ordrett. Merk: Dette var også en forutsetning i referanseforløpet
+C,187,2021: plan som må få plass i rommet,01 s. 186,grønn,,
+C,187,"2024: «innarbeidet i referanseforløpet», rom før og etter forsvar",04 s. 140,grønn,,Tabell 7.1
+C,187,"Budsjettet for 2026: trekkes fra først, rundt 14 mrd. i året 2028–2030",36 s. 38; 37 s. 45; 46 s. 77–78,gul,feil kilde og budsjett,"Tallet stemmer (61 − 18 = 43, delt på 3), men kommer fra NB 2027 og Gul bok 2027. NB 2026 gjelder 2027–2029"
+C,188,PM 2024 nevner flerårig støtte uten beløp,04 s. 22,grønn,,Søkt i hele meldingen
+C,188,35 mrd. vedtatt for 2025,Innst. 7 S (2026–2027),grønn,mangler henvisning,«først fra 15 mrd. kroner til 35 mrd. kroner og siden … til 85»
+C,188,50 mrd. regnet som midlertidig,36 s. 53,grønn,,
+C,188,"85 mrd. hvert år ut 2030, teknisk videreført",46 s. 71,grønn,,
+C,189,"Helsestandard: før «bedre råd gjør at folk vil ha mer», nå «nesten bare befolkningen»","43 s. 170, 219; 41 s. 138, 145; 01 s. 190; 04 s. 14, 155",rød,sammenligner ulike ting,"Venstre celle er et argument om etterspørsel, høyre en regneforutsetning. Referansebanen i 2009 hadde ingen standardvekst, 2017 bare 0,5 pst. i sykehus. Begrenset standardvekst ga 3,3 av hullet i 2021 og 3,5 i 2024. Strider også mot linje 214 og 223"
+C,189,"Arbeidskraft +0,1 pst. i året utover befolkningen",04 s. 155,gul,feil avgrensning,"Gjelder hele den offentlige tjenesteytingen, ikke helse. Raden heter «Standarden på helse»"
+C,190,"Transportplan, bistand, forskning: fortsatt ambisjoner",46 s. 78; 04 s. 142; 41 s. 138; 37 s. 47,gul,gjelder ikke bistand på lang sikt,"Riktig for rommet 2028–2030. Men PM 2024 har bistand som fast andel av BNI i referanseforløpet, i samme søyle som forsvar («Ambisjoner bistand og forsvar»). PM 2009 gjorde det samme"
+C,192,Folketrygden trukket fra siden tidlig på 2000-tallet,22 s. 62; 39 s. 9,grønn,bare internhenvisning,
+C,192,"Demografien inn, ut og inn igjen",29 s. 48; 01 s. 185; 36 s. 52,grønn,bare internhenvisning,
+C,192,Regnet som i 2021 ville −8 vært rundt +30,"37 s. 45; 01 s. 180, 185",rød,feil metode,"19 − 12 + 23 = 30 krever at uttaket trappes opp fra 2,7 til 3. PM 2021 regnet med stabil uttaksprosent «i underkant av 3 pst.» (s. 180). Samme metode gir 19 − 12 = +7"
+C,196,2021: forsvarsplan og transportplan rett etter hverandre som ambisjoner,01 s. 186,grønn,,
+C,197,2024: Forsvaret med i beregningen fra start,04 s. 140,gul,motsier seg selv,"Tabell 7.1 regner disponibelt rom (17 mrd.) før forsvar, som er «utvalgte utgifter». Linje 187 sier dette riktig"
+C,197,Vei og bane som i 2009–2019 sprekker rommet,04 s. 140,grønn,,
+C,198,"Forsvar +1,3 prosentenheter mot 2060",04 s. 141,grønn,,
+C,198,"Forsvaret ligger inne i hullet på 6,2",04 s. 143,grønn,,Tabell 7.2
+C,200,«forsvar» 3–6 ganger 2004–2021,11 s. 7,grønn,,
+C,200,"Vår telling: 20 i 2021, 48 i 2024",01; 04,grønn,,Samme tall når «forsvarlig» holdes utenfor
+C,200,2024 under halvparten så lang,01; 04,gul,mål ikke oppgitt,"Stemmer i ord (79 500 mot 172 700, 46 pst.), ikke i sider (182 mot 312, 58 pst.)"
+C,202,2004: økte utgifter dekkes i all hovedsak med skatt,11 s. 8,grønn,,Unntak: det som dekkes av brukerbetaling
+C,202,2009: nærliggende alternativ,11 s. 10,grønn,,
+C,202,2021: «i stedet for å øke skattene»,11 s. 15,grønn,,"Utredernes ord, ikke meldingens"
+C,202,"«skatt» 179 i 2004, 656 i 2021",11 s. 7,grønn,,"Også per 1000 ord: ca. 2,5 mot 3,8"
+C,202,Skatt gikk fra løsning til problem,"11 s. 8, 10",gul,utelater motfunn på samme sider,Utrederne skriver at også 2004 («uheldige effekter på arbeidstilbud») og 2009 («kan svekke sysselsettingen») advarte mot skatt
+C,204,"NB 2005: forsvarsplanen utenfor sammen med transport, forskning, barnehager, bistand",22 s. 62,grønn,,
+C,204,Høsten 2026: forsvaret i regnestykket,37 s. 44,grønn,,
+C,204,"Transportplan, bistand og forskning utenfor",46 s. 77–78,grønn,,Gjelder 2028–2030
+C,206,Stortinget vedtok forsvarsplanen,37 s. 45; 46 s. 77,grønn,mangler henvisning,
+C,214,"Standardvekst 3,5 av 6,2",04 s. 141,grønn,,"Ikke nytt: 3,3 i 2021 (01 s. 190)"
+C,214,"2,2 fra innkjøp og investeringer",04 s. 156,grønn,,Produktinnsats også slik i PM 2021
+C,215,Gevinsten går ikke «til andre formål»,04 s. 150,grønn,,Samme forutsetning i 2017 (43 s. 219) og 2021 (01 s. 190)
+C,215,"¼ prosent lavere bemanning kutter hullet med 3,2, halvparten",04 s. 150,rød,feil tall,"Lavere bemanning gir 2,2. De siste 1,0 kommer av ¼ prosent lavere innkjøp og investeringer. 3,2 er summen (tabell 7.4)"
+C,216,"Ny regnemåte: svakere skattevekst øker hullet med 1,0",04 s. 153,grønn,,"Skattene faller som andel av økonomien, ikke i kroner"
+C,216,"Hullet fra 5,6 til 6,2",04 s. 153,grønn,,
+C,217,"Strømstøtten vedtatt ut 2029, «teknisk forutsatt» på 2027-nivå",46 s. 71,grønn,,"Gir bare mindre rom i 2030, siden den er vedtatt for 2028–2029"
+C,219,"Utgifter føres videre av seg selv, inntekter ikke",37 s. 45; 04 s. 173; 46 s. 71,gul,generaliserer for mye,"NB 2027 lar EU-programmer og byggeprosjekter falle bort, så utgifter utenom folketrygden synker 4 mrd. i året. Skattesystemet videreføres også. Merket som vurdering"
+C,223,"Mer velferd enn befolkningen krever, men lavere vekst enn før","04 s. 141, 155",grønn,mangler henvisning,"0,1 mot 0,6 pst."
+C,224,"Eldre jobber lenger og er friskere: −3,5 i 2021",01 s. 190,grønn,,"1,8 + 1,7"
+C,225,"Mer transport, bistand og forskning ikke i minus 8",46 s. 77–78,grønn,,
+C,226,2021: «i noen grad» overvurdere,01 s. 190,grønn,,Står om demografiforløpet
+C,228,Bidragene overlapper,"04 s. 143, 149",grønn,mangler henvisning,
+C,232,"Flere i jobb i alle seks, «hovedstrategien» i 2013",42 s. 14 m.fl.,grønn,,
+C,238,2004: «tillegges stor vekt»,40 s. 101,grønn,,Gjelder sysselsetting og produktivitetsvekst
+C,239,"2009: over 10 pst. flere timer, hullet −5 pst.",41 s. 145,grønn,,Forbehold på samme side: kan ikke «uten videre» legges oppå referansebanen
+C,240,2013: 8 pst. flere timer,42 s. 133,grønn,,
+C,241,"2017: 10 pst. mer arbeid, 1¼ per tiår",43 s. 221,grønn,,
+C,242,"2021: 10 pst. flere, −4,1",01 s. 195,grønn,,Samme tall i PM 2024 (04 s. 147)
+C,243,Mål 80½ → 82 → 83,04 s. 19,grønn,,
+C,243,Tiltakene tilsvarer 80 pst. av hullet,04 s. 149,grønn,,Fotnote 15: samlet virkning «noe lavere» pga. overlapp
+C,247,"20–64 år: 80,4 (2023) → 79,5 (2025)",SSB 13618,grønn,,"Feilmargin ±0,3. Etter bruddet"
+C,247,130 000 på fem år,37 s. 105,grønn,,
+C,248,"55–74 år: 49,6 (2009) → 51,1 (2025). De eldre leverte",SSB 13618,gul,bruddet i 2021,"Tallene stemmer. Men andelen falt til 48,3 i 2020 og hoppet til 50,5 i 2021, akkurat i bruddet. SSB: «varsom med tolkning av tallene for delgrupper» før og etter 2021"
+C,248,"25–54 år: 85,8 → 83,3",SSB 13618,grønn,,"Fallet kom før bruddet (83,3 i 2020)"
+C,249,"Uføre 328 000 → 389 000, 9,7 → 10,7 pst.",SSB 11714,grønn,,"Andelen har ligget på 10,6–10,7 siden 2020"
+C,249,2004: rundt 425 000 i 2060 med uendret andel,40 s. 79,grønn,,"Betinget beregning, ikke prognose"
+C,250,"Timer per innbygger 742 (2013), 744 (2025)","SSB 09174, 06913",grønn,,"741,9 og 744,3 med snittbefolkning. 2025 er foreløpig"
+C,254,"2004: −0,19 pst. i året til 2060",40 s. 88,grønn,,Tabell 5.2
+C,254,"Faktisk +0,29 i året til 2025","SSB 09174, 06913",grønn,,"0,287 fra 2003, som var et bunnår (746 i 2000, 773 i 2008)"
+C,255,"15–74 år: 70,8 → 69,6, 69,9 med 2009-andeler",SSB 13618,grønn,,"69,95. Aldring forklarer 71 pst."
+C,257,Skatt falt ut som svar i 2024,"01 s. 199, 203–204; 04 s. 144",rød,"feil tidspunkt, motsier linje 202",PM 2021 ville «holde skattenivået nede» og regnet bare på sysselsetting og ressursbruk. Skillet går mellom 2017 og 2021
+C,259,Trygg formulering: Andelen i jobb lavere enn i 2009,SSB 13618,gul,mangler aldersgruppe,"Gjelder 20–64, 25–54 og 15–74 år, ikke 55–74. Serien starter i 2009 og sier ikke noe om 2004"
+C,263,Innfasingen «nærmer seg slutten»,37 s. 44,grønn,,
+C,263,Det mangler 8 mrd. i året,37 s. 33 (ikke s. 46),gul,feil side,Påstanden er riktig: s. 33 sier «8 mrd. kroner per år i gjennomsnitt for årene 2028–2030». S. 46 sier bare «8 mrd. kroner»
+C,265,"3 i stedet for 2,7 = 67 mrd.",37 s. 179,grønn,bare internhenvisning,"22 400 × 0,3 pst. = 67,2"
+C,266,"Ramme gir 15–20 mrd. etter 2027, frigjør 65–70",46 s. 165; 37 s. 43,gul,"mangler henvisning, upresist","Rammen er 344,5 mrd. for 2023–2030. Rest per år: 14,2 målt i total støtte, 20,5 målt i bevilgninger. Altså 14–21 og 64–71"
+C,267,"Hullet i 2030: 24 mrd., 0,5 pst.","37 s. 45–46, 179",grønn,bare internhenvisning,Komponentene gir 26
+C,273,Forsvarsplanen er vedtatt,46 s. 77,grønn,mangler henvisning,
+C,273,Komiteen støtter nivået på Ukraina-støtten for 2027,Innst. 7 S (2026–2027),gul,"strekker kilden, bare internhenvisning",Komiteen «registrerer» forslaget om nivået og viser til «den brede politiske enigheten om Nansen-programmet». Uttrykkelig støtte til 85 mrd. ble ikke funnet
+C,274,"Skattenivå er politisk valg, «er derfor ikke gitt», bare omprioritering og kutt nevnt",37 s. 44–45,grønn,,Setningen fortsetter «på forhånd»
+C,275,Bare ett sett forutsetninger vises,04 s. 144–155,rød,feil for perspektivmeldingen,"PM 2024 viser alternativer for fondsverdi, innvandring, standardvekst (13,8 pst.), sysselsetting og effektivitet. Men ingen for skatt eller forsvar. NB 2027 viser ett sett for 2028–2030"
+C,276,2023: skatteskjerpelser 46 mrd.,"09 s. 14, 106",grønn,bare internhenvisning,"Bokført 46,1 mrd., i regjeringens forslag"
+C,277,Sanner mot store lettelser,02 s. 32–33,grønn,,Sitatet går over på s. 33. I samme svar forsvarer han lavere skatt på arbeidende kapital
+D,281,Det som er blitt borte er drøftingen av hva som skjer når folk får bedre råd,PM 2024 s. 92–93; PM 2021 s. 249,rød,"motsagt av kilden, uten henvisning",Begge meldingene sier at etterspørselen etter helse øker raskere enn økonomien når velstanden stiger (Wagners lov)
+D,283,"Arbeidskraft per bruker +0,1 % i året, 0,6 % 2010–2020",PM 2024 s. 155,grønn,,Boks 7.4
+D,283,Standarden vokser langsommere enn verdiskapingen per innbygger,PM 2024 s. 141,grønn,,
+D,283,"Hullet blir 13,8 med gammel vekst",PM 2024 s. 155,grønn,,Også s. 144
+D,283,"… ikke 6,2 (s. 155)",PM 2024 s. 143,gul,feil side,"Tallet 6,2 står ikke på s. 155, men på s. 143, 134 og 18"
+D,283,Tallene gjelder alle offentlige tjenester,PM 2024 s. 155 note 1,gul,"upresist, uten henvisning",Historisk standardvekst omfatter kun sivil tjenesteyting. Forsvar er utenfor
+D,287,Sammendraget: betydelig mindre enn de siste tiårene,PM 2024 s. 18,grønn,,
+D,287,Egen overskrift i finanskapittelet,PM 2024 s. 141,grønn,,
+D,287,"0,1 står i tabell bakerst",PM 2024 s. 173,grønn,,Står også i boks 7.4 s. 155
+D,288,Et markert brudd med utviklingen de siste 40 årene,PM 2024 s. 133,grønn,,Ordrett
+D,288,"Setningen står i kapittelet om ulikhet, ikke finanspolitikken",PM 2024 s. 133,grønn,,Kapittel 6 Fordeling
+D,289,Omfordelingen kan bli svekket. Der slutter kapittelet,PM 2024 s. 133,grønn,,
+D,290,Ikke funnet at folk kan kjøpe tjenestene selv,PM 2024 s. 124,gul,motsagt av kilden,"«Uten dette tilbudet ville privatpersoner selv måtte kjøpe tjenestene i markedet.» Gjelder dagens ordning, ikke framtiden"
+D,291,"Sprik 0,6 / 0,4 / 0,6 mellom boks og tabell",PM 2024 s. 173 og 155,grønn,,"Mangler: s. 144 knytter 13,8 til 1993–2020, boksen til 2010–2020. Støtter rådet om 1993–2020"
+D,293,Forutsetningen ble aldri en egen sak,Innst. 180 S PDF-side 28 og 34–35,gul,"for sterkt, uten henvisning","SV og Rødt bruker flere avsnitt på valget. Tallet 0,1 er ikke nevnt"
+D,295,"Rødt spurte først, 16. august 2024, en uke etter",Spørsmål 2558; Stortingets data,grønn,,Innlevert 16.08. Første av tre skriftlige spørsmål i sesjonen som nevner meldingen. Andre arenaer ikke sjekket
+D,296,Unneland: forbeholdt de som kan betale for det selv,Debatt 1.4.2025 PDF-side 115,grønn,,
+D,296,Lunde: falsk motsetning,Debatt 1.4.2025 PDF-side 116,grønn,,
+D,296,Martinussen viste til svaret,Debatt 1.4.2025 PDF-side 119,grønn,,
+D,297,"Tre SSB-økonomer om privatisering, på egne vegne",Samfunnsøkonomen 5/2024 PDF-side 15 og 12,grønn,,
+D,298,"26 skriftlige innspill, NSF advarte","Stortinget, høring 10005206",grønn,,26 innspill hentet og søkt på nytt
+D,299,"0,1 og 13,8 ikke nevnt i debatt, innstilling eller innspill",Debatt PDF-side 101–127; Innst. 180 S; 26 innspill,grønn,,"Eget ordsøk. Innst. s. 28 har 0,1 pst. om inntektsvekst, noe annet"
+D,299,Innstillingen gjengir bare at standarden skal vokse mindre,Innst. 180 S PDF-side 28 og 34–35,rød,motsagt av kilden,"SV og Rødt siterer svar 2558, regner 43 pst., gjengir SSB-økonomene og skriver om lommeboken"
+D,301,"Regjeringen skriver at 40 års utvikling brytes, ingen nevner tallet",PM 2024 s. 133; debatt,grønn,,Merket vurdering
+D,307,PM 2004 regnet ikke med overgang til privat ansvar,PM 2004 s. 89,grønn,,
+D,308,PM 2009 økt velstand gir høyere standard,PM 2009 s. 178,grønn,,
+D,309,"PM 2013 beregningsmessig forutsetning, etterspørsel øker",PM 2013 s. 136,grønn,,
+D,309,"16,3 prosent",PM 2013 s. 140,grønn,,
+D,310,PM 2017 slå uheldig ut fordelingsmessig,PM 2017 s. 181,grønn,,
+D,311,"PM 2021 svært beskjedent, 10,4 mot 5,6",PM 2021 s. 194,grønn,,
+D,311,Eget avsnitt om privat medfinansiering,PM 2021 s. 287,grønn,,
+D,312,Etterspørselen er basert på befolkningsutviklingen,PM 2024 s. 14,gul,mangler sammenheng,"Står i en figurnote, som også legger til en moderat økning i standard"
+D,312,Søkte etter privat helse m.m. i 2024 og fant ingenting,PM 2024 s. 124,gul,søket traff ikke,"Ordene finnes ikke, men s. 124 omtaler kjøp i markedet"
+D,314,Koblingen velstand–helse ikke funnet i 2021 eller 2024,PM 2021 s. 249; PM 2024 s. 92–93,rød,motsagt av kilden,«etter hvert som velstandsnivået stiger» står i begge
+D,314,"I 2009, 2013 og 2017 var bedre råd en grunn",PM 2009 s. 178; PM 2013 s. 136; PM 2017 s. 181,gul,ufullstendig,Også 2004 s. 89–90: økende rikdom gir større andel til tjenester
+D,314,I 2024 følger behovet bare befolkningen,"PM 2024 s. 14, 92–93, 105",rød,motsagt av kilden,"Regnestykket har også 0,1 i standardvekst, og teksten nevner velstand og økte forventninger"
+D,318,"2021: Ap, SV, MDG og Rødt står bak",Innst. 388 S PDF-side 54,grønn,,"Sjekket i sidebildet. Sp er med på merknaden før, ikke denne"
+D,319,"2025: SV, Rødt og MDG står bak",Innst. 180 S PDF-side 28,grønn,,Sjekket i sidebildet
+D,319,Avsnittet kommer tilbake ord for ord,Innst. 388 S PDF-side 54; Innst. 180 S PDF-side 28,gul,ikke helt ordrett,Innledningen er endret: «vil sikre» til «mener det er viktig å sikre». Ett komma er borte. Resten er likt
+D,320,Tre partier gjengir svar fra regjeringen om private tjenester,Innst. 180 S PDF-side 28,grønn,,Selve svaret er heller ikke funnet av meg
+D,320,… men det sto ikke i meldingen,PM 2024 s. 92–93,gul,upresist,Veksten i etterspørselen sto der. Veksten i private tjenester er ikke funnet
+D,322,Hurdalsplattformen: avgift mot todeling,Hurdalsplattformen PDF-side 9,grønn,,
+D,322,4. april 2024 foreslo Rødt det samme,Dok. 8:54 S; debatt 4.4.2024 PDF-side 44,gul,feil dato og avsender,"Rødt foreslo det 5. desember 2023. 4. april ble det behandlet, som forslag fra SV og Rødt"
+D,322,Vedum usikker på virkemiddelet,Debatt 4.4.2024 PDF-side 28,grønn,,Han ønsket også en utredning
+D,322,89 mot 12 stemmer,Debatt 4.4.2024 PDF-side 44,grønn,,"Alternativ votering over to forslag samlet, etter omvotering"
+D,322,Fire måneder senere kom meldingen,PM 2024 s. 7,grønn,,
+D,324,Trøens historie om politimannen,Debatt 4.4.2024 PDF-side 25,grønn,,
+D,326,"Hansen 2005: våget ikke, de som kan betale godt",Debatt 17.3.2005 PDF-side 16,grønn,,
+D,326,Hansen er samme person som i 2021,Debatt 10.5.2021 PDF-side 42 og 47,grønn,uten henvisning,Samme navn og parti. Talte kl. 16.14 og 16.50
+D,332,2021: +63 og +47 prosent,Svar 1330 s. 3,grønn,,Avlest på nytt i figuren
+D,333,"2024: nær 1,0 / i overkant av 0,6 / i underkant av 0,2",Svar 2558,grønn,,
+D,333,"+43, +24, +7 til 2060",Egen beregning,grønn,,"1,01^36=1,43. 1,006^36=1,24. 1,002^36=1,07"
+D,333,Kolonnen Uten skatteøkning,Svar 2558,gul,mangler forbehold,"Hullet må da dekkes på andre måter, som også kan påvirke inntektene"
+D,335,Radene kan ikke sammenlignes helt: husholdning mot innbygger,Svar 1330 s. 3; svar 2558,gul,ufullstendig,"2021-figuren dekker 40 år (2020–2060), 2024-svaret 36 år"
+D,335,Nesten hele velstandsveksten ville gått til felles tjenester,Svar 2558; PM 2024 s. 143,gul,upresist,"Skatten dekker også pensjoner, forsvar og lavere inntekter. Gjelder husholdningenes inntektsvekst"
+D,337,"0,7 per innbygger, departementet nær 1,0",Svar 2558,grønn,,
+D,341,"Privat andel 17,0 til 13,8 prosent","SSB 10812, hentet på nytt",grønn,,"Alt utenom offentlig forvaltning. Bare husholdningene: 16,7 til 13,6"
+D,341,"Offentlig +74, husholdningenes forbruk +43 per innbygger","SSB 10812, 09189, 06913",grønn,,"Regnet på nytt: 74,3 og 43,3"
+D,341,Grunnen er at det offentlige har mer enn holdt tritt,"SSB 10812, 09189, 06913",gul,avhenger av metodevalg,"Med prisveksten på offentlig konsum er økningen 31 prosent, altså under 43. Riktig sammenligning for andelen er egenbetalingene, +37"
+D,342,"884 500 forsikrede, +5 prosent",Finans Norge 2026,grønn,,
+D,342,Nesten 16 prosent av befolkningen,SSB 06913,grønn,,"15,7 prosent"
+D,342,"Under 0,5 prosent av kostnadene i 2021",NOU 2023: 8 PDF-side 26,grønn,,
+D,343,Nesten 80 prosent kollektivt,Finans Norge 2026,grønn,,
+D,343,Handler mer om hvor du jobber enn hva du tjener,ingen,gul,vurdering skrevet som fakta,Kilden sier ingenting om inntekt
+D,344,180 000 og 75 000,PM 2024 s. 14,grønn,,
+D,344,SSB-forskere: private tilbud vil mest sannsynlig vokse,SSB 2023/3 PDF-side 83,grønn,,Gjelder hvis det offentlige reduserer tilbudet vesentlig mot videreført politikk
+D,346,Meldingen spør ikke hvem som skal betale,PM 2024 s. 18 og 124,gul,ikke trygg som den står,Meldingen setter lavere utgifter opp mot høyere inntekter. Den drøfter ikke offentlig mot privat betaling
+D,350,"Regjeringens egen setning, august 2024",PM 2024 s. 133,grønn,,
+D,352,"Sier hvor stor forutsetningen er, men ikke der pengene regnes ut","PM 2024 s. 141, 144 og 155",rød,motsagt av kilden og av linje 283,"Finanskapittelet har 0,1 mot 0,6 og 13,8 i brødtekst og egen boks. Bare ordene markert brudd mangler der"
+D,356,"Hullet 6,2, men 13,8 (s. 155)",PM 2024 s. 143 og 155,gul,feil side,"6,2 står ikke på s. 155"
+D,357,Setningen står i kapittelet om ulikhet,PM 2024 s. 133,grønn,,
+D,358,Rundt 43 prosent uten økt skatt,Svar 2558,grønn,,"Samme tall i Innst. 180 S PDF-side 34. Forbehold, se linje 334"
+D,359,"Ap var med i 2021, ikke i 2025",Innst. 388 S PDF-side 54; Innst. 180 S PDF-side 28,grønn,,
+D,361,Sitatet fra Hansen 2005,Debatt 17.3.2005 PDF-side 16,grønn,,"Utelatt: «for å sørge for helt sentrale velferdstjenester som skole, helsevesen og omsorgstjenester». Meningen er den samme"
+D,361,Hansen i salen i 2021,Debatt 10.5.2021 PDF-side 42 og 47,grønn,uten henvisning,Talte en time etter åpningsreplikken
+D,365,Gjelder alle offentlige tjenester,PM 2024 s. 155 note 1,gul,"upresist, uten henvisning",Kun sivile tjenester
+D,366,"Veksten bremser, standarden faller ikke",PM 2024 s. 141,grønn,uten henvisning,
+D,368,Solberg brukte samme tall i 2021,PM 2021 s. 194,grønn,,
+D,369,"2021 skrev et markert brudd, om null vekst",PM 2021 s. 190,grønn,,Ordrett
+D,371,2017: Nå brytes trendene,PM 2017 s. 6,grønn,,
+D,371,Fondet ble langt større enn 2017-meldingen ventet (også linje 360 og 378),data/pm_fondsavvik.csv,ikke åpnet,mangler henvisning,Forfatterens tall er 280 mot 479 prosent av fastlands-BNP. Ikke kontrollert mot kilden her
+D,375,Russland 2004,PM 2004 s. 19,grønn,,"Sitatet beskriver målet for regjeringens politikk, ikke landet"
+D,375,Russland 2009 først på listen,PM 2009 s. 37,grønn,,
+D,375,"2017 sanksjoner, ikke Krim eller Ukraina",PM 2017 s. 25 og søk,grønn,,
+D,375,2021 Ukraina ikke nevnt,"PM 2021, søk",grønn,,
+D,375,2024 brutale angrepskrig,PM 2024 s. 11,grønn,,
+D,375,Før 2024 bare i figur 2013,PM 2013 s. 99 og søk i alle,grønn,,
+D,375,27 ganger i 2024,"PM 2024, egen telling",grønn,,"21 Ukraina, 1 Ukrainere, 5 ukrainske"
+D,376,Først i 2024 skriver meldingen hva nedrustningen ga,PM 2017 s. 43,rød,motsagt av kilden,«midler som kunne anvendes til andre formål som økte velferden … en fredsdividende»
+D,376,Sitat andre områder med større behov,PM 2024 s. 11,grønn,,
+D,376,2009: lavere forsvarsutgifter forklart med effektiv drift,PM 2009 s. 78,gul,strekker kilden,"Kilden gjelder kollektive goder samlet, med IKT i offentlig administrasjon som eksempel"
+D,377,"Barnetall 1,85 / 1,9 / 1,74 / 1,7 / 1,4",PM 2009 s. 66; PM 2013 s. 48; PM 2021 s. 188; PM 2024 s. 8,grønn,,"1,4 er tallet for 2023"
+D,378,"Hullet 8 / 3¼ / 6 / 5,3 / 5,6 / 6,2",PM 2004 s. 10; PM 2009 s. 136; PM 2013 s. 133; PM 2017 s. 219; PM 2021 s. 192; PM 2024 s. 143,grønn,,
+D,378,Fallet i 2009 skyldes mest pensjonsreformen,PM 2009 s. 137,grønn,,"Kilden sammenligner med NB 2007 (7¼), ikke PM 2004"
+D,378,Se funn 33 i hovednotatet,hovednotatet,ikke åpnet,,Ikke i mappen
+D,379,"2004: epidemier, terrorangrep og krig",PM 2004 s. 81,grønn,,
+D,385,Hansen spør i 2005,Debatt 17.3.2005 PDF-side 16,grønn,,
+D,385,Sanner tar ordet like etter,Debatt 17.3.2005 PDF-side 17,grønn,,
+D,385,"Begge i salen i 2021, Sanner finansminister","Debatt 10.5.2021 PDF-side 34, 42 og 47",grønn,uten henvisning,
+D,386,"9. januar 2009, godkjent i statsråd",PM 2009 s. 7,grønn,uten henvisning,
+D,386,Traff best på oljepengebruken,data/resultat_perspektivmeldinger.csv,gul,mangler henvisning,"Stemmer med forfatterens egne tall (9,5 mot 11,6), ikke kontrollert mot kilden her"
+D,387,"2010 ligger bak oss, 2026 nærmer seg slutten",NB 2011 s. 10; NB 2027 s. 44,grønn,uten henvisning,

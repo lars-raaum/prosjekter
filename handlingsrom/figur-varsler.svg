@@ -6,7 +6,7 @@
 <circle cx="38" cy="124" r="7" fill="#f47230"/>
 <text x="52.0" y="130.0" font-size="16" fill="#666666" text-anchor="start" font-weight="400">Lite eller mindre rom framover</text>
 <circle cx="318" cy="124" r="6" fill="#fff" stroke="#f47230" stroke-width="3"/>
-<text x="332.0" y="130.0" font-size="16" fill="#666666" text-anchor="start" font-weight="400">Mildere: veksten vil avta</text>
+<text x="332.0" y="130.0" font-size="16" fill="#666666" text-anchor="start" font-weight="400">Mildere: først etter hvert</text>
 <circle cx="548" cy="124" r="6" fill="#b9b9b9"/>
 <text x="562.0" y="130.0" font-size="16" fill="#666666" text-anchor="start" font-weight="400">Ikke noe slikt varsel for de nærmeste årene</text>
 <line x1="70" x2="800" y1="575.0" y2="575.0" stroke="#e8e8e8"/>
@@ -55,7 +55,7 @@
 <circle cx="659.6" cy="329.3" r="7" fill="#f47230" stroke="#fff" stroke-width="2"/>
 <circle cx="687.7" cy="317.9" r="7" fill="#f47230" stroke="#fff" stroke-width="2"/>
 <circle cx="715.8" cy="295.0" r="7" fill="#f47230" stroke="#fff" stroke-width="2"/>
-<circle cx="743.8" cy="243.6" r="6" fill="#b9b9b9" stroke="#fff" stroke-width="2"/>
+<circle cx="743.8" cy="243.6" r="6" fill="#fff" stroke="#f47230" stroke-width="3"/>
 <circle cx="771.9" cy="212.1" r="7" fill="#f47230" stroke="#fff" stroke-width="2"/>
 <circle cx="800.0" cy="215.0" r="7" fill="#f47230" stroke="#fff" stroke-width="2"/>
 <line x1="154.2" x2="154.2" y1="423" y2="486.9" stroke="#b9b9b9"/>
