@@ -5,7 +5,7 @@
 ## Slik er dette laget
 
 - **Lars** valgte spørsmålet, kildene og perioden (fra 2001, og deretter 2020–2027), og ba om å få med perspektivmeldingene fra 2013 og 2017, om å dele opp fondsavviket, om å bruke faktisk prisvekst og om å gå dypere i hvorfor perspektivmeldingene bommet. At bommene er et demokratisk problem, er Lars' poeng. **KI (Claude)** hentet dokumentene, fant og leste tallavsnittene, kontrollerte sidehenvisningene maskinelt, foreslo metoden og regnet.
-- **Lest:** avsnittene og tabellene om handlingsrom i hver årgang, ikke hele dokumentene (lesestatus 2). Ingen ekspertlesere er kjørt. Uavhengig faktasjekk er kjørt på [historie-ramateriale.md](historie-ramateriale.md), ikke på dette notatet. Feilene den fant, er rettet også her ([data/faktasjekk.csv](data/faktasjekk.csv)).
+- **Lest:** avsnittene og tabellene om handlingsrom i hver årgang, ikke hele dokumentene (lesestatus 2). Ingen ekspertlesere er kjørt. Uavhengig faktasjekk er kjørt på [historie-ramateriale.md](historie-ramateriale.md), ikke på dette notatet. Svar på Lars’ skrivenotater står i [svar-notater.md](svar-notater.md). Feilene den fant, er rettet også her ([data/faktasjekk.csv](data/faktasjekk.csv)).
 - **Ikke dekket:** perspektivmeldingenes anslag etter 2030 og partienes programmer. Banene i perspektivmeldingene er lest av fra figurene, ikke oppgitt som tall. Fra stortingsdebatten er bare innleggene om handlingsrom lest. Av de 782 svarene på budsjettspørsmål som nevner handlingsrom, er de 63 om finanspolitikken lest i fulltekst; 360 om andre temaer er bare sortert maskinelt. Tall for 2026 og 2027 er departementets anslag, ikke regnskap.
 
 ## Kort svar

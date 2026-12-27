@@ -2,6 +2,8 @@
 
 **Foreløpig.** Dette er fakta og sitater til Lars’ tredelte historie, ikke en ferdig tekst. Lars har valgt delene og åpningen, bestemt at helse avslutter del 3 og at «et markert brudd» er sluttpoenget, og skriver.
 
+Svar på Lars’ notater, blant annet om følsomhet, langtidsprogrammene, 2,7 prosent og bruddet siden 2004, står i [svar-notater.md](svar-notater.md).
+
 ## Slik er dette laget
 
 - **Lars** kom med ideen: hva meldingene trodde, hvordan det ble, og hvilke prioriteringer som sluttet å være politiske valg. Lars spurte også hvor ofte departementet har varslet at oljepengene ikke lenger ville øke. **KI (Claude)** søkte i dokumentene, sorterte varslene og skrev råmaterialet.

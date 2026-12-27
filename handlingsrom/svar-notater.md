@@ -1,0 +1,144 @@
+# Svar på Lars’ rånotater
+
+**Slik er dette laget.** Lars skrev notatene. KI har sjekket påstandene, regnet på følsomheten og foreslått formuleringer. Svarene er ikke faktasjekket uavhengig. Alle sitater er kontrollert maskinelt mot kildesiden. Bygger på [historie-ramateriale.md](historie-ramateriale.md).
+
+## 1. Hvor følsomt er rommet, og hva forklarer bommene?
+
+**Kort svar:** Svært følsomt for fondets verdi, lite følsomt for ett års oljepris. NB 2027 sier at det mangler 8 mrd. i året ([Finansdepartementet 2026, NB 2027, s. 33](https://kudos.dfo.no/dokument/a2ec6469-27ca-4e9a-8be3-66620699936c/filer/a2ec646a-70ed-4fb2-a464-766929a981b2.pdf#page=33)). Et fond som er 10 prosent større eller mindre, flytter det med rundt 20 mrd. i året.
+
+| Endring | Virkning på årlig oljepengebruk i 2030 | Virkning på rommet, per år 2028–2030 |
+|---|---|---|
+| Fondet 10 % større eller mindre | ±60 mrd. | ±20 mrd. |
+| Kronen gjør fondet 10 % større eller mindre i kroner | ±60 mrd. | ±20 mrd. |
+| Avkastningen 1 prosentpoeng høyere eller lavere i tre år | ±18 mrd. | ±6 mrd. |
+| Oljeprisen 100 kroner høyere eller lavere i ett år, og gassen med | ±3 mrd. | ±1 mrd. |
+| Uttaket 3 i stedet for 2,7 prosent | +67 mrd. | +22 mrd. |
+
+*Vår beregning,* med et fond på 22 400 mrd. ([Finansdepartementet 2026, NB 2027, s. 8](https://kudos.dfo.no/dokument/a2ec6469-27ca-4e9a-8be3-66620699936c/filer/a2ec646a-70ed-4fb2-a464-766929a981b2.pdf#page=8)) og 2,7 prosent uttak. Oljeprisen er regnet lineært fra departementets tall: 10 kroner i ett år gir staten 11,8 mrd. ([Finansdepartementet 2026, NB 2027, s. 49](https://kudos.dfo.no/dokument/a2ec6469-27ca-4e9a-8be3-66620699936c/filer/a2ec646a-70ed-4fb2-a464-766929a981b2.pdf#page=49)). Pengene går inn i fondet, og bare 2,7 prosent av dem brukes hvert år.
+
+- **Hvor vanlig er 10 prosent?** I to av tre år kan fondet svinge med opp mot 10 prosent ([Finansdepartementet 2021, PM 2021, s. 181](https://www.regjeringen.no/contentassets/91bdfca9231d45408e8107a703fee790/no/pdfs/stm202020210014000dddpdfs.pdf#page=181)). Det er altså et vanlig år, ikke en krise.
+- **Hele hullet i 2030** er 24 mrd., 8 mrd. ganger tre år ([Finansdepartementet 2026, NB 2027, s. 46](https://kudos.dfo.no/dokument/a2ec6469-27ca-4e9a-8be3-66620699936c/filer/a2ec646a-70ed-4fb2-a464-766929a981b2.pdf#page=46)). Det er borte hvis fondet blir rundt 900 mrd., eller 4 prosent, større (vår beregning).
+- **Pass på kronen:** Svakere krone gjør fondet større i kroner, men ikke Norge rikere ute ([Finansdepartementet 2021, PM 2021, s. 181](https://www.regjeringen.no/contentassets/91bdfca9231d45408e8107a703fee790/no/pdfs/stm202020210014000dddpdfs.pdf#page=181)).
+- **På lang sikt slår forutsetningen om velferd sterkere enn børsen.** Et 30 prosent mindre fond øker hullet i 2060 med 2,7 prosentenheter ([Finansdepartementet 2024, PM 2024, s. 145](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=145)). Samme standardvekst som før øker det med 7,6, fra 6,2 ([Finansdepartementet 2024, PM 2024, s. 143](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=143)) til 13,8 ([Finansdepartementet 2024, PM 2024, s. 155](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=155)). Det er nesten tre ganger så mye.
+
+**Hva forklarte bommene?** Andel av det som trakk fondet opp, målt mot fastlandsøkonomien i 2025:
+
+| Melding | Olje og gass | Børs og renter | Svakere krone | Lavere uttak enn ventet | For lavt startpunkt |
+|---|---|---|---|---|---|
+| 2004 | **53 %** | 18 % | 15 % | 12 % | 1 % |
+| 2009 | 13 % | **47 %** | 18 % | 17 % | 5 % |
+| 2013 | 18 % | **30 %** | 27 % | 14 % | 3 % |
+| 2017 | **44 %** | 37 % | 14 % | 2 % | 3 % |
+| 2021 | **41 %** | 5 % | 13 % | 5 % | 35 % |
+
+*Vår beregning* fra [data/pm_fondsavvik.csv](data/pm_fondsavvik.csv). I 2013 kom resten, 8 prosent, av at økonomien vokste mindre enn ventet. I de andre meldingene trakk økonomien andelen ned.
+
+**Svaret i én setning:** Olje og gass betydde mest i 2004, 2017 og 2021, børsen mest i 2009 og 2013. Ingen enkelt faktor forklarer alle fem.
+
+## 2. «Events, dear boy»: Kunne de visst det?
+
+*Vår vurdering:* Hendelsene kunne ingen spå. Retningen burde de ha lagt merke til.
+
+- **Uforutsigbart:** Olje- og gassinntektene, løftet av gassprisene etter invasjonen, er 41 prosent av det som trakk fondet over 2021-anslaget. Pandemien og krigen drev også utgiftene.
+- **Forutsigbart:** 2021-meldingen la til grunn 10 400 mrd., selv om siste observasjon tilsa vel 11 000 ([Finansdepartementet 2021, PM 2021, s. 180](https://www.regjeringen.no/contentassets/91bdfca9231d45408e8107a703fee790/no/pdfs/stm202020210014000dddpdfs.pdf#page=180)). Det var et valg, tatt av forsiktighet. Det forklarer rundt en tredel av startfeilen (vår beregning).
+- **Mønsteret:** Alle fem meldingene fra 2004 til 2021 bommet samme vei. **Forbehold:** Det er ikke fem uavhengige forsøk, for periodene overlapper og måles mot samme sluttår.
+- **Det som kan kritiseres:** ikke at de bommet, men at ett usikkert tall ble stående som ramme uten en plan for hva som skulle skje hvis det ble mer.
+
+*Trygg formulering:* «Ingen kunne ha spådd krigen. Men fem bom på rad, samme vei, er ikke bare uflaks.»
+
+## 3. Skarpere åpning
+
+«Rekord» stemmer bare med presisering:
+
+- **Oljepengebruken: ja.** 12,7 prosent av økonomien i 2026 ([Finansdepartementet 2026, NB 2027, s. 40](https://kudos.dfo.no/dokument/a2ec6469-27ca-4e9a-8be3-66620699936c/filer/a2ec646a-70ed-4fb2-a464-766929a981b2.pdf#page=40)), det høyeste som er målt etter 2001. Under pandemien i 2020 var den 10,6 ([data/utfall.csv](data/utfall.csv)).
+- **Handlingsrommet: ja, med Ukraina.** 52 mrd. i året for 2023–2026 er høyere enn i noen treårsperiode siden 2001. **Uten Ukraina: nei.** Da er det 32, mot 43 i 2013–2016 (vår beregning, 2023-kroner).
+
+Forslag:
+
+1. «Rommet var null. Fem år senere brukte Norge mer oljepenger enn i noe år siden handlingsregelen kom, også mer enn under pandemien.»
+2. «Mai 2021: Det er ikke mer å dele ut. 2026: Norge bruker mer oljepenger enn under pandemien.»
+
+**Pass på:** Null gjelder etter at aldringen er betalt. Meldingens eget tall var 4 mrd. ([Finansdepartementet 2021, PM 2021, s. 185](https://www.regjeringen.no/contentassets/91bdfca9231d45408e8107a703fee790/no/pdfs/stm202020210014000dddpdfs.pdf#page=185)). For «hvert budsjett siden 2017 – ferdig»: Varselet har stått elleve år på rad, mens pengebruken gikk fra 7,4 til 12,6 prosent av økonomien ([data/varsler.csv](data/varsler.csv), [data/utfall.csv](data/utfall.csv)).
+
+## 4. Har meldingen fortjent plassen? Fra program til ramme
+
+**Det beste nye funnet:** Teknologirådet stilte ditt spørsmål i 2014. Rapporten heter «Perspektivmeldingen – en enighetsmaskin?».
+
+- **Konklusjonen:** Meldingen er «en lukket og disiplinerende enighetsmaskin» ([Teknologirådet 2014, PDF-side 36](https://media.wpd.digital/teknologiradet/uploads/2018/05/Perspektivmeldingen-en-enighetsmaskin-WEB.pdf#page=36)). Den skaper enighet om hvilket politisk handlingsrom som finnes ([Teknologirådet 2014, PDF-side 36](https://media.wpd.digital/teknologiradet/uploads/2018/05/Perspektivmeldingen-en-enighetsmaskin-WEB.pdf#page=36)).
+- **Tidspunktet:** De tre første kom 7–10 måneder før valget, i forkant av at partiprogrammene ble vedtatt. Rapporten skriver at det bidrar til at politikere «bindes til masten» ([Teknologirådet 2014, PDF-side 33](https://media.wpd.digital/teknologiradet/uploads/2018/05/Perspektivmeldingen-en-enighetsmaskin-WEB.pdf#page=33)).
+- **Scenen, november 2004:** Finansminister Per-Kristian Foss advarer mot reformer som ikke øker arbeidsinnsatsen, og kaller det en «adresseløs masseforsendelse til alle partiers programkomiteer» (Alstadheim i Dagens Næringsliv, gjengitt i [Teknologirådet 2014, PDF-side 13](https://media.wpd.digital/teknologiradet/uploads/2018/05/Perspektivmeldingen-en-enighetsmaskin-WEB.pdf#page=13)). Vi har ikke åpnet avisartikkelen.
+
+**Det siste langtidsprogrammet var åpent politisk.** Det kom fra Stoltenbergs første regjering i mars 2001:
+
+- Det definerer hva «en sosialdemokratisk politikk» er ([Finansdepartementet 2001, Langtidsprogrammet 2002–2005, PDF-side 7](https://www.regjeringen.no/contentassets/d79f6790c6674f6ab63a515afe78dffa/no/pdfa/stm200020010030000dddpdfa.pdf#page=7)).
+- Det varsler sykehusreformen ([Finansdepartementet 2001, Langtidsprogrammet 2002–2005, PDF-side 57](https://www.regjeringen.no/contentassets/d79f6790c6674f6ab63a515afe78dffa/no/pdfa/stm200020010030000dddpdfa.pdf#page=57)) og lovfestet plikt for kommunene til å tilby barnehageplass ([Finansdepartementet 2001, Langtidsprogrammet 2002–2005, PDF-side 45](https://www.regjeringen.no/contentassets/d79f6790c6674f6ab63a515afe78dffa/no/pdfa/stm200020010030000dddpdfa.pdf#page=45)).
+- Vendingen «regjeringen vil» står 524 ganger i 2001 og 4 ganger i 2004 (vår telling). Programmet var tre ganger så langt, så forskjellen er rundt 40 ganger per ord.
+- 2004-meldingen sier det rett ut: Den skal analysere handlingsrommet og «inneholder ikke konkrete forslag til politikk» ([Finansdepartementet 2004, PM 2004, s. 7](https://kudos.dfo.no/dokument/d88fd190-8dc6-4b09-adec-261621df4d4a/filer/5f51a661-8984-468f-8272-726fca93bf27.pdf#page=7)).
+
+**Hvorfor ble det endret?** Vi fant ingen begrunnelse. Budsjettet for 2004 sier bare at en analyse av handlingsrommet «vil erstatte det tradisjonelle langtidsprogrammet» ([Finansdepartementet 2003, NB 2004, s. 71](https://kudos.dfo.no/dokument/b4599021-ca1f-4da8-be2b-6c62a8a8aad4/filer/e7df2e51-8337-4ad8-a77b-fd42d14023b5.pdf#page=71)). *Vår vurdering:* Du kan skrive at meldingen virker disiplinerende. Du kan ikke skrive at det var hensikten. Einar Lies historie om Finansdepartementet, som Teknologirådet viser til, er stedet å lete.
+
+**Opposisjonen så det med en gang.** I 2005 skrev Frp, Sp og Kystpartiet at datidens politikere hadde en helt annen vilje til å satse, og at «vår rikdom har kanskje blitt vårt største problem» ([Finanskomiteen 2005, Innst. S. nr. 139](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2004-2005/inns-200405-139/3/)). SV og Kystpartiet skrev at meldingen ville vise at rommet for styring er «nærmest ikke-eksisterende» ([Finanskomiteen 2005, Innst. S. nr. 139, PDF-side 8](https://www.stortinget.no/globalassets/pdf/innstillinger/stortinget/2004-2005/inns-200405-139.pdf#page=8)).
+
+## 5. «Bommene har fratatt politikken muligheten til å styre»
+
+*Vår vurdering:* Retningen holder, men «fratatt» er for sterkt.
+
+- **For:** Transportplanen og Helsepersonellkommisjonen bygde på 2021-tallet. Det er de to beste bevisene.
+- **Mot:** Pengene ble brukt. 2021-meldingen skriver selv at økte oljepenger gikk til kunnskap, infrastruktur og skattelettelser ([Finansdepartementet 2021, PM 2021, s. 34](https://www.regjeringen.no/contentassets/91bdfca9231d45408e8107a703fee790/no/pdfs/stm202020210014000dddpdfs.pdf#page=34)). Partiene var også bundet av handlingsregelen, ikke bare av meldingen.
+- **«Langt mer enn nødvendig»** er en vurdering, ikke et funn. Merk den som din.
+
+*Forslag:* «Høyresiden fikk skattekutt og venstresiden fikk velferd, litt om gangen. Ingen fikk lagt en plan for pengene, for det sto jo at de ikke kom.» **Pass på:** Forsvaret og Ukraina-støtten er unntakene.
+
+## 6. Er 2,7 prosent godt begrunnet?
+
+**Kort svar:** 3 prosent er forsvarlig, men forsiktig. Bufferen på 0,3 er mer usikker enn den ser ut.
+
+| Mål på realavkastning | Prosent i året |
+|---|---|
+| Fondet, siste 20 år | 4,8 ([Finansdepartementet 2026, NB 2027, s. 80](https://kudos.dfo.no/dokument/a2ec6469-27ca-4e9a-8be3-66620699936c/filer/a2ec646a-70ed-4fb2-a464-766929a981b2.pdf#page=80)) |
+| Fondet, siste 10 år | 6,2 ([Finansdepartementet 2026, NB 2027, s. 80](https://kudos.dfo.no/dokument/a2ec6469-27ca-4e9a-8be3-66620699936c/filer/a2ec646a-70ed-4fb2-a464-766929a981b2.pdf#page=80)) |
+| Tilsvarende portefølje siden 1899 | 5,3 ([Sverdrup-utvalget 2022, NOU 2022: 12, PDF-side 55](https://www.regjeringen.no/contentassets/64bb4d38fdfb4d3c99e7a35b234f2fa2/no/pdfs/nou202220220012000dddpdfs.pdf#page=55)) |
+| Sverdrup-utvalgets modell, 2022 | rundt 3 ([Sverdrup-utvalget 2022, NOU 2022: 12, PDF-side 155](https://www.regjeringen.no/contentassets/64bb4d38fdfb4d3c99e7a35b234f2fa2/no/pdfs/nou202220220012000dddpdfs.pdf#page=155)) |
+
+- **Hvorfor lavere enn historien?** Rentene hadde falt da tallet ble satt ned i 2017 ([Sverdrup-utvalget 2022, NOU 2022: 12, PDF-side 246](https://www.regjeringen.no/contentassets/64bb4d38fdfb4d3c99e7a35b234f2fa2/no/pdfs/nou202220220012000dddpdfs.pdf#page=246)). Modellen har over tid variert mellom rundt 2 og 6 prosent ([Sverdrup-utvalget 2022, NOU 2022: 12, PDF-side 155](https://www.regjeringen.no/contentassets/64bb4d38fdfb4d3c99e7a35b234f2fa2/no/pdfs/nou202220220012000dddpdfs.pdf#page=155)).
+- **Bufferen kommer fra en modell.** Forfatterne skriver at den ikke er «en naturlig konstant» ([Finansdepartementet 2025, arbeidsnotat 2025/2, PDF-side 18](https://www.regjeringen.no/contentassets/4555aa40fc5247de9473e99a5452fdfd/arbeidsnotat_2025_2.pdf#page=18)). Avhengig av forutsetningene viser figuren deres alt fra 0,1 til 0,5 (avlest av oss, [Finansdepartementet 2025, arbeidsnotat 2025/2, PDF-side 20](https://www.regjeringen.no/contentassets/4555aa40fc5247de9473e99a5452fdfd/arbeidsnotat_2025_2.pdf#page=20)). Med dagens større fond er den fortsatt rundt 0,3.
+- **Hver tidel er 22 mrd. i året** (vår beregning).
+
+*Vår vurdering:* Ikke skriv at tallet er tatt ut av luften. Skriv at det er et valg om hvor mye risiko vi tar, og at det står som en regnestørrelse.
+
+## 7. Standarden: «Begynte dette i 2021?»
+
+**Nei. Dette må rettes i notatene.** Bruddet har ligget der siden den første meldingen:
+
+| Melding | Vekst i bemanning og ressurser per bruker |
+|---|---|
+| 2004 | Null standardvekst, «et brudd med den historiske trenden» ([Finansdepartementet 2004, PM 2004, s. 70](https://kudos.dfo.no/dokument/d88fd190-8dc6-4b09-adec-261621df4d4a/filer/5f51a661-8984-468f-8272-726fca93bf27.pdf#page=70)) |
+| 2009 og 2013 | Null: Dagens dekning og ressursbruk videreføres ([Finansdepartementet 2009, PM 2009, s. 136](https://kudos.dfo.no/dokument/b65af91c-350a-4130-8fe0-d7b2520b92ca/filer/2616bfa2-8deb-4818-82f6-98e7cd6d2407.pdf#page=136)) ([Finansdepartementet 2013, PM 2013, s. 131](https://kudos.dfo.no/dokument/000e08e4-1c2d-42ec-9b3e-cb0121f0bd09/filer/b975a838-7a8c-4997-9843-88f7bdca908d.pdf#page=131)) |
+| 2017 | Vekst i sykehusene, 0,5 prosent per innbygger i året ([Finansdepartementet 2017, PM 2017, s. 219](https://kudos.dfo.no/dokument/134b2895-febc-464f-9e43-9f84d6328393/filer/cae115e8-a67c-4e97-8a92-c686330f83ce.pdf#page=219)). PM 2021 skriver at bruddet i 2017 «ikke skulle bli for markert» ([Finansdepartementet 2021, PM 2021, s. 193](https://www.regjeringen.no/contentassets/91bdfca9231d45408e8107a703fee790/no/pdfs/stm202020210014000dddpdfs.pdf#page=193)) |
+| 2021 | 0,1 prosent i året, «svært beskjedent» ([Finansdepartementet 2021, PM 2021, s. 194](https://www.regjeringen.no/contentassets/91bdfca9231d45408e8107a703fee790/no/pdfs/stm202020210014000dddpdfs.pdf#page=194)) |
+| 2024 | 0,1 prosent igjen. Skriver at også dette er «et markert brudd» ([Finansdepartementet 2024, PM 2024, s. 133](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=133)) |
+
+*Vår vurdering:* Det gjør slutten bedre. I tjue år har meldingene regnet med at bemanningen per bruker nesten slutter å vokse. Den vokste likevel, med 0,4–0,6 prosent i året på 2010-tallet ([Finansdepartementet 2024, PM 2024, s. 173](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=173)) ([Finansdepartementet 2024, PM 2024, s. 155](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=155)).
+
+*Trygg formulering:* «Alle seks meldingene har regnet med et brudd. Bruddet har ikke kommet.»
+
+**Pass på:** Ikke skriv at velferden «slutter å bli bedre». Meldingen lar all produktivitetsvekst i det offentlige gå til bedre tjenester ([Finansdepartementet 2024, PM 2024, s. 173](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=173)). Det er bemanningen som nesten står stille.
+
+## 8. Privat vekst mot 2060
+
+| | Før | Ventet til 2060 |
+|---|---|---|
+| Hele landets realinntekt per innbygger | 2,1 % i året, 1971–2019 | 0,1 % ([Finansdepartementet 2024, PM 2024, s. 100](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=100)) |
+| BNP per innbygger | 2,2 % i året, 1971–2019 | 0,5 % ([Finansdepartementet 2024, PM 2024, s. 100](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=100)) |
+| Husholdningenes realinntekt per innbygger | 1,8 % i året, 2003–2025 (vår beregning fra [SSB 2026, tabell 10799](https://www.ssb.no/statbank/table/10799)) | Nær 1,0 % uten økt skatt ([Finansministeren 2024, svar på spørsmål 2558](https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qnid=95647)) |
+
+«Treigere enn hele etterkrigstiden» kan vi ikke belegge, for meldingens tall starter i 1970. **Skriv «treigere enn snittet siden 1970».** Fra 2008 til 2019 var veksten i landets realinntekt enda svakere, minus 0,5 prosent i året.
+
+## 9. Korte rettelser
+
+- **«Fra 3 til 4»** skal være fra 4 til 3, så til 2,7.
+- **Skatt:** Riktig at hullet sist ble regnet om til skatt i 2021. Som *svar* falt skatt ut etter 2017.
+- **Strømstøtten** er vedtatt ut 2029. Det som bare er forutsatt, er beløpet, og at den fortsetter i 2030 ([Finansdepartementet 2026, Prop. 1 S Statsbudsjettet 2027, s. 71](https://www.regjeringen.no/contentassets/a3f3b731f8fe42408c1eedb031003a98/no/pdfs/prp202620270001guldddpdfs.pdf#page=71)).
+- **Ukraina:** 85 mrd. hvert år ut 2030 er mer enn programrammen gir plass til. Den gir 15–20 mrd. i året etter 2027 ([Finansdepartementet 2026, Prop. 1 S Statsbudsjettet 2027, s. 165](https://www.regjeringen.no/contentassets/a3f3b731f8fe42408c1eedb031003a98/no/pdfs/prp202620270001guldddpdfs.pdf#page=165)). Riktig at støtten dekkes innenfor de 2,7.
+- **«Den er øremerket»:** Overføringen fra fondet er formelt ikke øremerket. *Forslag:* «Innfasingen er ikke over. Den er bare delt ut på forhånd.»
+- **Tallet 13,8:** Meldingen knytter det til to ulike perioder, 2010–2020 ([Finansdepartementet 2024, PM 2024, s. 155](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=155)) og 1993–2020 ([Finansdepartementet 2024, PM 2024, s. 144](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=144)). Skriv «samme vekst som før».
