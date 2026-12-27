@@ -50,15 +50,12 @@
 
 «Rekord» stemmer bare med presisering:
 
-- **Oljepengebruken: ja.** 12,7 prosent av økonomien i 2026 ([Finansdepartementet 2026, NB 2027, s. 40](https://kudos.dfo.no/dokument/a2ec6469-27ca-4e9a-8be3-66620699936c/filer/a2ec646a-70ed-4fb2-a464-766929a981b2.pdf#page=40)), det høyeste som er målt etter 2001. Under pandemien i 2020 var den 10,6 ([data/utfall.csv](data/utfall.csv)).
+- **Oljepengebruken: ja, og «noen gang» holder.** 12,7 prosent av økonomien i 2026 ([Finansdepartementet 2026, NB 2027, s. 40](https://kudos.dfo.no/dokument/a2ec6469-27ca-4e9a-8be3-66620699936c/filer/a2ec646a-70ed-4fb2-a464-766929a981b2.pdf#page=40)). Det nærmeste er pandemiåret 2020 med 10,6 ([data/utfall.csv](data/utfall.csv)). Før handlingsregelen var toppen i overkant av 7 prosent, tidlig på 1990-tallet ([Finansdepartementet 2004, PM 2004, s. 120](https://kudos.dfo.no/dokument/d88fd190-8dc6-4b09-adec-261621df4d4a/filer/5f51a661-8984-468f-8272-726fca93bf27.pdf#page=120)). På 1970- og 1980-tallet lå underskuddet uten oljeinntekter på det høyeste rundt 6–6,5 prosent (avlest av oss i figur, [Finansdepartementet 2004, PM 2004, s. 64](https://kudos.dfo.no/dokument/d88fd190-8dc6-4b09-adec-261621df4d4a/filer/5f51a661-8984-468f-8272-726fca93bf27.pdf#page=64)).
 - **Handlingsrommet: ja, med Ukraina.** 52 mrd. i året for 2023–2026 er høyere enn i noen treårsperiode siden 2001. **Uten Ukraina: nei.** Da er det 32, mot 43 i 2013–2016 (vår beregning, 2023-kroner).
 
-Forslag:
+**Lars’ valg:** «Rommet var null. Fem år senere brukte Norge mer oljepenger enn noen gang.» Tillegget «mer enn under pandemien» kan stå, men trengs ikke.
 
-1. «Rommet var null. Fem år senere brukte Norge mer oljepenger enn i noe år siden handlingsregelen kom, også mer enn under pandemien.»
-2. «Mai 2021: Det er ikke mer å dele ut. 2026: Norge bruker mer oljepenger enn under pandemien.»
-
-**Pass på:** Null gjelder etter at aldringen er betalt. Meldingens eget tall var 4 mrd. ([Finansdepartementet 2021, PM 2021, s. 185](https://www.regjeringen.no/contentassets/91bdfca9231d45408e8107a703fee790/no/pdfs/stm202020210014000dddpdfs.pdf#page=185)). For «hvert budsjett siden 2017 – ferdig»: Varselet har stått elleve år på rad, mens pengebruken gikk fra 7,4 til 12,6 prosent av økonomien ([data/varsler.csv](data/varsler.csv), [data/utfall.csv](data/utfall.csv)).
+**Pass på:** 2026-tallet er et anslag, for året er ikke gjort opp. Null gjelder etter at aldringen er betalt. Meldingens eget tall var 4 mrd. ([Finansdepartementet 2021, PM 2021, s. 185](https://www.regjeringen.no/contentassets/91bdfca9231d45408e8107a703fee790/no/pdfs/stm202020210014000dddpdfs.pdf#page=185)). For «hvert budsjett siden 2017 – ferdig»: Varselet har stått elleve år på rad, mens pengebruken gikk fra 7,4 til 12,6 prosent av økonomien ([data/varsler.csv](data/varsler.csv), [data/utfall.csv](data/utfall.csv)).
 
 ## 4. Har meldingen fortjent plassen? Fra program til ramme
 
@@ -106,9 +103,23 @@ Forslag:
 
 **Den skarpeste kritikken** kommer fra Olav Slettebø i SSB, som skriver på egne vegne ([Slettebø 2025, Samfunnsøkonomen nr. 5](https://www.samfunnsokonomen.no/nyheter/5200-milliarder-opp-i-royk/)). Kommentaren er ikke fagfellevurdert. Han mener bufferen bør avskaffes:
 
-- **Merforbruket den skal dekke, har ikke oppstått.** Uttaket var i snitt 3,5 prosent i 2001–2017, da regelen var 4, og 2,9 i 2018–2023, da den var 3. Vi får de samme tallene fra [data/utfall.csv](data/utfall.csv), og pandemien er med.
-- **Regnemåten gjør rommet mindre.** Bare 2,7 prosent regnes som inntekt, men fondet krymper som om 3 prosent ble brukt. Han regner at fondet dermed blir anslått 5 200 mrd. lavere i 2060. Perspektivmeldingen sier selv at bufferen settes til side «beregningsteknisk» ([Finansdepartementet 2024, PM 2024, s. 137](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=137)).
+- **Merforbruket den skal dekke, har ikke oppstått.** «Det har ikke vært noe merforbruk av fondsmidler over tid», skriver Slettebø. Uttaket var i snitt 3,5 prosent i 2001–2017, da regelen var 4, og 2,9 i 2018–2023, da den var 3. Vi får de samme tallene fra [data/utfall.csv](data/utfall.csv), og pandemien er med.
+- **Regnemåten gjør rommet mindre** (forklart under).
 - **Dagens generasjon får mindre,** og rikere generasjoner etter oss får mer.
+
+**Hvordan «forsvinner» milliardene?** Bare i framskrivingen, ikke i virkeligheten. Slik er det regnet, med dagens fond (vår beregning):
+
+| | Mrd. i året |
+|---|---|
+| Fondet tjener 3 prosent | 672 |
+| Trekkes ut av fondet i regnestykket: 3 prosent | 672 |
+| Teller som inntekt i budsjettet: 2,7 prosent | 605 |
+| **Satt av til kriser: 0,3 prosent** | **67** |
+
+De 67 milliardene er trukket fra fondet, men ikke med i budsjettinntektene. Regnestykket antar at de går til kriser. Fordi de er ute av fondet, gir de heller ingen avkastning senere. Slik vokser det til 5 200 mrd., eller 9 prosent av fondet, i 2060, ifølge Slettebø. Vi får også rundt 9 prosent.
+
+- **I 2024-meldingen står posten åpent.** Bufferen tar 11 mrd. i året i 2025–2029. Uten den ville rommet vært 35, ikke 24 ([Finansdepartementet 2024, PM 2024, s. 140](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=140)).
+- **Kommer krisene, stemmer regnestykket.** Kommer de ikke, eller blir de billigere, står pengene igjen i fondet. Da blir fondet større enn meldingen sa. *Vår vurdering:* Det ville vært en ny bom i samme retning, og denne gangen bygd inn i metoden.
 
 *Departementets svar:* Pengene forsvinner ikke, de antas brukt i kriser ([Finansdepartementet 2024, PM 2024, s. 137](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=137)). *Vår vurdering:* Slettebøs historiske tall er sterke, men fondet vokste kraftig i perioden, og det holdt prosenten nede. Tallene viser derfor ikke hva som skjer etter et varig fondsfall. Slettebø argumenterer i samme tekst for mer Ukraina-støtte.
 
