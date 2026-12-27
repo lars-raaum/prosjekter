@@ -129,3 +129,19 @@ for k, a, b in (('bruk', 'PM 2021', 'februar 2021'), ('oppdatert_normal_gasspris
     s += [t(x(2030) + 12, y(P[k][2030]) + 2, a, INK, z=16, w=600), t(x(2030) + 12, y(P[k][2030]) + 21, b, z=15)]
 s += [t(30, 592, '2027 er anslag. Kilde: Nasjonalbudsjettet 2023 (figur 3.23) og 2027, Finansdepartementet. Faktisk er vår beregning.', z=14), '</svg>']
 open('figur-pm2021.svg', 'w').write('\n'.join(s))
+
+# 8: varslene om at rommet blir mindre, mot faktisk oljepengebruk
+VA = {int(r['argang']): r['varsel'] for r in les('varsler')}
+H = 660; x = lambda a: 70 + (a - 2001) / 26 * 730; y = lambda v: 575 - v / 14 * 400
+s = topp(H, 'Varselet kom igjen og igjen, mens pengebruken steg', ['Oljepengebruk i budsjettåret, prosent av trend-BNP for Fastlands-Norge. Hvert punkt er', 'et budsjettår, farget etter hva nasjonalbudsjettet sa om rommet framover.'])
+s += [f'<circle cx="38" cy="124" r="7" fill="{OR}"/>', t(52, 130, 'Lite eller mindre rom framover'), f'<circle cx="318" cy="124" r="6" fill="#fff" stroke="{OR}" stroke-width="3"/>', t(332, 130, 'Mildere: veksten vil avta'), f'<circle cx="548" cy="124" r="6" fill="{GR}"/>', t(562, 130, 'Ikke noe slikt varsel for de nærmeste årene')]
+for v in range(0, 15, 2): s += [f'<line x1="70" x2="800" y1="{y(v)}" y2="{y(v)}" stroke="{GRID}"/>', t(60, y(v) + 5, v, a='end')]
+for a in range(2005, 2028, 5): s.append(t(x(a), 602, a, a='middle'))
+s.append(f'<polyline fill="none" stroke="{SEK}" stroke-width="2" points="' + ' '.join(f'{x(q[0]):.1f},{y(q[1]):.1f}' for q in A) + '"/>')
+for a, v, _ in A:
+    k = VA.get(a); s.append(f'<circle cx="{x(a):.1f}" cy="{y(v):.1f}" r="{7 if k == "klart" else 6}" fill="{OR if k == "klart" else "#fff" if k else GR}" stroke="{OR if k == "mildere" else "#fff"}" stroke-width="{3 if k == "mildere" else 2}"/>')
+D = {q[0]: q[1] for q in A}
+for a, dx, yy, l in ((2004, -30, 395, ('NB 2004: «ikke rom for noen', 'vesentlig økning»')), (2011, -110, 292, ('NB 2011: «Hoveddelen av inn-', 'fasingen … ligger bak oss»')), (2018, -140, 200, ('NB 2018: «langt mindre enn', 'vi er blitt vant til»'))):
+    s += [f'<line x1="{x(a):.1f}" x2="{x(a):.1f}" y1="{yy+28}" y2="{y(D[a])-11:.1f}" stroke="{GR}"/>'] + [t(x(a) + dx, yy + 20 * i, q, INK, z=16).replace('<text', '<text stroke="#fff" stroke-width="6" paint-order="stroke"') for i, q in enumerate(l)]
+s += [t(30, 642, 'Ukraina-støtten er med. 2026 og 2027 er anslag. Kilde: Nasjonalbudsjettene 2001–2027. Vår klassifisering (data/varsler.csv).', z=14), '</svg>']
+open('figur-varsler.svg', 'w').write('\n'.join(s))

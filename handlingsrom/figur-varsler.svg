@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 660" width="900" height="660" font-family="Inter, Arial, sans-serif">
+<rect width="900" height="660" fill="#fff"/>
+<text x="30" y="42" font-size="25" font-weight="600" fill="#191919">Varselet kom igjen og igjen, mens pengebruken steg</text>
+<text x="30" y="72" font-size="17" fill="#666666">Oljepengebruk i budsjettåret, prosent av trend-BNP for Fastlands-Norge. Hvert punkt er</text>
+<text x="30" y="96" font-size="17" fill="#666666">et budsjettår, farget etter hva nasjonalbudsjettet sa om rommet framover.</text>
+<circle cx="38" cy="124" r="7" fill="#f47230"/>
+<text x="52.0" y="130.0" font-size="16" fill="#666666" text-anchor="start" font-weight="400">Lite eller mindre rom framover</text>
+<circle cx="318" cy="124" r="6" fill="#fff" stroke="#f47230" stroke-width="3"/>
+<text x="332.0" y="130.0" font-size="16" fill="#666666" text-anchor="start" font-weight="400">Mildere: veksten vil avta</text>
+<circle cx="548" cy="124" r="6" fill="#b9b9b9"/>
+<text x="562.0" y="130.0" font-size="16" fill="#666666" text-anchor="start" font-weight="400">Ikke noe slikt varsel for de nærmeste årene</text>
+<line x1="70" x2="800" y1="575.0" y2="575.0" stroke="#e8e8e8"/>
+<text x="60.0" y="580.0" font-size="16" fill="#666666" text-anchor="end" font-weight="400">0</text>
+<line x1="70" x2="800" y1="517.8571428571429" y2="517.8571428571429" stroke="#e8e8e8"/>
+<text x="60.0" y="522.9" font-size="16" fill="#666666" text-anchor="end" font-weight="400">2</text>
+<line x1="70" x2="800" y1="460.7142857142857" y2="460.7142857142857" stroke="#e8e8e8"/>
+<text x="60.0" y="465.7" font-size="16" fill="#666666" text-anchor="end" font-weight="400">4</text>
+<line x1="70" x2="800" y1="403.57142857142856" y2="403.57142857142856" stroke="#e8e8e8"/>
+<text x="60.0" y="408.6" font-size="16" fill="#666666" text-anchor="end" font-weight="400">6</text>
+<line x1="70" x2="800" y1="346.42857142857144" y2="346.42857142857144" stroke="#e8e8e8"/>
+<text x="60.0" y="351.4" font-size="16" fill="#666666" text-anchor="end" font-weight="400">8</text>
+<line x1="70" x2="800" y1="289.2857142857143" y2="289.2857142857143" stroke="#e8e8e8"/>
+<text x="60.0" y="294.3" font-size="16" fill="#666666" text-anchor="end" font-weight="400">10</text>
+<line x1="70" x2="800" y1="232.14285714285717" y2="232.14285714285717" stroke="#e8e8e8"/>
+<text x="60.0" y="237.1" font-size="16" fill="#666666" text-anchor="end" font-weight="400">12</text>
+<line x1="70" x2="800" y1="175.0" y2="175.0" stroke="#e8e8e8"/>
+<text x="60.0" y="180.0" font-size="16" fill="#666666" text-anchor="end" font-weight="400">14</text>
+<text x="182.3" y="602.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">2005</text>
+<text x="322.7" y="602.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">2010</text>
+<text x="463.1" y="602.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">2015</text>
+<text x="603.5" y="602.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">2020</text>
+<text x="743.8" y="602.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">2025</text>
+<polyline fill="none" stroke="#666666" stroke-width="2" points="70.0,537.9 98.1,509.3 126.2,506.4 154.2,497.9 182.3,497.9 210.4,500.7 238.5,506.4 266.5,495.0 294.6,449.3 322.7,443.6 350.8,455.0 378.8,437.9 406.9,426.4 435.0,409.3 463.1,392.1 491.2,369.3 519.2,363.6 547.3,383.6 575.4,369.3 603.5,272.1 631.5,300.7 659.6,329.3 687.7,317.9 715.8,295.0 743.8,243.6 771.9,212.1 800.0,215.0"/>
+<circle cx="70.0" cy="537.9" r="6" fill="#b9b9b9" stroke="#fff" stroke-width="2"/>
+<circle cx="98.1" cy="509.3" r="6" fill="#b9b9b9" stroke="#fff" stroke-width="2"/>
+<circle cx="126.2" cy="506.4" r="6" fill="#b9b9b9" stroke="#fff" stroke-width="2"/>
+<circle cx="154.2" cy="497.9" r="7" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="182.3" cy="497.9" r="7" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="210.4" cy="500.7" r="6" fill="#b9b9b9" stroke="#fff" stroke-width="2"/>
+<circle cx="238.5" cy="506.4" r="6" fill="#b9b9b9" stroke="#fff" stroke-width="2"/>
+<circle cx="266.5" cy="495.0" r="6" fill="#b9b9b9" stroke="#fff" stroke-width="2"/>
+<circle cx="294.6" cy="449.3" r="6" fill="#b9b9b9" stroke="#fff" stroke-width="2"/>
+<circle cx="322.7" cy="443.6" r="7" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="350.8" cy="455.0" r="7" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="378.8" cy="437.9" r="6" fill="#fff" stroke="#f47230" stroke-width="3"/>
+<circle cx="406.9" cy="426.4" r="6" fill="#fff" stroke="#f47230" stroke-width="3"/>
+<circle cx="435.0" cy="409.3" r="6" fill="#b9b9b9" stroke="#fff" stroke-width="2"/>
+<circle cx="463.1" cy="392.1" r="6" fill="#fff" stroke="#f47230" stroke-width="3"/>
+<circle cx="491.2" cy="369.3" r="6" fill="#fff" stroke="#f47230" stroke-width="3"/>
+<circle cx="519.2" cy="363.6" r="7" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="547.3" cy="383.6" r="7" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="575.4" cy="369.3" r="7" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="603.5" cy="272.1" r="7" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="631.5" cy="300.7" r="7" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="659.6" cy="329.3" r="7" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="687.7" cy="317.9" r="7" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="715.8" cy="295.0" r="7" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="743.8" cy="243.6" r="6" fill="#b9b9b9" stroke="#fff" stroke-width="2"/>
+<circle cx="771.9" cy="212.1" r="7" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<circle cx="800.0" cy="215.0" r="7" fill="#f47230" stroke="#fff" stroke-width="2"/>
+<line x1="154.2" x2="154.2" y1="423" y2="486.9" stroke="#b9b9b9"/>
+<text stroke="#fff" stroke-width="6" paint-order="stroke" x="124.2" y="395.0" font-size="16" fill="#191919" text-anchor="start" font-weight="400">NB 2004: «ikke rom for noen</text>
+<text stroke="#fff" stroke-width="6" paint-order="stroke" x="124.2" y="415.0" font-size="16" fill="#191919" text-anchor="start" font-weight="400">vesentlig økning»</text>
+<line x1="350.8" x2="350.8" y1="320" y2="444.0" stroke="#b9b9b9"/>
+<text stroke="#fff" stroke-width="6" paint-order="stroke" x="240.8" y="292.0" font-size="16" fill="#191919" text-anchor="start" font-weight="400">NB 2011: «Hoveddelen av inn-</text>
+<text stroke="#fff" stroke-width="6" paint-order="stroke" x="240.8" y="312.0" font-size="16" fill="#191919" text-anchor="start" font-weight="400">fasingen … ligger bak oss»</text>
+<line x1="547.3" x2="547.3" y1="228" y2="372.6" stroke="#b9b9b9"/>
+<text stroke="#fff" stroke-width="6" paint-order="stroke" x="407.3" y="200.0" font-size="16" fill="#191919" text-anchor="start" font-weight="400">NB 2018: «langt mindre enn</text>
+<text stroke="#fff" stroke-width="6" paint-order="stroke" x="407.3" y="220.0" font-size="16" fill="#191919" text-anchor="start" font-weight="400">vi er blitt vant til»</text>
+<text x="30.0" y="642.0" font-size="14" fill="#666666" text-anchor="start" font-weight="400">Ukraina-støtten er med. 2026 og 2027 er anslag. Kilde: Nasjonalbudsjettene 2001–2027. Vår klassifisering (data/varsler.csv).</text>
+</svg>

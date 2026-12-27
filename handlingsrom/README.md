@@ -366,6 +366,10 @@ Samme ord betyr altså ulike ting i PM 2024 og NB 2026. Minus 8 mrd. i NB 2027 k
 
 *Vår vurdering:* Departementet har rettet på noe av det som sviktet i PM 2021: NB 2026 og NB 2027 regner handlingsrommet om på nytt, og PM 2024 setter av en buffer. NB 2027 skriver at fondet kan bli både større og mindre enn anslått ([Finansdepartementet 2026, NB 2027, s. 45](https://kudos.dfo.no/dokument/a2ec6469-27ca-4e9a-8be3-66620699936c/filer/a2ec646a-70ed-4fb2-a464-766929a981b2.pdf#page=45)), men gir fortsatt ett tall uten spenn.
 
+**31. 18 av 27 nasjonalbudsjetter har varslet lite eller mindre rom framover.** 14 sier det klart og 4 mildere, og fra budsjettet for 2017 til budsjettet for 2024 sto det hvert år. Høsten 2010 skrev departementet at hoveddelen av innfasingen av oljepenger lå bak oss ([Finansdepartementet 2010, NB 2011, s. 10](https://kudos.dfo.no/dokument/464c04c0-c68d-46c1-a369-24538a2fb117/filer/442e72cf-a61a-4cb5-8d6b-e2b026f20df6.pdf#page=10)). Da var bruken 4,2 prosent av fastlandsøkonomien. I 2026 er den 12,7, eller 10,9 uten Ukraina-støtten ([Finansdepartementet 2026, NB 2027, s. 179](https://kudos.dfo.no/dokument/a2ec6469-27ca-4e9a-8be3-66620699936c/filer/a2ec646a-70ed-4fb2-a464-766929a981b2.pdf#page=179)). Høsten 2026 heter det at innfasingen nærmer seg slutten ([Finansdepartementet 2026, NB 2027, s. 44](https://kudos.dfo.no/dokument/a2ec6469-27ca-4e9a-8be3-66620699936c/filer/a2ec646a-70ed-4fb2-a464-766929a981b2.pdf#page=44)). *Vår vurdering:* Varselet var riktig om retningen, men feil om tidspunktet. Et varsel som gjentas i åtte år mens pengebruken øker, mister kraft når det faktisk gjelder. Varslene fra 2003 og 2004 slo likevel til på kort sikt. Sitatene og råstoffet til en fortelling står i [historie-ramateriale.md](historie-ramateriale.md).
+
+![Varslene mot faktisk oljepengebruk](figur-varsler.png)
+
 ## Det som kan endre svaret
 
 - **Nivåene i perspektivmeldingene er revidert siden.** PM 2004 startet på 4,5 prosent i 2004, mens dagens tall for samme år er 2,7. PM 2009 startet på 3½ i 2007, mot 2,4 nå. Regnet som økning bommet de derfor mer enn nivåene viser.
