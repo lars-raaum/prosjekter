@@ -7,7 +7,7 @@
 - **Lars** eier ideen, tredelingen, åpningen, slutten og flere av formuleringene, og ba om et utkast. **KI (Claude)** har skrevet teksten ut fra råmaterialet og svarene på notatene.
 - Utkastet er Lars’ til å skrive om. Vurderinger i teksten er forslag og må godkjennes av Lars.
 - Kildene står i parentes. Belegg, motfunn og forbehold står i [historie-ramateriale.md](historie-ramateriale.md) og [svar-notater.md](svar-notater.md).
-- **Uavhengig faktasjekk (27. desember 2026):** En kontrollør (KI) som ikke hadde skrevet teksten, sjekket rundt 175 påstander mot kildene. Rundt 150 var bekreftet, 17 upresise, 3 feil og 5 ikke kontrollert. Feilene er rettet, og de upresise er rettet, med ett unntak: «Begge godtar tallet» er Lars’ valgte formulering, men verken Knutsen eller Sanner nevner 4 milliarder i ordvekslingen. Rettelsene er ikke sjekket på nytt av kontrolløren. Ikke kontrollert: DN-sitatet fra 2004, som bare er lest gjengitt hos Teknologirådet, og opphavet til Macmillan-sitatet.
+- **Uavhengig faktasjekk (27. desember 2026):** En kontrollør (KI) som ikke hadde skrevet teksten, sjekket rundt 175 påstander mot kildene. Rundt 150 var bekreftet, 17 upresise, 3 feil og 5 ikke kontrollert. Feilene og de upresise er rettet. Rettelsene er ikke sjekket på nytt av kontrolløren. Ikke kontrollert: DN-sitatet fra 2004, som bare er lest gjengitt hos Teknologirådet, og opphavet til Macmillan-sitatet.
 
 ## Til ingenting
 
@@ -15,9 +15,9 @@ Rommet var null. Fem år senere brukte Norge mer oljepenger enn noen gang.
 
 Stortinget, 10. mai 2021, klokka 15.13. Det er fire måneder til valget, og landet er midt i en pandemi. Eigil Knutsen fra Arbeiderpartiet har lest regjeringens nye perspektivmelding og ser handlingsrommet krympe «til ingenting». Det er «triste nyheter for politikere som har ambisjoner for Norge» ([Stortinget 2021, debatten 10. mai, PDF-side 32](https://www.stortinget.no/globalassets/pdf/referater/stortinget/2020-2021/refs-202021-05-10.pdf#page=32)). Finansminister Jan Tore Sanner fra Høyre er enig i at rommet krymper. Alle partier må prioritere tøffere. Så begynner krangelen, om 7 eller 15 milliarder kroner i formuesskatt.
 
-Begge godtar tallet. De krangler om hvem som har råd til hva.
+Begge godtar regnestykket. De krangler om hvem som har råd til hva.
 
-Tallet var 4 milliarder kroner i året fram til 2030 ([Finansdepartementet 2021, PM 2021, s. 185](https://www.regjeringen.no/contentassets/91bdfca9231d45408e8107a703fee790/no/pdfs/stm202020210014000dddpdfs.pdf#page=185)). Når regningen for en eldre befolkning var betalt, var det ingenting igjen.
+Meldingens tall var 4 milliarder kroner i året fram til 2030 ([Finansdepartementet 2021, PM 2021, s. 185](https://www.regjeringen.no/contentassets/91bdfca9231d45408e8107a703fee790/no/pdfs/stm202020210014000dddpdfs.pdf#page=185)). Når regningen for en eldre befolkning var betalt, var det ingenting igjen.
 
 Året etter stengte Russland gassen til Europa ([Finansdepartementet 2024, PM 2024, s. 13](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=13)). Prisene føk i været, og pengene strømmet inn i Oljefondet. Regnet i samme kroner som meldingen brukte, vokste rommet med rundt 47 milliarder i året fra 2023 til 2026, der meldingen hadde ventet 4. Uten støtten til Ukraina var det 29 (vår beregning, [data/utfall.csv](data/utfall.csv)). I 2026 tilsvarer oljepengebruken 12,7 prosent av fastlandsøkonomien ([Finansdepartementet 2026, NB 2027, s. 40](https://kudos.dfo.no/dokument/a2ec6469-27ca-4e9a-8be3-66620699936c/filer/a2ec646a-70ed-4fb2-a464-766929a981b2.pdf#page=40)). I pandemiåret 2020 var den 10,6 ([Finansdepartementet 2026, NB 2027, s. 157](https://kudos.dfo.no/dokument/a2ec6469-27ca-4e9a-8be3-66620699936c/filer/a2ec646a-70ed-4fb2-a464-766929a981b2.pdf#page=157)).
 
