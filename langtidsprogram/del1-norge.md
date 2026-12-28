@@ -2,7 +2,7 @@
 
 **Slik er dette laget**
 
-- **Lars** valgte spørsmålene, omfanget, hypotesen og formen, og skaffet Einar Lies kronikk fra 2013, som endret svar 3 og 4. **KI (Claude, laget av Anthropic)** søkte, leste, telte og skrev utkastet. Ingen agenter er brukt, og ingen uavhengig leser har kontrollert teksten.
+- **Lars** valgte spørsmålene, omfanget, hypotesen og formen, og skaffet to kronikker av Einar Lie, fra 2013 og 2017. Den første endret svar 3 og 4. **KI (Claude, laget av Anthropic)** søkte, leste, telte og skrev utkastet. Ingen agenter er brukt, og ingen uavhengig leser har kontrollert teksten.
 - **Kontroll:** Alle siterte og gjengitte debattinnlegg er lest i originalteksten. Alle datoer er hentet fra dokumentene selv, bortsett fra valgdatoene (Wikipedia).
 - **Bare lest i utdrag:** Lie og Venneslan (2010), Thorsvik og Jensen (2002) og Thorsvik (2014) er lest gjennom søkeutdrag hos Nasjonalbiblioteket. Funn derfra er merket «utdrag».
 - **Lenker:** PDF-lenkene går til riktig side. Lenkene til Nasjonalbiblioteket kan bomme med en side.
@@ -44,6 +44,7 @@
 - **Nedturen kom brått fra slutten av 1970-tallet,** i Norge og resten av Europa. Urolig økonomi veltet planene, og [reform ble viktigere enn plan (Lie 2013)](http://www.aftenposten.no/meninger/Lang-tid-og-lite-ull-7121528.html).
 - **Tidspunktet bidro sterkt til at programmene ble irrelevante.** De kom på slutten av stortingsperioden, og [mye arbeid gikk tapt når regjeringen skiftet (Lie 2013)](http://www.aftenposten.no/meninger/Lang-tid-og-lite-ull-7121528.html).
 - **Tre forhold ga et nytt og lengre perspektiv:** klima, pensjoner og aldring, og [statsfinansene (Lie 2013)](http://www.aftenposten.no/meninger/Lang-tid-og-lite-ull-7121528.html).
+- **Perspektivmeldingen arvet feilen.** I 2017 skrev Lie at vi må tilbake til Gerhardsen for å finne et program som faktisk lå til grunn for politikken i neste periode, og at [rekkefølgen bør snus: analysen først, politikken etterpå (Lie 2017)](https://www.google.com/search?q=Einar+Lie+Aftenposten+2017+%22Sjelden+har+langtidsperspektivet%22).
 - **Lie sier ikke hvorfor Bondevik II byttet dokument,** og nevner verken koalisjoner eller plattformer som årsak.
 
 ### Det vi antar (vår vurdering)
@@ -150,6 +151,8 @@ Tre forhold trakk trolig i samme retning:
 
 - **Mot hypotesen om Norge:** Langtidsprogrammet var aldri noe sterkt styringsverktøy. Det var i praksis [ingen klar kobling til budsjettene (Thorsvik 2014, utdrag)](https://www.nb.no/items/URN:NBN:no-nb_digibok_2018013048144?page=101), og langtidsbudsjettene ble avviklet etter 1985 fordi [nytten ikke forsvarte kostnaden (Finansdepartementet 2003b, s. 113)](https://kudos.dfo.no/dokument/23aed74a-7450-44b3-888c-fbf3b431b8ed/filer/4f4f6349-3e8f-43a1-8cb2-e0c2cd59b624.pdf#page=113). Norge mistet et sted å *vise fram* langsiktig politikk, mer enn et sted å *bestemme* den.
 - **Også mot:** Lie beskriver nedturen for langtidsplanlegging som [felles for Vest-Europa (Lie 2013)](http://www.aftenposten.no/meninger/Lang-tid-og-lite-ull-7121528.html). Del 2 må vise om Norge likevel skiller seg ut.
+- **Mot påstanden om disiplinering:** I 2017 kom en dyster perspektivmelding rett etter tre år med rekordrask vekst i oljepengebruken og en transportplan uten tydelige grenser. Lie mente at langtidsperspektivet og politikken [sjelden hadde hengt så dårlig sammen (Lie 2017)](https://www.google.com/search?q=Einar+Lie+Aftenposten+2017+%22Sjelden+har+langtidsperspektivet%22). Analysen bandt altså ikke politikken i det tilfellet.
+- **For påstanden om svake verktøy:** Det samme eksempelet viser et dokument som advarer, men ikke styrer (vår vurdering).
 - **Nytt spørsmål til hvert land:** Når i valgperioden kommer dokumentet, og overlever det et regjeringsskifte?
 - **For hypotesen:** Norge har vurdert bindende flerårige rammer to ganger og sagt nei. Det kan bety mer for politisk styring enn navnebyttet, og bør sammenlignes med de andre landene (punkt 6).
 
@@ -161,7 +164,6 @@ Tre forhold trakk trolig i samme retning:
 
 ## Ikke åpnet eller bare delvis lest
 
-- Lie, E. (3. april 2017), kommentar i Aftenposten om at langtidsperspektiv og politikk [henger dårlig sammen](https://www.google.com/search?q=Einar+Lie+Aftenposten+2017+langtidsperspektivet+korttidsplaner+politikk). Ikke lest. **Viktigst å lese nå:** Den gjelder hypotesen i del 2 direkte.
 - [Lie, E. og Venneslan, C. (2010). *Over evne*. Pax](https://www.nb.no/items/URN:NBN:no-nb_digibok_2019081207078?page=412). Bare utdrag. Boken dekker 1965–1992, og fulltekst krever Nasjonalbiblioteket.
 - [Thorsvik, J. (2014), kapittel 3 i *En strategisk offentlig sektor*](https://www.nb.no/items/URN:NBN:no-nb_digibok_2018013048144?page=101). Bare utdrag. Boken sier at kapitlet hjelper oss å forstå hvorfor regjeringen endret planleggingen.
 - [Thorsvik, J. og Jensen (2002). Regjeringens 4-årige langtidsprogram i Norge 1945–2005](https://www.nb.no/items/URN:NBN:no-nb_digibok_2011060806106?page=20). Bare utdrag. Kan leses med norsk IP-adresse.
@@ -177,7 +179,7 @@ Tre forhold trakk trolig i samme retning:
 
 - **Høy vekt, offisielle dokumenter:** budsjettdokumentene, programmene, perspektivmeldingene, innstillingene og referatene.
 - **Høy vekt, fagfellevurdert:** Askim, J. og Karlsson, B. R. (2022), *Tidsskrift for samfunnsforskning*.
-- **Middels vekt:** [Lie (2013)](http://www.aftenposten.no/meninger/Lang-tid-og-lite-ull-7121528.html), kronikk av medforfatteren av *Over evne*, lest i sin helhet fra Lars' skjermbilder. Karlsson (2017), masteroppgave ved UiO. NOU 2015: 14 siterer Lie (2010). Lie og Venneslan (2010) og Thorsvik (2014) er bare lest i utdrag.
+- **Middels vekt:** [Lie (2013)](http://www.aftenposten.no/meninger/Lang-tid-og-lite-ull-7121528.html), kronikk av medforfatteren av *Over evne*, lest i sin helhet fra Lars' skjermbilder. [Lie (2017)](https://www.google.com/search?q=Einar+Lie+Aftenposten+2017+%22Sjelden+har+langtidsperspektivet%22), kommentar i Aftenposten 3. april 2017, lest på samme måte. Lenken går til et søk, fordi vi ikke har adressen. Lie ventet at Solberg-regjeringen ville gå av i 2017, men den fortsatte. Karlsson (2017), masteroppgave ved UiO. NOU 2015: 14 siterer Lie (2010). Lie og Venneslan (2010) og Thorsvik (2014) er bare lest i utdrag.
 - **Lav vekt:** Store norske leksikon og Wikipedia, der Wikipedia er brukt til [valgdatoer](https://no.wikipedia.org/wiki/Stortingsvalg) og dagens regjering.
 - **Koalisjoner til og med 2021** følger tabell 1 hos [Askim og Karlsson (2022, PDF-s. 5)](https://hdl.handle.net/10852/92463).
 - **Tellingen** kan kjøres på nytt med `hent_tekst.py` og `telling2.py`. Alle tall ligger i `telling2.csv`.
