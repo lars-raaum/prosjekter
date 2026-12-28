@@ -100,6 +100,7 @@
 - **Hvorfor lavere enn historien?** Rentene hadde falt da tallet ble satt ned i 2017 ([Sverdrup-utvalget 2022, NOU 2022: 12, PDF-side 246](https://www.regjeringen.no/contentassets/64bb4d38fdfb4d3c99e7a35b234f2fa2/no/pdfs/nou202220220012000dddpdfs.pdf#page=246)). Modellen har over tid variert mellom rundt 2 og 6 prosent ([Sverdrup-utvalget 2022, NOU 2022: 12, PDF-side 155](https://www.regjeringen.no/contentassets/64bb4d38fdfb4d3c99e7a35b234f2fa2/no/pdfs/nou202220220012000dddpdfs.pdf#page=155)).
 - **Bufferen kommer fra en modell.** Forfatterne skriver at den ikke er «en naturlig konstant» ([Finansdepartementet 2025, arbeidsnotat 2025/2, PDF-side 18](https://www.regjeringen.no/contentassets/4555aa40fc5247de9473e99a5452fdfd/arbeidsnotat_2025_2.pdf#page=18)). Avhengig av forutsetningene viser figuren deres alt fra 0,1 til 0,5 (avlest av oss, [Finansdepartementet 2025, arbeidsnotat 2025/2, PDF-side 20](https://www.regjeringen.no/contentassets/4555aa40fc5247de9473e99a5452fdfd/arbeidsnotat_2025_2.pdf#page=20)). Med dagens større fond er den fortsatt rundt 0,3.
 - **Hver tidel er 22 mrd. i året** (vår beregning).
+- **Rentene har steget siden.** Se punkt 10.
 
 **Den skarpeste kritikken** kommer fra Olav Slettebø i SSB, som skriver på egne vegne ([Slettebø 2025, Samfunnsøkonomen nr. 5](https://www.samfunnsokonomen.no/nyheter/5200-milliarder-opp-i-royk/)). Teksten er en faglig kommentar. Slettebø mener bufferen bør avskaffes:
 
@@ -161,3 +162,41 @@ De 67 milliardene er trukket fra fondet, men ikke med i budsjettinntektene. Regn
 - **Ukraina:** 85 mrd. hvert år ut 2030 er mer enn programrammen gir plass til. Den gir 15–20 mrd. i året etter 2027 ([Finansdepartementet 2026, Prop. 1 S Statsbudsjettet 2027, s. 165](https://www.regjeringen.no/contentassets/a3f3b731f8fe42408c1eedb031003a98/no/pdfs/prp202620270001guldddpdfs.pdf#page=165)). Riktig at støtten dekkes innenfor de 2,7.
 - **«Den er øremerket»:** Overføringen fra fondet er formelt ikke øremerket. *Forslag:* «Innfasingen er ikke over. Den er bare delt ut på forhånd.»
 - **Tallet 13,8:** Meldingen knytter det til to ulike perioder, 2010–2020 ([Finansdepartementet 2024, PM 2024, s. 155](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=155)) og 1993–2020 ([Finansdepartementet 2024, PM 2024, s. 144](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=144)). Skriv «samme vekst som før».
+
+## 10. Rentene er høyere. Burde forventet avkastning opp?
+
+**Kort svar:** Ja, spørsmålet bør opp igjen. Med dagens markedstall gir Sverdrup-utvalgets modell omtrent **3,5 prosent**, med et rimelig spenn på 3,2 til 4,0 (vår beregning, [avkastning.py](avkastning.py)). Det er mer enn 3, men mindre enn rentene alene skulle tilsi. Aksjene er dyre, og det holder anslaget nede.
+
+**Utvalget satte ikke tallet ned.** Det gjorde regjeringen i 2017, fra 4 til 3 prosent ([Finansdepartementet 2017, PM 2017, s. 212](https://kudos.dfo.no/dokument/134b2895-febc-464f-9e43-9f84d6328393/filer/cae115e8-a67c-4e97-8a92-c686330f83ce.pdf#page=212)). Sverdrup-utvalget regnet etter i 2022, fikk «rundt 3 prosent» og skrev at tallet nettopp hadde steget på grunn av høyere realrenter ([Sverdrup-utvalget 2022, NOU 2022: 12, PDF-side 155](https://www.regjeringen.no/contentassets/64bb4d38fdfb4d3c99e7a35b234f2fa2/no/pdfs/nou202220220012000dddpdfs.pdf#page=155)). Utvalget mente slike anslag «bør gjøres jevnlig» ([Sverdrup-utvalget 2022, NOU 2022: 12, PDF-side 211](https://www.regjeringen.no/contentassets/64bb4d38fdfb4d3c99e7a35b234f2fa2/no/pdfs/nou202220220012000dddpdfs.pdf#page=211)).
+
+**Rentene siden da.** Tiårs realrente i USA var rundt 0,5 prosent i midten av 2022 ([Sverdrup-utvalget 2022, NOU 2022: 12, PDF-side 152](https://www.regjeringen.no/contentassets/64bb4d38fdfb4d3c99e7a35b234f2fa2/no/pdfs/nou202220220012000dddpdfs.pdf#page=152)) og er 2,87 prosent nå ([I Bond Desk 2026](https://ibonddesk.com/tips/real-yields/10-year/)). Ekspertrådet for Oljefondet skriver at forventet avkastning på obligasjoner «har steget kraftig» ([Ekspertrådet 2026, s. 30](https://kudos.dfo.no/dokument/61ad1de4-a1ab-44f4-9f57-d4ede2416c13/filer/f0fcb71a-e693-4886-869c-7497c57da28a.pdf#page=30)).
+
+| Forventet realavkastning, prosent | 2022 | Desember 2026 |
+|---|---|---|
+| Aksjer (70 % av fondet) | 3,8 | 4,0 |
+| Statsobligasjoner (21 %) | 0 | 2,1 |
+| Selskapsobligasjoner (9 %) | 2,0 | 3,0 |
+| **Fondet** | **2,8** | **3,5** |
+
+*2022 er avlest av oss i utvalgets figur 10.8 ([Sverdrup-utvalget 2022, NOU 2022: 12, PDF-side 155](https://www.regjeringen.no/contentassets/64bb4d38fdfb4d3c99e7a35b234f2fa2/no/pdfs/nou202220220012000dddpdfs.pdf#page=155)). 2026 er vår etterligning av modellen, med prising av aksjer fra [MSCI 2026](https://www.msci.com/indexes/index/892400/msci-acwi-index) og [Are Stocks Cheap 2026](https://arestockscheap.com/metrics/global-cape), og kredittpåslag fra [FRED 2026](https://fred.stlouisfed.org/series/BAMLC0A0CM).*
+
+**Hvorfor renten slår så lite ut.** I seks av de sju aksjemodellene avhenger samlet avkastning av hvor dyre aksjene er, ikke av renten (vår gjennomgang av modellene, [Sverdrup-utvalget 2022, NOU 2022: 12, PDF-side 279](https://www.regjeringen.no/contentassets/64bb4d38fdfb4d3c99e7a35b234f2fa2/no/pdfs/nou202220220012000dddpdfs.pdf#page=279) og 280). Ett prosentpoeng høyere realrente løfter derfor anslaget for fondet med bare 0,4.
+
+**Departementets egen oppskrift gir mer.** I 2017 la regjeringen til grunn 0,5–1,0 prosent på obligasjoner og 3 prosentenheter ekstra på aksjer ([Finansdepartementet 2017, PM 2017, s. 212](https://kudos.dfo.no/dokument/134b2895-febc-464f-9e43-9f84d6328393/filer/cae115e8-a67c-4e97-8a92-c686330f83ce.pdf#page=212)). Det gir 2,85, altså rundt 3. Med dagens obligasjonsrente på rundt 2,3 gir samme oppskrift **4,4 prosent** (vår beregning). Det er trolig for høyt, for dagens aksjepriser tilsier et tillegg på under 2, ikke 3.
+
+**Likevel står 3 prosent.** Tallet er uendret i budsjettet for 2027 ([Finansdepartementet 2026, NB 2027, s. 42](https://kudos.dfo.no/dokument/a2ec6469-27ca-4e9a-8be3-66620699936c/filer/a2ec646a-70ed-4fb2-a464-766929a981b2.pdf#page=42)). Vi har ikke funnet noen ny vurdering i PM 2024 eller i budsjettene for 2024–2027. I departementets modell fra 2025 er obligasjonsavkastningen satt til 0,8 prosent, og summen til 3 ([Finansdepartementet 2025, arbeidsnotat 2025/2, PDF-side 29](https://www.regjeringen.no/contentassets/4555aa40fc5247de9473e99a5452fdfd/arbeidsnotat_2025_2.pdf#page=29)).
+
+**Hva det betyr for banene:**
+
+- **Et halvt prosentpoeng er 112 mrd. i året** med dagens fond. Fases det inn over åtte år, blir det 14 mrd. mer rom hvert år så lenge innfasingen varer (vår beregning). Etterpå er løftet brukt. Til sammenligning mangler det 8 mrd. i året for 2028–2030 ([Finansdepartementet 2026, NB 2027, s. 33](https://kudos.dfo.no/dokument/a2ec6469-27ca-4e9a-8be3-66620699936c/filer/a2ec646a-70ed-4fb2-a464-766929a981b2.pdf#page=33)).
+- **Departementet har vist dette før.** I 2017 falt hullet fra 1,7 til 0,9 prosent av økonomien per tiår med ett prosentpoeng høyere avkastning ([Finansdepartementet 2017, PM 2017, s. 217](https://kudos.dfo.no/dokument/134b2895-febc-464f-9e43-9f84d6328393/filer/cae115e8-a67c-4e97-8a92-c686330f83ce.pdf#page=217)). Vi finner ingen slik bane i PM 2024. Den viser bare hva som skjer hvis fondet blir 10, 20 eller 30 prosent mindre ([Finansdepartementet 2024, PM 2024, s. 145](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=145)).
+
+**Tre grunner til å være forsiktig:**
+
+- **Anslaget skal vare.** Departementet skrev i 2017 at det «ikke [skal] avhenge av konjunktursituasjonen» ([Finansdepartementet 2017, PM 2017, s. 212](https://kudos.dfo.no/dokument/134b2895-febc-464f-9e43-9f84d6328393/filer/cae115e8-a67c-4e97-8a92-c686330f83ce.pdf#page=212)). Rentene kan falle igjen.
+- **Høyere renter kan også senke fondets verdi.** Da blir prosenten større, men av et mindre fond.
+- **Dyre aksjer gir fallfare.** Departementet peker selv på høy prising ([Finansdepartementet 2025, NB 2026, s. 49](https://kudos.dfo.no/dokument/5c482f84-d938-4b97-b450-76164de851c5/filer/67b2d172-7591-4371-8bfc-9bc33f45d1a9.pdf#page=49)).
+
+*Vår vurdering:* Rettesnoren bør ikke heves på ett års rentetall. Men lave renter var hovedgrunnen til å sette tallet ned ([Sverdrup-utvalget 2022, NOU 2022: 12, PDF-side 211](https://www.regjeringen.no/contentassets/64bb4d38fdfb4d3c99e7a35b234f2fa2/no/pdfs/nou202220220012000dddpdfs.pdf#page=211)). Da bør høyere renter i det minste utløse en ny vurdering. Neste melding bør vise baner med 2,5, 3, 3,5 og 4 prosent, og si hva som skal til for å endre tallet. I dag framstår 3 prosent som en regnestørrelse, enda det er et av de største valgene i meldingen.
+
+**Usikkerhet:** Tallet er foreløpig. Markedstallene er hentet fra søketreff, ikke åpnet i kilden, og datoen på MSCI-tallene er uklar. Realrentene utenfor USA er avlest i Ekspertrådets figur per desember 2025 og skjønnsmessig oppjustert. Landvektene er våre. Norges Bank har de riktige tallene og kan kjøre modellen på nytt.
