@@ -1,10 +1,10 @@
-# Ni poeng om handlingsrommet
+# Ti poeng om handlingsrommet
 
 ## Slik er dette laget
 
-- **Lars** ba om separate, faktabaserte poeng i stedet for én fortelling. **KI (Claude)** valgte ut og skrev poengene fra det kontrollerte materialet.
-- Hvert poeng kan leses og brukes alene. Rekkefølgen i 1–8 er *vår vurdering* av hvor godt de står seg.
-- **Uavhengig faktasjekk (28. desember 2026):** En kontrollør (KI) som ikke hadde skrevet teksten, sjekket rundt 80 påstander mot kildene. 59 var bekreftet, 16 upresise, 1 feil og 4 ikke kontrollert. Feilen og de upresise er rettet. Den ene feilen gjaldt poeng 2, der 47 og 29 milliarder er rettet til 39 og 25. Rettelsene er ikke sjekket på nytt av kontrolløren, og poeng 9 kom til etterpå og er ikke uavhengig kontrollert. Ikke kontrollert: tallene for skattelettelser i 2024–2026 i poeng 2 og deler av tallgrunnlaget for årsakene i poeng 1.
+- **Lars** ba om separate, faktabaserte poeng i stedet for én fortelling. **KI (Claude)** valgte ut og skrev poengene fra det kontrollerte materialet. Hovedpåstandene i poeng 6 og 7 er Lars sine, og KI har prøvd dem mot kildene.
+- Hvert poeng kan leses og brukes alene. Rekkefølgen i 1–9 er *vår vurdering* av hvor godt de står seg.
+- **Uavhengig faktasjekk (28. desember 2026):** En kontrollør (KI) som ikke hadde skrevet teksten, sjekket rundt 80 påstander mot kildene. 59 var bekreftet, 16 upresise, 1 feil og 4 ikke kontrollert. Feilen og de upresise er rettet. Den ene feilen gjaldt poeng 2, der 47 og 29 milliarder er rettet til 39 og 25. Rettelsene er ikke sjekket på nytt av kontrolløren, og poeng 6, 7 og 10 er skrevet etterpå og er ikke uavhengig kontrollert. Ikke kontrollert: tallene for skattelettelser i 2024–2026 i poeng 2 og deler av tallgrunnlaget for årsakene i poeng 1.
 - «Rommet» er veksten per år i skatt og oljepenger når folketrygden er betalt. Der også utgifter til en eldre befolkning eller forsvar er trukket fra, står det.
 
 ## 1. De fem første meldingene undervurderte alle Oljefondet
@@ -50,21 +50,39 @@ Høsten 2026 melder departementet at det mangler 8 milliarder i året for 2028�
 
 **Forbehold:** Regnestykket krever at endringen i fondet varer, og at den fases inn i løpet av de tre årene. Det gir 60 milliarder mer eller mindre i 2030, ikke 20 nye hvert år for alltid. Og det går begge veier. Usikkerheten er et argument for å vise et spenn, ikke for å bruke mer.
 
-## 6. Rettesnoren for normale tider er senket fra 4 til 2,7 prosent, mens fondet har gitt 4,8
+## 6. Historien gir liten støtte til krisebufferen. Den må begrunnes som forsikring
 
-Handlingsregelen startet med 4 prosent. Det ble 3 i 2017 ([Finansdepartementet 2017, PM 2017, s. 19](https://kudos.dfo.no/dokument/134b2895-febc-464f-9e43-9f84d6328393/filer/cae115e8-a67c-4e97-8a92-c686330f83ce.pdf#page=19)) og 2,7 i normale tider høsten 2023 ([Finansdepartementet 2023, NB 2024, s. 59](https://kudos.dfo.no/dokument/c2bdf38d-cb42-4abc-9efa-d8f3f604e6e8/filer/6e9ada0c-c20d-4dae-b9b9-f83e951daf91.pdf#page=59)). Realavkastningen har vært 4,8 prosent i året de siste tjue årene ([Finansdepartementet 2026, NB 2027, s. 80](https://kudos.dfo.no/dokument/a2ec6469-27ca-4e9a-8be3-66620699936c/filer/a2ec646a-70ed-4fb2-a464-766929a981b2.pdf#page=80)). Med dagens fond er forskjellen på 3 og 2,7 prosent 67 milliarder i året (vår beregning). Den skal dekke kriser og fall i fondet. SSB-økonomen Olav Slettebø, som skriver på egne vegne, innvender at «det har ikke vært noe merforbruk av fondsmidler over tid» ([Slettebø 2025, Samfunnsøkonomen nr. 5](https://www.samfunnsokonomen.no/nyheter/5200-milliarder-opp-i-royk/)).
+Regelen er 3 prosent, men departementet sikter mot 2,7 i normale tider ([Finansdepartementet 2023, NB 2024, s. 59](https://kudos.dfo.no/dokument/c2bdf38d-cb42-4abc-9efa-d8f3f604e6e8/filer/6e9ada0c-c20d-4dae-b9b9-f83e951daf91.pdf#page=59)). Forskjellen er 67 milliarder i året med dagens fond (vår beregning). Den skal hindre at vi bruker for mye over tid. Det har vi ikke gjort. Uttaket var i snitt 3,5 prosent i 2001–2017, da regelen var 4, og 2,8 i 2018–2025, da den var 3 (vår beregning, [data/utfall.csv](data/utfall.csv)). Pandemien er med. SSB-økonomen Olav Slettebø, som skriver på egne vegne, sier det samme: «Det har ikke vært noe merforbruk av fondsmidler over tid» ([Slettebø 2025, Samfunnsøkonomen nr. 5](https://www.samfunnsokonomen.no/nyheter/5200-milliarder-opp-i-royk/)).
 
-**Forbehold:** Handlingsregelen er fortsatt 3 prosent over tid. 2,7 er departementets anslag for normale år. Høy avkastning bakover er ingen garanti framover. Uten bufferen må kriser dekkes på en annen måte.
+Det beste argumentet er forsikring mot at fondet faller. Den er ikke prøvd ennå. Fondet tapte 24 prosent av kjøpekraften i 2008 ([data/realavkastning.csv](data/realavkastning.csv)), men vokste likevel i kroner. Olje- og gassinntekter på 20 prosent av fondet og svakere krone dekket tapet. I 2025 var innbetalingen bare 3 prosent (vår beregning, [data/fondsstrommer.csv](data/fondsstrommer.csv)). Departementet skriver selv at politikken ikke har måttet tilpasse seg «et stort fondsfall» ([Finansdepartementet 2025, arbeidsnotat 2025/2, PDF-side 14](https://www.regjeringen.no/contentassets/4555aa40fc5247de9473e99a5452fdfd/arbeidsnotat_2025_2.pdf#page=14)).
 
-**Rentene er høyere nå.** Tallet ble satt ned i 2017 fordi rentene hadde falt. Med dagens renter og aksjepriser gir Sverdrup-utvalgets modell omtrent 3,5 prosent (vår foreløpige beregning, [svar-notater.md, punkt 10](svar-notater.md)).
+**Men bufferen er ikke regnet ut som en forsikring.** Bare rundt en tredel av den skyldes at det er vanskelig å kutte når fondet faller ([Finansdepartementet 2025, arbeidsnotat 2025/2, PDF-side 19](https://www.regjeringen.no/contentassets/4555aa40fc5247de9473e99a5452fdfd/arbeidsnotat_2025_2.pdf#page=19)). Den dekker et fall på 10 prosent: 2,7 kroner er 3 prosent av 90. Faller fondet 20 prosent, må uttaket fortsatt ned 67 milliarder i året, mot 134 uten buffer (vår beregning).
 
-## 7. Forsvaret trekkes nå fra før rommet regnes ut, og Ukraina-støtten holdes fast
+**Forbehold:** Uttaket var over regelen i 2002–2005, 2020 og 2021. At en forsikring ikke er brukt, viser heller ikke at den er unødvendig.
+
+## 7. Metoden som satte handlingsregelen ned, ville nå satt den opp
+
+I 2017 la departementet sammen to tall: hva obligasjoner ventes å gi, og hva aksjer ventes å gi i tillegg ([Finansdepartementet 2017, Meld. St. 26 (2016–2017), s. 42](https://www.regjeringen.no/contentassets/114c28f5daba461e95ed0f2ec42ebb47/no/pdfs/stm201620170026000dddpdfs.pdf#page=42)). Samme regnestykke med dagens renter gir mer:
+
+| Prosent | 2017 | Nå (vår beregning) |
+|---|---|---|
+| Obligasjoner | 0,5–1,0 | 1,2–2,3 |
+| Tillegg for aksjer, 70 prosent av fondet | 3 | 3 |
+| **Fondet** | **rundt 3** | **3,3–4,4** |
+
+*2017-tallene er departementets ([Finansdepartementet 2017, Meld. St. 26 (2016–2017), s. 43](https://www.regjeringen.no/contentassets/114c28f5daba461e95ed0f2ec42ebb47/no/pdfs/stm201620170026000dddpdfs.pdf#page=43)). Det laveste nå er den langsiktige realrenten som følger av den amerikanske sentralbankens anslag ([St. Louis Fed 2026](https://www.stlouisfed.org/on-the-economy/2026/may/comparing-fomc-estimate-r-star-alternative-estimates)). Det høyeste er markedsrentene, se [svar-notater.md, punkt 13](svar-notater.md).*
+
+Regelen ble satt ned fordi rentene var lave og ventet å bli værende det ([Finansdepartementet 2017, Meld. St. 26 (2016–2017), s. 42](https://www.regjeringen.no/contentassets/114c28f5daba461e95ed0f2ec42ebb47/no/pdfs/stm201620170026000dddpdfs.pdf#page=42)). Siden har realrentene steget kraftig, i flere land med opp mot 3 prosentenheter fra bunnen ([Ekspertrådet 2026, s. 30](https://kudos.dfo.no/dokument/61ad1de4-a1ab-44f4-9f57-d4ede2416c13/filer/f0fcb71a-e693-4886-869c-7497c57da28a.pdf#page=30)). I departementets modell fra 2025 er obligasjonene likevel satt til 0,8 prosent ([Finansdepartementet 2025, arbeidsnotat 2025/2, PDF-side 29](https://www.regjeringen.no/contentassets/4555aa40fc5247de9473e99a5452fdfd/arbeidsnotat_2025_2.pdf#page=29)), og 3 prosent står i budsjettet for 2027 ([Finansdepartementet 2026, NB 2027, s. 42](https://kudos.dfo.no/dokument/a2ec6469-27ca-4e9a-8be3-66620699936c/filer/a2ec646a-70ed-4fb2-a464-766929a981b2.pdf#page=42)). Et halvt prosentpoeng er 112 milliarder i året (vår beregning).
+
+**Forbehold:** Retningen er sikrere enn tallet. Departementet skrev i 2017 at anslaget ikke skal justeres løpende etter markedet ([Finansdepartementet 2017, Meld. St. 26 (2016–2017), s. 42](https://www.regjeringen.no/contentassets/114c28f5daba461e95ed0f2ec42ebb47/no/pdfs/stm201620170026000dddpdfs.pdf#page=42)). Aksjene er dyre, og tillegget kan være lavere enn 3. Sverdrup-utvalgets modell tar hensyn til det og gir omtrent 3,5 (vår foreløpige beregning). Dagens rentetall er hentet fra søketreff og må kontrolleres.
+
+## 8. Forsvaret trekkes nå fra før rommet regnes ut, og Ukraina-støtten holdes fast
 
 I 2021 var forsvarsplanen en av flere ambisjoner som måtte få plass ([Finansdepartementet 2021, PM 2021, s. 186](https://www.regjeringen.no/contentassets/91bdfca9231d45408e8107a703fee790/no/pdfs/stm202020210014000dddpdfs.pdf#page=186)). I 2024 var den «innarbeidet i referanseforløpet» ([Finansdepartementet 2024, PM 2024, s. 140](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=140)). Høsten 2026 er den trukket fra før departementet kommer til minus 8 ([Finansdepartementet 2026, NB 2027, s. 33](https://kudos.dfo.no/dokument/a2ec6469-27ca-4e9a-8be3-66620699936c/filer/a2ec646a-70ed-4fb2-a464-766929a981b2.pdf#page=33)). Støtten til Ukraina er «teknisk» ført videre med 85 milliarder i året ut 2030 ([Finansdepartementet 2026, Prop. 1 S Statsbudsjettet 2027, s. 71](https://www.regjeringen.no/contentassets/a3f3b731f8fe42408c1eedb031003a98/no/pdfs/prp202620270001guldddpdfs.pdf#page=71)). Året før regnet departementet med 35 milliarder, og da var rommet 3–7 milliarder i året. Det er særlig denne endringen som ga minus 8 ([Finansdepartementet 2026, NB 2027, s. 46](https://kudos.dfo.no/dokument/a2ec6469-27ca-4e9a-8be3-66620699936c/filer/a2ec646a-70ed-4fb2-a464-766929a981b2.pdf#page=46)).
 
 **Forbehold:** Begge deler kan være riktige valg, og alt står åpent i dokumentene. Poenget er at de ikke lenger veies mot andre formål i regnestykket.
 
-## 8. Forutsetningen om velferden slår hardest ut i meldingens egne beregninger
+## 9. Forutsetningen om velferden slår hardest ut i meldingens egne beregninger
 
 Bemanningen per bruker i offentlige tjenester er forutsatt å vokse med 0,1 prosent i året. Fra 1993 til 2020 vokste den med 0,6, og fra 2010 til 2019 med 0,4 ([Finansdepartementet 2024, PM 2024, s. 173](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=173)). Med takten fra 1993–2020 blir hullet i 2060 på 13,8 prosent av fastlandsøkonomien ([Finansdepartementet 2024, PM 2024, s. 144](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=144)), ikke 6,2 ([Finansdepartementet 2024, PM 2024, s. 143](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=143)). Et 30 prosent mindre oljefond øker hullet med 2,7 prosentpoeng ([Finansdepartementet 2024, PM 2024, s. 145](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=145)).
 
@@ -72,7 +90,7 @@ Meldingen kaller selv utviklingen «et markert brudd med utviklingen de siste 40
 
 **Forbehold:** 0,1 er en forutsetning, ikke et vedtak. Alternativene i meldingen er ulikt store, og ikke alle forutsetninger er prøvd. Hullet på 6,2 er senere justert til 5,8 ([Finansdepartementet 2026, NB 2027, s. 46](https://kudos.dfo.no/dokument/a2ec6469-27ca-4e9a-8be3-66620699936c/filer/a2ec646a-70ed-4fb2-a464-766929a981b2.pdf#page=46)). Tjenestene kan også bli bedre med mer effektiv drift.
 
-## 9. I 2014–2021 gikk en tredel av rommet til det oljepengene skulle brukes til
+## 10. I 2014–2021 gikk en tredel av rommet til det oljepengene skulle brukes til
 
 I 2001 ville Stortinget at pengene skulle gå til infrastruktur, kunnskap og skattelettelser som gir vekst ([Finansdepartementet 2020, NB 2021, s. 57](https://kudos.dfo.no/dokument/acc500ab-ebb2-41bd-b957-6f17fa25de2e/filer/bc2d3b3a-af22-4c41-9362-c0e26f82d105.pdf#page=57)). Høsten 2020 stilte Arbeiderpartiet åtte budsjettspørsmål om rommet i 2014–2021. Før folketrygden er trukket fra, var det på om lag 280 milliarder kroner til sammen, eller 35 i året ([Finansministeren 2020, svar på spørsmål 1167](https://www.regjeringen.no/no/statsbudsjett/2021/statsbudsjettet-2021-svar-pa-budsjettsporsmal/id2765700/?expand=2781683)). Slik ble det brukt:
 
@@ -96,7 +114,7 @@ Siden er regnestykket ikke oppdatert. Høyre har spurt til hvert statsbudsjett s
 
 - **Meldingens makt over debatten** (Overton-vinduet, langtidsprogrammene, «enighetsmaskinen»): interessant, men mer tolkning enn fakta.
 - **At bommene har svekket politisk styring:** kan ikke vises med tallene.
-- **Skatt, arbeid og strømstøtte som egne poeng:** svakere eller mindre enn de ni.
+- **Skatt, arbeid og strømstøtte som egne poeng:** svakere eller mindre enn de ti.
 - **Arbeiderpartiets skifte fra 2021 til 2025:** holder, men er en politisk sak for seg.
 
 Belegget står i [historie-ramateriale.md](historie-ramateriale.md) og [svar-notater.md](svar-notater.md). Fortellingen er lagt til side i [historie-utkast.md](historie-utkast.md).

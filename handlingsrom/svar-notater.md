@@ -266,3 +266,56 @@ Hullet i 2060 går fra 5,8 ([Finansdepartementet 2026, NB 2027, s. 46](https://k
 *Vår vurdering:* Figuren støtter ikke at 4 prosent var galt, og heller ikke at 3 var det i 2017. Den viser at snitt over ti–femten år kan peke feil vei. Tallene bakover er derfor et svakt argument for å heve anslaget. Rentene er et bedre argument (punkt 10).
 
 **Forbehold:** Avkastningen er målt i utenlandsk valuta, slik regelen forutsetter. Kronekursen er ikke med. Startåret betyr noe: 2002 var et tapsår.
+
+## 13. To poeng om bufferen og regelen
+
+**Kort svar:** Begge holder i hovedsak. Bufferen har svak støtte i historien, og forsikring er det beste argumentet. Men den er ikke regnet ut som en forsikring. Metoden fra 2017 gir et høyere tall nå, også med forsiktige renter.
+
+### Bufferen
+
+| Snitt per år, prosent av fondet | Regelen | Uttak | Uttak med automatiske kriseutgifter |
+|---|---|---|---|
+| 2001–2017 | 4 | 3,5 | – |
+| 2018–2025 | 3 | 2,8 | 2,8 |
+
+*Vår beregning fra [data/utfall.csv](data/utfall.csv) og [data/fondsstrommer.csv](data/fondsstrommer.csv). Siste kolonne er det som faktisk ble overført fra fondet.*
+
+- **«Alltid» er litt for sterkt.** Snittet har ligget under, men uttaket var over regelen i 2002–2005, 2020 og 2021.
+- **Hvorfor gikk det bra?** Fondet vokste så fort at høyt uttak krympet av seg selv. Det skyldtes mye innbetaling og svakere krone. Fra ett årsskifte til det neste har fondet aldri falt mer enn 3 prosent i kroner, enda kjøpekraften falt 24 prosent i 2008 og 20 i 2022.
+- **Den hjelpen blir mindre.** Innbetalingen var 20 prosent av fondet i 2008 og 3 i 2025. Neste store fall kan derfor merkes på budsjettet.
+- **Departementet sier det samme.** Det er vanskelig å tallfeste bufferen fordi politikken «ikke har måttet tilpasse seg et stort fondsfall» ([Finansdepartementet 2025, arbeidsnotat 2025/2, PDF-side 14](https://www.regjeringen.no/contentassets/4555aa40fc5247de9473e99a5452fdfd/arbeidsnotat_2025_2.pdf#page=14)).
+- **Lite av bufferen er forsikring mot fall.** Uten treghet ved kutt når fondet faller, gjenstår 0,2 av 0,3 ([Finansdepartementet 2025, arbeidsnotat 2025/2, PDF-side 19](https://www.regjeringen.no/contentassets/4555aa40fc5247de9473e99a5452fdfd/arbeidsnotat_2025_2.pdf#page=19)). Resten gjelder kriser i Norge. Krisene i modellen faller ikke sammen med børsfall ([Finansdepartementet 2025, arbeidsnotat 2025/2, PDF-side 18](https://www.regjeringen.no/contentassets/4555aa40fc5247de9473e99a5452fdfd/arbeidsnotat_2025_2.pdf#page=18)).
+
+**Hva dekker 0,3 som forsikring?** Med dagens fond på 22 400 mrd. (vår beregning):
+
+| Fondet faller varig | Uttaket må ned uten buffer, mrd. i året | Med buffer |
+|---|---|---|
+| 10 % | 67 | 0 |
+| 20 % | 134 | 67 |
+| 30 % | 202 | 134 |
+
+*Utgangspunktet er 3 prosent uttak uten buffer og 2,7 med. Etter fallet er uttaket 3 prosent av det som er igjen.*
+
+*Vår vurdering:* Skal bufferen være en forsikring, bør Stortinget få vite hvor stort fall den skal dekke og hva den koster. I dag er svaret 10 prosent og 67 mrd. i året. Det er et politisk valg, ikke et modellresultat.
+
+### Regelen
+
+**Metoden i 2017:** Mork-utvalget leste obligasjonsavkastningen av markedsrentene og fikk 0–1 prosent ([Finansdepartementet 2017, Meld. St. 26 (2016–2017), PDF-side 41](https://www.regjeringen.no/contentassets/114c28f5daba461e95ed0f2ec42ebb47/no/pdfs/stm201620170026000dddpdfs.pdf#page=41)). Departementet så også på langsiktige renteanslag og valgte 0,5–1,0. Det la til 3 prosentenheter for aksjer ([Finansdepartementet 2017, Meld. St. 26 (2016–2017), PDF-side 42](https://www.regjeringen.no/contentassets/114c28f5daba461e95ed0f2ec42ebb47/no/pdfs/stm201620170026000dddpdfs.pdf#page=42)) og fikk «om lag 3 pst.» med 70 prosent aksjer ([Finansdepartementet 2017, Meld. St. 26 (2016–2017), PDF-side 43](https://www.regjeringen.no/contentassets/114c28f5daba461e95ed0f2ec42ebb47/no/pdfs/stm201620170026000dddpdfs.pdf#page=43)).
+
+**Samme metode nå:** 0,7 × 3 er 2,1. Obligasjonsavkastningen kommer i tillegg.
+
+| Forventning til obligasjoner | Prosent | Fondet |
+|---|---|---|
+| Departementet i 2017, midten | 0,75 | 2,85 |
+| Langsiktig realrente ut fra anslagene til USAs sentralbank ([St. Louis Fed 2026](https://www.stlouisfed.org/on-the-economy/2026/may/comparing-fomc-estimate-r-star-alternative-estimates)) | 1,2 | 3,3 |
+| Dagens tiårsrenter i flere land (punkt 10) | 2,3 | 4,4 |
+| Dagens tretti års realrente i USA ([Crowdfunded Wealth 2026](https://www.crowdfundedwealth.com/articles/tips-yields-december-2026-real-yield-curve-5-10-30-year-auctions)) | 3,2 | 5,3 |
+
+*Fondstallene er vår beregning. Rentetallene for i dag er fra søketreff og ikke åpnet i kilden.*
+
+- **Terskelen er lav.** Obligasjonene må ventes å gi 1,4 prosent for at svaret skal bli 3,5.
+- **Dette er ikke bare ett år.** Ekspertrådet beskriver «en betydelig reprising over de siste årene» etter nesten 40 år med fallende renter ([Ekspertrådet 2026, s. 30](https://kudos.dfo.no/dokument/61ad1de4-a1ab-44f4-9f57-d4ede2416c13/filer/f0fcb71a-e693-4886-869c-7497c57da28a.pdf#page=30)).
+
+**Sterkeste innvending:** Departementet skrev at anslaget skal være langsiktig og «ikke måtte justeres løpende» ([Finansdepartementet 2017, Meld. St. 26 (2016–2017), PDF-side 42](https://www.regjeringen.no/contentassets/114c28f5daba461e95ed0f2ec42ebb47/no/pdfs/stm201620170026000dddpdfs.pdf#page=42)). Og dyre aksjer kan bety at tillegget på 3 er for høyt. Sverdrup-modellen tar hensyn til prisingen og gir 3,5. Det er fortsatt over 3.
+
+*Vår vurdering:* Poengene styrker hverandre. Heves regelen til 3,5, kan bufferen beholdes, og uttaket i normale tider blir 3,2. Det er 112 mrd. mer i året enn i dag, og forsikringen står. Men dyre aksjer øker både faren for fall og verdien av en forsikring. Derfor bør de to tallene avgjøres hver for seg og åpent.

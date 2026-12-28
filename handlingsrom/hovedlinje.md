@@ -48,7 +48,7 @@ Mrd. kroner i hver meldings egne priser, så radene kan ikke legges sammen (funn
 | Samferdsel | 3 | 9 | 12 |
 | Alt annet | 62 | 83 | 66 |
 
-*Avlest fra figuren av oss, unntatt kunnskap og samferdsel i 2014–2021, som er oppgitt.* I 2014–2021 tok folketrygden 25 prosent og kommunene 21. I 2023–2026 har Ukraina-støtten tatt rundt 29 prosent (vår beregning, se poeng 9 i [poeng.md](poeng.md)). *Vår vurdering:* «Løpende forpliktelser og kriser» er dekkende. «Tilfeldig» er det ikke, for trygd og kommuner er villet velferd.
+*Avlest fra figuren av oss, unntatt kunnskap og samferdsel i 2014–2021, som er oppgitt.* I 2014–2021 tok folketrygden 25 prosent og kommunene 21. I 2023–2026 har Ukraina-støtten tatt rundt 29 prosent (vår beregning, se poeng 10 i [poeng.md](poeng.md)). *Vår vurdering:* «Løpende forpliktelser og kriser» er dekkende. «Tilfeldig» er det ikke, for trygd og kommuner er villet velferd.
 
 ## 3. Avpolitiseringen
 
