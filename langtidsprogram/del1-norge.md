@@ -2,7 +2,7 @@
 
 **Slik er dette laget**
 
-- **Lars** valgte spørsmålene, omfanget, hypotesen og formen. **KI (Claude, laget av Anthropic)** søkte, leste, telte og skrev utkastet. Ingen agenter er brukt, og ingen uavhengig leser har kontrollert teksten.
+- **Lars** valgte spørsmålene, omfanget, hypotesen og formen, og skaffet Einar Lies kronikk fra 2013, som endret svar 3 og 4. **KI (Claude, laget av Anthropic)** søkte, leste, telte og skrev utkastet. Ingen agenter er brukt, og ingen uavhengig leser har kontrollert teksten.
 - **Kontroll:** Alle siterte og gjengitte debattinnlegg er lest i originalteksten. Alle datoer er hentet fra dokumentene selv, bortsett fra valgdatoene (Wikipedia).
 - **Bare lest i utdrag:** Lie og Venneslan (2010), Thorsvik og Jensen (2002) og Thorsvik (2014) er lest gjennom søkeutdrag hos Nasjonalbiblioteket. Funn derfra er merket «utdrag».
 - **Lenker:** PDF-lenkene går til riktig side. Lenkene til Nasjonalbiblioteket kan bomme med en side.
@@ -11,9 +11,10 @@
 
 1. **Regjeringen Bondevik II ga ingen begrunnelse vi har funnet.** Skiftet ble varslet i én setning i nasjonalbudsjettet for 2004. Hvem som tok initiativet, er ikke dokumentert.
 2. **Hypotesen din holder ikke slik den er formulert.** Koalisjoner la fram tre langtidsprogrammer. Bondevik I hadde en plattform på 56 sider og startet likevel arbeidet med et nytt program.
-3. **Men plattformene og programmene henger sammen, trolig i motsatt rekkefølge.** Programmet mistet først politisk tyngde. Så overtok plattformene jobben. Det sier forskningen, men den bygger delvis på en aviskronikk.
-4. **Det som forsvant, var også opposisjonens verktøy.** Partier som ville regjere sammen, brukte behandlingen av programmet til å vise fram en felles plattform før valget.
-5. **Delingen i 1997 var ikke starten på perspektivmeldingen.** Den ga det mest politiske programmet i hele rekken, og i 2001 var delene slått sammen igjen.
+3. **Programmet var svekket lenge før plattformene ble lange.** Historikeren Einar Lie daterer [nedturen til slutten av 1970-tallet (Lie 2013)](http://www.aftenposten.no/meninger/Lang-tid-og-lite-ull-7121528.html). Den første lange plattformen kom [i 1989 (Askim og Karlsson 2022, PDF-s. 13)](https://hdl.handle.net/10852/92463).
+4. **En hovedsvakhet var tidspunktet.** Programmet kom rett før valget, og nye regjeringer la det bort. Plattformen kommer rett etter valget. Det kan forklare hvorfor den overtok (vår vurdering).
+5. **Det som forsvant, var også opposisjonens verktøy.** Partier som ville regjere sammen, brukte behandlingen av programmet til å vise fram en felles plattform før valget.
+6. **Delingen i 1997 var ikke starten på perspektivmeldingen.** Den ga det mest politiske programmet i hele rekken, og i 2001 var delene slått sammen igjen.
 
 ## 1. Hvorfor ble programmet erstattet?
 
@@ -37,12 +38,19 @@
 - **SV og Kystpartiet:** Meldingen ville vise at det [nesten ikke fantes rom for politisk styring (Finanskomiteen 2005, s. 8)](https://www.stortinget.no/globalassets/pdf/innstillinger/stortinget/2004-2005/inns-200405-139.pdf#page=8).
 - **Finansminister Per-Kristian Foss (H)** svarte at regjeringens svar lå i [den daglige politikken partiene var enige om (Stortinget 2005, s. 20)](https://www.stortinget.no/globalassets/pdf/referater/stortinget/2004-2005/s050317.pdf#page=20). Vi har ikke funnet at Foss avviste Aps forklaring.
 
+### Det historikeren Einar Lie mener
+
+- **Nedturen kom brått fra slutten av 1970-tallet,** i Norge og resten av Europa. Urolig økonomi veltet planene, og [reform ble viktigere enn plan (Lie 2013)](http://www.aftenposten.no/meninger/Lang-tid-og-lite-ull-7121528.html).
+- **Tidspunktet bidro sterkt til at programmene ble irrelevante.** De kom på slutten av stortingsperioden, og [mye arbeid gikk tapt når regjeringen skiftet (Lie 2013)](http://www.aftenposten.no/meninger/Lang-tid-og-lite-ull-7121528.html).
+- **Tre forhold ga et nytt og lengre perspektiv:** klima, pensjoner og aldring, og [statsfinansene (Lie 2013)](http://www.aftenposten.no/meninger/Lang-tid-og-lite-ull-7121528.html).
+- **Lie sier ikke hvorfor Bondevik II byttet dokument,** og nevner verken koalisjoner eller plattformer som årsak.
+
 ### Det vi antar (vår vurdering)
 
 Tre forhold trakk trolig i samme retning:
 
-- **Programmet hadde mistet tyngde.** Ifølge Einar Lie trodde få sent på 1980-tallet at det [var viktig for politikken (NOU 2015: 14, s. 146)](https://kudos.dfo.no/dokument/9a6d9cf5-1da0-4547-93b5-5e691ab683f1/filer/3685ce2c-6388-42ac-844c-faf316f9f85f.pdf#page=146).
-- **Finansdepartementet trengte et annet dokument.** Handlingsregelen og aldringen krevde beregninger over flere tiår, ikke en fireårsplan.
+- **Programmet hadde mistet tyngde.** Ifølge Lie trodde få sent på 1980-tallet at det [var viktig for politikken (NOU 2015: 14, s. 146)](https://kudos.dfo.no/dokument/9a6d9cf5-1da0-4547-93b5-5e691ab683f1/filer/3685ce2c-6388-42ac-844c-faf316f9f85f.pdf#page=146).
+- **Finansdepartementet trengte et annet dokument.** Handlingsregelen og aldringen krevde beregninger over flere tiår, ikke en fireårsplan. Det passer med Lies tre forhold.
 - **For en koalisjon var et program før valget mest risiko.** De tre partiene hadde allerede Sem-erklæringen og skulle til valg hver for seg.
 
 ## 2 og 3. Tid, tidspunkt, lengde og «regjeringen vil»
@@ -50,6 +58,8 @@ Tre forhold trakk trolig i samme retning:
 - **Varighet:** Alle de 13 programmene under dekket fire år. Et program for 1949–1952 [kom høsten 1948 (Statsministeren 1953)](https://www.nb.no/items/URN:NBN:no-nb_digistorting_1953_part2_vol-c?page=256) og er ikke talt.
 - **Tidspunkt:** Alle 13 kom om våren i et valgår, 4,5 til 7 måneder før valget (vår beregning). De gjaldt altså perioden *etter* valget.
 - **Dette endret seg ikke med perspektivmeldingen:** Fire av seks meldinger kom også i valgåret, i januar–mars. Unntakene er 2004 og 2024.
+- **Regjeringen skiftet ofte rett etterpå:** Seks av de ti programmene fra 1965 til 2001 ble fulgt av et regjeringsskifte samme høst: 1965, 1973, 1981, 1989, 1997 og 2001 (vår beregning, etter [Lie 2013](http://www.aftenposten.no/meninger/Lang-tid-og-lite-ull-7121528.html) og [Askim og Karlsson 2022, tabell 1](https://hdl.handle.net/10852/92463)).
+- **Lie oppgir årstall som avviker fra dokumentene.** Flere programmer dateres til året før valget. Dokumentene er datert i selve valgåret, og vi bruker dem. Det styrker poenget hans.
 - **Horisonten vokste lenge før 2004:** Programmet fra 1969 hadde [perspektivanalyser fram mot 1990 (Finansdepartementet 1969)](https://www.nb.no/items/URN:NBN:no-nb_digibok_2016042848020?page=12). Programmet fra 2001 så ofte mot 2050 (vår beregning).
 
 «Tetthet» er antall «regjeringen vil» per 10 000 ord. Alt i tabellen er vår beregning. **K** er koalisjon.
@@ -100,24 +110,30 @@ Tre forhold trakk trolig i samme retning:
 - **Alle seks perspektivmeldingene kom fra koalisjoner** (vår beregning). De rødgrønne overtok i 2005 og beholdt formen.
 - **Sentrumsprosjektet i 2001 strandet.** KrF, Sp og V skrev 33 sider felles merknader til programmet før valget. [Det ble det ingen regjering av (Stortinget 2002, s. 36)](https://www.stortinget.no/globalassets/pdf/referater/stortinget/2001-2002/s020409.pdf#page=36), sa Foss.
 
+- **Plattformen løste programmets svakhet (vår vurdering).** Den forhandles fram etter valget, av dem som faktisk skal styre, og gjelder fra første dag.
+
 ### Taler imot
 
 - **Koalisjoner laget også langtidsprogrammer,** i 1969, 1973 og 1985.
 - **Bondevik I hadde den lengste plattformen til da,** og startet likevel arbeidet med [et nytt program (Finansdepartementet 1999, s. 11)](https://kudos.dfo.no/dokument/139840f2-f132-471f-8851-555dd2c0de09/filer/be8503e2-042d-44ad-81cf-75d0eb310d0b.pdf#page=11). Det er det sterkeste motbeviset.
 - **Programmet og plattformen var ikke bare konkurrenter.** Fellesmerknader til programmet ble grunnlag for samarbeidsavtaler i 1981, 1989 og [1997 (Karlsson 2017, PDF-s. 45–56)](https://nva.sikt.no/registration/019c92d88f61-0e98bea2-646f-45f3-84bb-93b8135782de). I 1997 skrev sentrum at merknaden viste vilje til å forhandle om [en politisk plattform (Finanskomiteen 1997, kap. 8)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/1996-1997/inns-199697-211/8/).
 - **Det var delvis meningen.** Ett av målene med programmene var å gjøre det [lettere for opposisjonen å vise fram alternativer (Store norske leksikon u.å.)](https://snl.no/Per_Schreiner).
-- **Tapet av tyngde kom først.** Lie daterer det til 1980-tallet, da de fleste regjeringene kom fra ett parti.
+- **Tapet av tyngde kom først.** Lie daterer starten til [slutten av 1970-tallet (Lie 2013)](http://www.aftenposten.no/meninger/Lang-tid-og-lite-ull-7121528.html). Da styrte Ap alene, og den første regjeringsavtalen kom [først i 1983 (Askim og Karlsson 2022, PDF-s. 13)](https://hdl.handle.net/10852/92463).
+- **Regjeringsskifter svekket programmet også uten koalisjoner.** I 1973 og 1981 overtok ett parti alene. I de fire andre skiftene overtok en koalisjon.
+- **Forskningen har en svak lenke.** Askim og Karlsson viser til Lies kronikk for at programmene mistet betydning. Koblingen til plattformene står ikke hos Lie.
 - **Varselet i 2003 handlet om budsjettet,** ikke om regjeringens arbeidsform.
 
 ### Vår vurdering
 
-**En smalere hypotese passer bedre:** Da Bondevik II skulle bestemme seg, var programmet alt svekket, plattformen fantes, og Finansdepartementet trengte langsiktige budsjettall. Koalisjonen gjorde det lett å slippe programmet. Den var neppe grunnen alene.
+**En smalere hypotese passer bedre:** Programmet hadde vært svekket i over 20 år, blant annet fordi det kom på feil tidspunkt. Da Bondevik II skulle bestemme seg, fantes plattformen, og Finansdepartementet trengte langsiktige budsjettall. Koalisjonen gjorde det lett å slippe programmet. Den var neppe grunnen alene.
 
 **En test finnes nå.** Ap har styrt alene [siden februar 2025 (Wikipedia u.å.)](https://no.wikipedia.org/wiki/Jonas_Gahr_St%C3%B8res_regjering). Kommer det ikke et politisk langtidsprogram fram mot 2029, svekker det forklaringen om koalisjoner ytterligere.
 
 ## Betydning for del 2
 
 - **Mot hypotesen om Norge:** Langtidsprogrammet var aldri noe sterkt styringsverktøy. Det var i praksis [ingen klar kobling til budsjettene (Thorsvik 2014, utdrag)](https://www.nb.no/items/URN:NBN:no-nb_digibok_2018013048144?page=101), og langtidsbudsjettene ble avviklet etter 1985 fordi [nytten ikke forsvarte kostnaden (Finansdepartementet 2003b, s. 113)](https://kudos.dfo.no/dokument/23aed74a-7450-44b3-888c-fbf3b431b8ed/filer/4f4f6349-3e8f-43a1-8cb2-e0c2cd59b624.pdf#page=113). Norge mistet et sted å *vise fram* langsiktig politikk, mer enn et sted å *bestemme* den.
+- **Også mot:** Lie beskriver nedturen for langtidsplanlegging som [felles for Vest-Europa (Lie 2013)](http://www.aftenposten.no/meninger/Lang-tid-og-lite-ull-7121528.html). Del 2 må vise om Norge likevel skiller seg ut.
+- **Nytt spørsmål til hvert land:** Når i valgperioden kommer dokumentet, og overlever det et regjeringsskifte?
 - **For hypotesen:** I 2003 vurderte Norge flerårige rammer og sa nei. Det valget kan bety mer for politisk styring enn navnebyttet, og bør sammenlignes med de andre landene.
 
 ## Det vi ikke vet
@@ -128,7 +144,7 @@ Tre forhold trakk trolig i samme retning:
 
 ## Ikke åpnet eller bare delvis lest
 
-- [Lie, E. (2013). Lang tid og lite ull. Aftenposten](http://www.aftenposten.no/meninger/Lang-tid-og-lite-ull-7121528.html). Avis, ikke forsøkt åpnet. **Viktigst å lese:** Forskernes påstand om at programmet mistet tyngde, bygger på den.
+- Lie, E. (3. april 2017), kommentar i Aftenposten om at langtidsperspektiv og politikk [henger dårlig sammen](https://www.google.com/search?q=Einar+Lie+Aftenposten+2017+langtidsperspektivet+korttidsplaner+politikk). Ikke lest. **Viktigst å lese nå:** Den gjelder hypotesen i del 2 direkte.
 - [Lie, E. og Venneslan, C. (2010). *Over evne*. Pax](https://www.nb.no/items/URN:NBN:no-nb_digibok_2019081207078?page=412). Bare utdrag. Boken dekker 1965–1992, og fulltekst krever Nasjonalbiblioteket.
 - [Thorsvik, J. (2014), kapittel 3 i *En strategisk offentlig sektor*](https://www.nb.no/items/URN:NBN:no-nb_digibok_2018013048144?page=101). Bare utdrag. Boken sier at kapitlet hjelper oss å forstå hvorfor regjeringen endret planleggingen.
 - [Thorsvik, J. og Jensen (2002). Regjeringens 4-årige langtidsprogram i Norge 1945–2005](https://www.nb.no/items/URN:NBN:no-nb_digibok_2011060806106?page=20). Bare utdrag. Kan leses med norsk IP-adresse.
@@ -142,7 +158,7 @@ Tre forhold trakk trolig i samme retning:
 
 - **Høy vekt, offisielle dokumenter:** budsjettdokumentene, programmene, perspektivmeldingene, innstillingene og referatene.
 - **Høy vekt, fagfellevurdert:** Askim, J. og Karlsson, B. R. (2022), *Tidsskrift for samfunnsforskning*.
-- **Middels vekt:** Karlsson (2017), masteroppgave ved UiO. NOU 2015: 14 siterer Lie (2010). Lie og Venneslan (2010) og Thorsvik (2014) er bare lest i utdrag.
+- **Middels vekt:** [Lie (2013)](http://www.aftenposten.no/meninger/Lang-tid-og-lite-ull-7121528.html), kronikk av medforfatteren av *Over evne*, lest i sin helhet fra Lars' skjermbilder. Karlsson (2017), masteroppgave ved UiO. NOU 2015: 14 siterer Lie (2010). Lie og Venneslan (2010) og Thorsvik (2014) er bare lest i utdrag.
 - **Lav vekt:** Store norske leksikon og Wikipedia, der Wikipedia er brukt til [valgdatoer](https://no.wikipedia.org/wiki/Stortingsvalg) og dagens regjering.
 - **Koalisjoner til og med 2021** følger tabell 1 hos [Askim og Karlsson (2022, PDF-s. 5)](https://hdl.handle.net/10852/92463).
 - **Tellingen** kan kjøres på nytt med `hent_tekst.py` og `telling2.py`. Alle tall ligger i `telling2.csv`.
