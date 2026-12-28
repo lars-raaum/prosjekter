@@ -16,6 +16,7 @@ Samlerepo for småprosjekter. Én mappe per prosjekt.
 | `cabin-checkers` | DNT søn/tir 06:00 og tir 13:00, Lågøya daglig 06:30 | Varsler på e-post når en hytte er ledig. Datoer i `cabin-checkers/config.json` |
 | `sporretime-oppsummering` | Onsdager hver halvtime 11–19.30, tar igjen tapte dager | Oppsummering av muntlig spørretime fra Stortingets referat, laget med Claude. Se `sporretime-oppsummering/PLAN.md` |
 | `handlingsrom` | Kjøres for hånd | Analyse: nasjonalbudsjettenes anslag på handlingsrommet mot utfallet, 2002–2027. Se `handlingsrom/README.md` |
+| `langtidsprogram` | Kjøres for hånd | Overlevering til ny analyse: fra langtidsprogram til perspektivmelding, og hva andre land gjør. Se `langtidsprogram/overlevering.md` |
 
 Test en jobb uten å sende e-post: `cd weather-bot && npm ci && npm run dry-run`, eller trykk "Run workflow" i Actions med `dry_run` avkrysset.
 
