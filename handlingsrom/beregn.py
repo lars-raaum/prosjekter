@@ -135,3 +135,6 @@ if __name__ == '__main__':
     u = periode(2013, 2025); dem = 5 * D27[2013] / D27[2024]   # demografi 5 mrd. 2024-kroner per år (PM 2024 tab. 7.1)
     print('PM 2013: anslag 5 mrd. Målt 2013-2025 etter demografi:', round(u['skatt'] + u['fond'] - u['folketrygd'] - dem, 1), 'uten Ukraina:', round(u['skatt'] + u['fond_rens'] - u['folketrygd'] - dem, 1),
           '| PM 2024s tall for 2011-2019 (22 - 5 mrd. 2024-kroner):', round(17 * D27[2013] / D27[2024], 1))
+    # Hva rommet ble brukt til etter 2022: brutto rom (skatt før regelendringer + fond), 2021-kroner, samlet 2023-2026
+    u = periode(2022, 2026, 2021); br = 4 * (u['skatt'] + u['fond'])
+    print('Bruk av brutto rom 2023-2026, mrd. 2021-kroner:', round(br), {k: (round(4 * v), f'{400 * v / br:.0f} %') for k, v in {'folketrygd': u['folketrygd'], 'Ukraina': uk, 'skattelette': u['skatt'] - u['skatt_brutto']}.items()})

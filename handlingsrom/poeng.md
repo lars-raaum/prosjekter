@@ -1,10 +1,10 @@
-# Åtte poeng om handlingsrommet
+# Ni poeng om handlingsrommet
 
 ## Slik er dette laget
 
 - **Lars** ba om separate, faktabaserte poeng i stedet for én fortelling. **KI (Claude)** valgte ut og skrev poengene fra det kontrollerte materialet.
-- Hvert poeng kan leses og brukes alene. Rekkefølgen er *vår vurdering* av hvor godt de står seg.
-- **Uavhengig faktasjekk (28. desember 2026):** En kontrollør (KI) som ikke hadde skrevet teksten, sjekket rundt 80 påstander mot kildene. 59 var bekreftet, 16 upresise, 1 feil og 4 ikke kontrollert. Feilen og de upresise er rettet. Den ene feilen gjaldt poeng 2, der 47 og 29 milliarder er rettet til 39 og 25. Rettelsene er ikke sjekket på nytt av kontrolløren. Ikke kontrollert: tallene for skattelettelser i 2024–2026 i poeng 2 og deler av tallgrunnlaget for årsakene i poeng 1.
+- Hvert poeng kan leses og brukes alene. Rekkefølgen i 1–8 er *vår vurdering* av hvor godt de står seg.
+- **Uavhengig faktasjekk (28. desember 2026):** En kontrollør (KI) som ikke hadde skrevet teksten, sjekket rundt 80 påstander mot kildene. 59 var bekreftet, 16 upresise, 1 feil og 4 ikke kontrollert. Feilen og de upresise er rettet. Den ene feilen gjaldt poeng 2, der 47 og 29 milliarder er rettet til 39 og 25. Rettelsene er ikke sjekket på nytt av kontrolløren, og poeng 9 kom til etterpå og er ikke uavhengig kontrollert. Ikke kontrollert: tallene for skattelettelser i 2024–2026 i poeng 2 og deler av tallgrunnlaget for årsakene i poeng 1.
 - «Rommet» er veksten per år i skatt og oljepenger når folketrygden er betalt. Der også utgifter til en eldre befolkning eller forsvar er trukket fra, står det.
 
 ## 1. De fem første meldingene undervurderte alle Oljefondet
@@ -70,11 +70,31 @@ Meldingen kaller selv utviklingen «et markert brudd med utviklingen de siste 40
 
 **Forbehold:** 0,1 er en forutsetning, ikke et vedtak. Alternativene i meldingen er ulikt store, og ikke alle forutsetninger er prøvd. Hullet på 6,2 er senere justert til 5,8 ([Finansdepartementet 2026, NB 2027, s. 46](https://kudos.dfo.no/dokument/a2ec6469-27ca-4e9a-8be3-66620699936c/filer/a2ec646a-70ed-4fb2-a464-766929a981b2.pdf#page=46)). Tjenestene kan også bli bedre med mer effektiv drift.
 
+## 9. I 2014–2021 gikk en tredel av rommet til det oljepengene skulle brukes til
+
+I 2001 ville Stortinget at pengene skulle gå til infrastruktur, kunnskap og skattelettelser som gir vekst ([Finansdepartementet 2020, NB 2021, s. 57](https://kudos.dfo.no/dokument/acc500ab-ebb2-41bd-b957-6f17fa25de2e/filer/bc2d3b3a-af22-4c41-9362-c0e26f82d105.pdf#page=57)). Høsten 2020 stilte Arbeiderpartiet åtte budsjettspørsmål om rommet i 2014–2021. Før folketrygden er trukket fra, var det på om lag 280 milliarder kroner til sammen, eller 35 i året ([Finansministeren 2020, svar på spørsmål 1167](https://www.regjeringen.no/no/statsbudsjett/2021/statsbudsjettet-2021-svar-pa-budsjettsporsmal/id2765700/?expand=2781683)). Slik ble det brukt:
+
+| Formål | Andel | Mrd. kroner |
+|---|---|---|
+| Folketrygden | 25 % | 70 |
+| Kommunene | 21 % | 60 |
+| Kunnskap | 11,6 % | 32 |
+| Samferdsel | 11,5 % | 32 |
+| Skattelettelser | 10 % | 29,5 |
+
+*Andelene er fra [Finansdepartementet 2020, NB 2021, s. 57](https://kudos.dfo.no/dokument/acc500ab-ebb2-41bd-b957-6f17fa25de2e/filer/bc2d3b3a-af22-4c41-9362-c0e26f82d105.pdf#page=57) og skattebeløpet fra ([Finansministeren 2020, svar på spørsmål 1173](https://www.regjeringen.no/no/statsbudsjett/2021/statsbudsjettet-2021-svar-pa-budsjettsporsmal/id2765700/?expand=2775004)). De andre beløpene er vår beregning, i 2021-kroner.*
+
+Kunnskap, samferdsel og skattelettelser tok altså rundt 33 prosent. Kommunene fikk 21 prosent, mot 38 i 2006–2013 ([Finansministeren 2020, svar på spørsmål 1169](https://www.regjeringen.no/no/statsbudsjett/2021/statsbudsjettet-2021-svar-pa-budsjettsporsmal/id2765700/?expand=2777688)).
+
+Siden er regnestykket ikke oppdatert. Høyre har spurt til hvert statsbudsjett siden, og departementet viser til beregningen fra høsten 2021, senest for 2027 ([Finansministeren 2026, svar på spørsmål 13](https://www.regjeringen.no/no/statsbudsjett/2027/svar-pa-budsjettsporsmal/id3173018/?expand=3187438)). Av rommet i 2023–2026 har støtten til Ukraina tatt rundt 29 prosent og folketrygden 21, mens skattelettelser har tatt omtrent null (vår beregning, [data/utfall.csv](data/utfall.csv)).
+
+**Forbehold:** Postene overlapper, for kommunenes kunnskap og samferdsel er med to steder. De kan derfor ikke summeres. Minst 20 prosent er ikke fordelt på formål. Formålene er vidt definert, og departementet har ikke vurdert om pengene faktisk ga vekst.
+
 ## Holdt utenfor
 
 - **Meldingens makt over debatten** (Overton-vinduet, langtidsprogrammene, «enighetsmaskinen»): interessant, men mer tolkning enn fakta.
 - **At bommene har svekket politisk styring:** kan ikke vises med tallene.
-- **Skatt, arbeid og strømstøtte som egne poeng:** svakere eller mindre enn de åtte.
+- **Skatt, arbeid og strømstøtte som egne poeng:** svakere eller mindre enn de ni.
 - **Arbeiderpartiets skifte fra 2021 til 2025:** holder, men er en politisk sak for seg.
 
 Belegget står i [historie-ramateriale.md](historie-ramateriale.md) og [svar-notater.md](svar-notater.md). Fortellingen er lagt til side i [historie-utkast.md](historie-utkast.md).
