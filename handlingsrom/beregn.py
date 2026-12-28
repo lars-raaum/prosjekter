@@ -126,6 +126,9 @@ if __name__ == '__main__':
           'avvik uten korona/Ukraina', round(n22['handlingsrom_utfall_uten_korona_ukraina'] - n22['handlingsrom_anslag'], 1), '->', round(n22['handlingsrom_utfall_uten_korona_ukraina'] - n22['handlingsrom_anslag'] + d, 1))
     print('\nBro over pandemien, 2019-2027 i 2019-kroner:', {k: round(x, 1) for k, x in periode(2019, 2027).items()})
     print('Samme i 2027-kroner:', {k: round(x, 1) for k, x in periode(2019, 2027, 2027).items()})
+    # Departementet regner veksten inn i det første året (2011-2019 = fra 2010 til 2019, jf. 12 mrd. i PM 2021 s. 185). 2023-2026 er da vekst fra 2022.
+    u = periode(2022, 2026, 2021); uk = vekst27({y: UKR.get(y, 0) for y in D27}, 2022, 2026, 2021); rom = u['skatt'] + u['fond'] - u['folketrygd']
+    print('PM 2021: anslag 4 mrd. 2021-kroner. Målt 2022-2026:', round(rom, 1), 'uten Ukraina:', round(rom - uk, 1), '| snitt 2023-2030 uten mer vekst etter 2026:', round(rom / 2, 1), round((rom - uk) / 2, 1))
     print('PM 2024s sammenligning, 2011-2019:', round(vekst(UND, 2011, 2019, 2024), 1))
     print()
     for r in rad3: print(' | '.join(str(x) for x in r.values()))

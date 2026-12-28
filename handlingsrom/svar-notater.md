@@ -51,7 +51,7 @@
 «Rekord» stemmer bare med presisering:
 
 - **Oljepengebruken: ja, og «noen gang» holder.** 12,7 prosent av økonomien i 2026 ([Finansdepartementet 2026, NB 2027, s. 40](https://kudos.dfo.no/dokument/a2ec6469-27ca-4e9a-8be3-66620699936c/filer/a2ec646a-70ed-4fb2-a464-766929a981b2.pdf#page=40)). Før 2025 var rekorden pandemiåret 2020, med 10,6 ([data/utfall.csv](data/utfall.csv)). Før handlingsregelen var toppen i overkant av 7 prosent, tidlig på 1990-tallet ([Finansdepartementet 2004, PM 2004, s. 120](https://kudos.dfo.no/dokument/d88fd190-8dc6-4b09-adec-261621df4d4a/filer/5f51a661-8984-468f-8272-726fca93bf27.pdf#page=120)). På 1970- og 1980-tallet lå underskuddet uten oljeinntekter på det høyeste rundt 6–6,5 prosent (avlest av oss i figur, [Finansdepartementet 2004, PM 2004, s. 64](https://kudos.dfo.no/dokument/d88fd190-8dc6-4b09-adec-261621df4d4a/filer/5f51a661-8984-468f-8272-726fca93bf27.pdf#page=64)).
-- **Handlingsrommet: ja, med Ukraina.** 52 mrd. i året for 2023–2026 er høyere enn i noen treårsperiode siden 2001. **Uten Ukraina: nei.** Da er det 32, mot 43 i 2013–2016 (vår beregning, 2023-kroner).
+- **Handlingsrommet: ja, med Ukraina.** 52 mrd. i året fra 2023 til 2026 er høyere enn i noen treårsperiode siden 2001. **Uten Ukraina: nei.** Da er det 32, mot 43 i 2013–2016 (vår beregning, 2023-kroner).
 
 **Lars’ valg:** «Rommet var null. Fem år senere brukte Norge mer oljepenger enn noen gang.» Tillegget «mer enn under pandemien» kan stå, men trengs ikke.
 
