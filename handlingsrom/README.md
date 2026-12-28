@@ -16,7 +16,7 @@ Hovedlinjen til Lars, prøvd punkt for punkt mot funnene, står i [hovedlinje.md
 
 Mønsteret gjentok seg etter 2019. Leddene i nasjonalbudsjettet for 2019 summerer til at rommet skulle vokse med rundt 7 mrd. i året. Fram til 2027 vokser det med rundt 19 mrd. i året uten Ukraina-støtten og 26 mrd. med den (2019-kroner). Igjen er forklaringen et større fond, ikke en høyere uttaksprosent.
 
-**Perspektivmeldingene bommet mest.** Alle fem fra 2004 til 2021 ventet et mye mindre oljefond enn det ble: 1,7–3,3 ganger fastlandsøkonomien ved utgangen av 2025, mot 4,8 i virkeligheten. PM 2004 bommet på oljeprisen. PM 2009 og PM 2013 bommet mest på børs og krone, og PM 2017 og PM 2021 mest på innbetalingene, som skjøt i været med gassprisene i 2022 og 2023. PM 2021 er det groveste tilfellet: 4 mrd. i året i handlingsrom, mot rundt 52 så langt, eller 32 uten Ukraina-støtten (2023-kroner, 47 og 29 i 2021-kroner). Skatt og folketrygd traff godt i den meldingen, så hele bommen er oljepenger. Tallet ble likevel stående uendret i over tre år. PM 2024 ligger foreløpig nærmere: Fondet er 10 prosent større enn ventet.
+**Perspektivmeldingene bommet mest.** Alle fem fra 2004 til 2021 ventet et mye mindre oljefond enn det ble: 1,7–3,3 ganger fastlandsøkonomien ved utgangen av 2025, mot 4,8 i virkeligheten. PM 2004 bommet på oljeprisen. PM 2009 og PM 2013 bommet mest på børs og krone, og PM 2017 og PM 2021 mest på innbetalingene, som skjøt i været med gassprisene i 2022 og 2023. PM 2021 er det groveste tilfellet: 4 mrd. i året i handlingsrom, mot rundt 39 så langt, eller 25 uten Ukraina-støtten (2021-kroner). Skatt og folketrygd traff godt i den meldingen, så hele bommen er oljepenger. Tallet ble likevel stående uendret i over tre år. PM 2024 ligger foreløpig nærmere: Fondet er 10 prosent større enn ventet.
 
 **På inntekten bommet meldingene motsatt vei.** PM 2009 ventet 1,7 prosent årlig vekst i fastlands-BNP per innbygger, og det ble 0,9. De to siste meldingene før 2024 traff nesten på tidelen. Inndekningsbehovet i 2060 falt fra 8 til 3¼ prosent da pensjonsreformen ble lagt inn i 2009, men var tilbake på 6 i 2013. *Vår vurdering:* Reformen forklarer nedgangen i 2060, men ikke 2030-tallet og ikke at hullet vokste igjen (funn 33).
 
@@ -124,7 +124,7 @@ Mrd. kroner per år i startårets priser, anslag → utfall uten koronatiltak 20
 | NB 2020 | 2020–2023 | 13,5 → 11,0 | 2,0 → 21,6 (−16,6) | 9,2 → 11,4 | 6,3 → 21,2 (−17,0) |
 | NB 2021 | 2021–2024 | 13,0 → 11,1 | 4,5 → 29,8 (4,3) | 8,2 → 10,6 | 9,3 → 30,3 (4,8) |
 | NB 2022 | 2022–2025 | 10,0 → 13,3 | 4,0 → 20,6 (40,7) | 8,6 → 10,9 | 5,4 → 23,0 (43,0) |
-| PM 2021 | 2023–2026 | 11,1 → 9,8 | 5,0 → 33,7 (53,5) | 12,2 → 11,9 | 3,9 → 31,7 (51,5) |
+| PM 2021 | 2022–2026 | 10,5 → 10,0 | 4,7 → 27,3 (42,3) | 11,6 → 11,0 | 3,7 → 26,2 (41,2) |
 | PM 2024 | 2024–2027 | 14,0 → 7,8 | 20,0 → 28,1 (45,0) | 10,0 → 12,2 | 24,0 → 23,7 (40,6) |
 
 \* PM 2017 tallfester bare fondsbruken. Skatt og folketrygd er lånt fra NB 2017, så summen er vår, ikke meldingens.
@@ -141,7 +141,7 @@ Handlingsrommet oppgis som vekst per år. Veksten hoper seg opp: 4 mrd. i året 
 | NB 2020 | 2020 → 2023 | 19 | 64 | −51 |
 | NB 2021 | 2021 → 2024 | 28 | 91 | 14 |
 | NB 2022 | 2022 → 2025 | 16 | 69 | 129 |
-| PM 2021 | 2023 → 2026 | 12 | 95 | 154 |
+| PM 2021 | 2022 → 2026 | 15 | 105 | 165 |
 | PM 2024 | 2024 → 2027 | 72 | 71 | 122 |
 
 *Vår beregning:* årlig handlingsrom ganger antall år. Et engangskutt virker motsatt: Faller en utgift med 50 mrd. over tre år, øker handlingsrommet med 17 mrd. i året i de tre årene, og så ikke mer.
@@ -171,7 +171,7 @@ Departementets svar på budsjettspørsmål for 2008–2027 følger det samme mø
 | NB 2020 ([s. 54](https://kudos.dfo.no/dokument/7a21a304-6e44-4890-82aa-6ec6879f7f96/filer/d558dcb7-3064-4059-aceb-98d0f10ce94b.pdf#page=54)) | 2020–2023 | 3,5 → 4,2 | 2,8 → 17,0 (−21,2) |
 | NB 2021 ([s. 63](https://kudos.dfo.no/dokument/acc500ab-ebb2-41bd-b957-6f17fa25de2e/filer/bc2d3b3a-af22-4c41-9362-c0e26f82d105.pdf#page=63)) | 2021–2024 | 3,0 → 4,3 | 6,3 → 26,0 (0,5) |
 | NB 2022 ([s. 68](https://kudos.dfo.no/dokument/84b7e4cd-4a2c-40cf-a948-78a0baa15492/filer/252f5201-56e9-44c8-82d3-88cbe5bac16e.pdf#page=68)) | 2022–2025 | 4,0 → 4,6 | 1,4 → 18,4 (38,5) |
-| PM 2021 | 2023–2026 | 4,4 → 4,8 | −0,6 → 26,9 (46,7) |
+| PM 2021 | 2022–2026 | 4,2 → 4,6 | −0,5 → 21,7 (36,7) |
 | PM 2024 | 2024–2027 | 5,0 → 5,0 | 19,0 → 18,7 (35,6) |
 
 NB 2019–2022 oppgir ikke prisår for demografi, så vi regner i budsjettårets priser. NB 2021 skriver «i overkant av 3 mrd.», som vi regner som 3. Summene etter demografi er våre, ikke meldingenes.
@@ -293,7 +293,7 @@ Målt i kroner ser bommen slik ut. Ventet fond er regnet om til 2025-kroner med 
 
 ### PM 2021: tallet som ble stående
 
-**17. Hele bommen i PM 2021 var oljepenger.** Meldingen ventet at handlingsrommet skulle vokse med 4 mrd. i året i 2023–2030, mot 21 mrd. i 2011–2019 ([Finansdepartementet 2021, PM 2021, s. 185](https://www.regjeringen.no/contentassets/91bdfca9231d45408e8107a703fee790/no/pdfs/stm202020210014000dddpdfs.pdf#page=185)). For 2023–2026 får vi rundt 39 mrd. i 2021-kroner, som de 4 mrd. er oppgitt i, eller 25 uten Ukraina-støtten. Støtten er med, for den er ekte penger brukt innenfor handlingsregelen. Skatt og folketrygd ble omtrent som ventet, mens fondsbruken økte med 40 mrd. i året, mot ventet 3–6. Perioden er ikke over, men selv om rommet ikke vokser mer etter 2026, blir snittet fram til 2030 rundt 20 mrd., eller 12 uten Ukraina-støtten. *Rettet:* Vi oppga tidligere 47 og 29 (52 og 32 i 2023-kroner). De tallene måler bare veksten fra 2023 til 2026. Departementet regner også med veksten inn i det første året, altså fra 2022. Tabellene over bruker fortsatt den første målemåten.
+**17. Hele bommen i PM 2021 var oljepenger.** Meldingen ventet at handlingsrommet skulle vokse med 4 mrd. i året i 2023–2030, mot 21 mrd. i 2011–2019 ([Finansdepartementet 2021, PM 2021, s. 185](https://www.regjeringen.no/contentassets/91bdfca9231d45408e8107a703fee790/no/pdfs/stm202020210014000dddpdfs.pdf#page=185)). For 2023–2026 får vi rundt 39 mrd. i 2021-kroner, som de 4 mrd. er oppgitt i, eller 25 uten Ukraina-støtten. Støtten er med, for den er ekte penger brukt innenfor handlingsregelen. Skatt og folketrygd ble omtrent som ventet, mens fondsbruken økte med 40 mrd. i året, mot ventet 3–6. Perioden er ikke over, men selv om rommet ikke vokser mer etter 2026, blir snittet fram til 2030 rundt 20 mrd., eller 12 uten Ukraina-støtten. *Rettet:* Vi oppga tidligere 47 og 29 (52 og 32 i 2023-kroner). De tallene målte bare veksten fra 2023 til 2026. Departementet regner også med veksten inn i det første året, altså fra 2022. I tabellene over står tallene i 2022-kroner: 41 og 26.
 
 **18. Usikkerheten var større enn selve tallet.** Meldingen skrev at fondet i to av tre år kan svinge med opp mot 10 prosent, eller 1 100 mrd. ([Finansdepartementet 2021, PM 2021, s. 181](https://www.regjeringen.no/contentassets/91bdfca9231d45408e8107a703fee790/no/pdfs/stm202020210014000dddpdfs.pdf#page=181)). *Vår beregning:* Tre prosent av det er 33 mrd., åtte ganger det årlige handlingsrommet meldingen oppga. Likevel sto det ett tall i tabellen. Bare fondsbruken hadde et spenn, 3–6 mrd., og det gjaldt to måter å bruke pengene på, ikke usikkerheten om fondet ([Finansdepartementet 2021, PM 2021, s. 180](https://www.regjeringen.no/contentassets/91bdfca9231d45408e8107a703fee790/no/pdfs/stm202020210014000dddpdfs.pdf#page=180)).
 
