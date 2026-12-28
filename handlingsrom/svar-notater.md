@@ -240,25 +240,27 @@ Hullet i 2060 går fra 5,8 ([Finansdepartementet 2026, NB 2027, s. 46](https://k
 
 *Vår vurdering:* Et halvt prosentpoeng avgjør om de neste årene ser ut som kutt eller vekst. Fortegnet på rommet hviler altså på et anslag departementet ikke har endret siden 2017, og vi har ikke funnet at det har vurdert det på nytt. Det bør meldingen vise. Men høyere avkastning løser ikke 2060 alene.
 
-## 12. Faktisk realavkastning mot handlingsregelen
+## 12. Faktisk realavkastning og uttak mot handlingsregelen
 
-**Kort svar:** Fondet har gitt 4,5 prosent i året fra 2002 til 2025. Handlingsregelen ventet 4 til og med 2017 og 3 etterpå. Men de første årene traff anslaget godt. Gevinsten kom etter at det ble satt ned (vår beregning, [realavkastning.py](realavkastning.py)).
+**Kort svar:** Fondet har gitt 4,5 prosent i året fra 2002 til 2025. Handlingsregelen ventet 4 til og med 2017 og 3 etterpå. Men de første årene traff anslaget godt. Gevinsten kom etter at det ble satt ned. Uttaket har i snitt vært 3,3 prosent, lavere enn både regelen og avkastningen (vår beregning, [realavkastning.py](realavkastning.py)).
 
-![Realavkastning per år mot handlingsregelens forventning](figur-realavkastning.svg)
+![Realavkastning og faktisk uttak per år mot handlingsregelen](figur-realavkastning.svg)
 
 ![Hundre kroner fra 2001, faktisk og forventet](figur-realavkastning-samlet.svg)
 
-| Periode | Forventet per år | Faktisk per år |
-|---|---|---|
-| 2002–2016, før anslaget ble satt ned | 4 | 3,8 |
-| 2002–2017, hele perioden med 4 prosent | 4 | 4,3 |
-| 2018–2025, med 3 prosent | 3 | 4,8 |
-| **2002–2025** | **3,7** | **4,5** |
+| Periode | Handlingsregelen | Realavkastning | Uttak |
+|---|---|---|---|
+| 2002–2016, før anslaget ble satt ned | 4 | 3,8 | 3,5 |
+| 2002–2017, hele perioden med 4 prosent | 4 | 4,3 | 3,5 |
+| 2018–2025, med 3 prosent | 3 | 4,8 | 2,8 |
+| **2002–2025** | **3,7** | **4,5** | **3,3** |
 
-*Årstallene er Norges Banks egne, etter prisvekst og kostnader, for eksempel ([Norges Bank Investment Management 2026, s. 17](https://www.nbim.no/contentassets/6db259ec684645ebbf171cacbe7cc7de/annual-report-2025.pdf#page=17)). Kilde og side for hvert år står i [data/realavkastning.csv](data/realavkastning.csv). Snittene er regnet ut av oss og treffer Norges Banks egne snitt innenfor 0,03 prosentpoeng.*
+*Årstallene er Norges Banks egne, etter prisvekst og kostnader, for eksempel ([Norges Bank Investment Management 2026, s. 17](https://www.nbim.no/contentassets/6db259ec684645ebbf171cacbe7cc7de/annual-report-2025.pdf#page=17)). Kilde og side for hvert år står i [data/realavkastning.csv](data/realavkastning.csv). Snittene er regnet ut av oss og treffer Norges Banks egne snitt innenfor 0,03 prosentpoeng. Uttaket er det strukturelle oljekorrigerte underskuddet i prosent av fondet ved inngangen til året ([Finansdepartementet 2026, NB 2027, s. 179](https://kudos.dfo.no/dokument/a2ec6469-27ca-4e9a-8be3-66620699936c/filer/a2ec646a-70ed-4fb2-a464-766929a981b2.pdf#page=179)).*
 
 - **Nedsettelsen i 2017 virket rimelig da.** Fondet hadde ligget bak de 4 prosentene ved hvert årsskifte fra 2008 til 2016.
 - **Etterpå snudde det.** 100 kroner fra 2001 var blitt 285 i 2025, mot 237 etter regelen. Det er 20 prosent mer. Selv med 4 prosent hele veien ville summen vært 256.
+- **Uttaket har ligget under regelen siden 2006,** med unntak av pandemiårene 2020 og 2021. Forskjellen er blitt i fondet og har fått det til å vokse.
+- **Uttaket er jevnt, avkastningen er det ikke.** Uttaket har ligget mellom 2,4 og 5,5 prosent, avkastningen mellom −24 og 23.
 - **Ett dårlig år spiser mye.** Etter 2022 lå fondet bak forventningen igjen, selv etter tre svært gode år.
 
 *Vår vurdering:* Figuren støtter ikke at 4 prosent var galt, og heller ikke at 3 var det i 2017. Den viser at snitt over ti–femten år kan peke feil vei. Tallene bakover er derfor et svakt argument for å heve anslaget. Rentene er et bedre argument (punkt 10).
