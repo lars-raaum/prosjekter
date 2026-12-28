@@ -1,19 +1,20 @@
 {
- "generated": "2026-12-25T21:28+01:00",
+ "generated": "2026-12-28T16:57+01:00",
  "status": {
   "reg": {
-   "ok": false,
-   "updated": "2026-12-23T15:55+01:00",
-   "error": "RuntimeError: direkte henting feilet (regjeringen.no svarte 403 også i nettleser) og data/reg.json er 54 timer gammel"
+   "ok": true,
+   "updated": "2026-12-28T15:54+01:00",
+   "count": 72,
+   "via": "mac"
   },
   "sto": {
    "ok": true,
-   "updated": "2026-12-25T21:28+01:00",
+   "updated": "2026-12-28T16:57+01:00",
    "count": 50
   },
   "ec": {
    "ok": true,
-   "updated": "2026-12-25T21:28+01:00",
+   "updated": "2026-12-28T16:57+01:00",
    "count": 36
   },
   "ep": {
@@ -1385,7 +1386,7 @@
    "ref": "Ares(2025)6196638",
    "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14807_en",
    "dep": "Single market",
-   "frist": "19.02.2027",
+   "frist": "22.02.2027",
    "firstSeen": "2026-12-22"
   },
   {
@@ -1396,7 +1397,7 @@
    "ref": "Ares(2025)2474353",
    "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14608_en",
    "dep": "Employment and social affairs, Research and innovation, Single market",
-   "frist": "19.02.2027",
+   "frist": "22.02.2027",
    "firstSeen": "2026-12-22"
   },
   {
@@ -1462,7 +1463,7 @@
    "ref": "COM(2026)692",
    "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/20259_en",
    "dep": "Trade",
-   "frist": "22.01.2027",
+   "frist": "25.01.2027",
    "firstSeen": "2026-12-17"
   },
   {
@@ -1770,7 +1771,7 @@
    "ref": "Ares(2025)576265",
    "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14511_en",
    "dep": "Single market",
-   "frist": "19.02.2027",
+   "frist": "22.02.2027",
    "firstSeen": "start"
   },
   {
