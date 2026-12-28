@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 550" width="900" height="550" font-family="Inter, Arial, sans-serif">
+<rect width="900" height="550" fill="#fff"/>
+<text x="30.0" y="42.0" font-size="25" fill="#191919" text-anchor="start" font-weight="600">Gevinsten kom etter at forventningen ble satt ned</text>
+<text x="30.0" y="72.0" font-size="17" fill="#666666" text-anchor="start" font-weight="400">100 kroner ved utgangen av 2001, i fast kjøpekraft. Uten innskudd og uttak.</text>
+<line x1="80" x2="770" y1="470.0" y2="470.0" stroke="#e8e8e8"/>
+<text x="70.0" y="475.0" font-size="16" fill="#666666" text-anchor="end" font-weight="400">50</text>
+<line x1="80" x2="770" y1="405.0" y2="405.0" stroke="#e8e8e8"/>
+<text x="70.0" y="410.0" font-size="16" fill="#666666" text-anchor="end" font-weight="400">100</text>
+<line x1="80" x2="770" y1="340.0" y2="340.0" stroke="#e8e8e8"/>
+<text x="70.0" y="345.0" font-size="16" fill="#666666" text-anchor="end" font-weight="400">150</text>
+<line x1="80" x2="770" y1="275.0" y2="275.0" stroke="#e8e8e8"/>
+<text x="70.0" y="280.0" font-size="16" fill="#666666" text-anchor="end" font-weight="400">200</text>
+<line x1="80" x2="770" y1="210.0" y2="210.0" stroke="#e8e8e8"/>
+<text x="70.0" y="215.0" font-size="16" fill="#666666" text-anchor="end" font-weight="400">250</text>
+<line x1="80" x2="770" y1="145.0" y2="145.0" stroke="#e8e8e8"/>
+<text x="70.0" y="150.0" font-size="16" fill="#666666" text-anchor="end" font-weight="400">300</text>
+<text x="80.0" y="497.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">2001</text>
+<text x="195.0" y="497.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">2005</text>
+<text x="338.8" y="497.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">2010</text>
+<text x="482.5" y="497.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">2015</text>
+<text x="626.2" y="497.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">2020</text>
+<text x="770.0" y="497.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">2025</text>
+<line x1="540.0" x2="540.0" y1="145.0" y2="470.0" stroke="#9a9a9a" stroke-dasharray="4 4"/>
+<text x="532.0" y="163.0" font-size="15" fill="#666666" text-anchor="end" font-weight="400">Ned fra 4 til 3 prosent</text>
+<polyline fill="none" stroke="#9a9a9a" stroke-width="3.5" stroke-linejoin="round" points="80.0,405.0 108.8,399.8 137.5,394.4 166.2,388.8 195.0,382.9 223.8,376.8 252.5,370.5 281.2,363.9 310.0,357.1 338.8,350.0 367.5,342.6 396.2,334.9 425.0,326.9 453.8,318.5 482.5,309.9 511.2,300.9 540.0,291.5 568.8,284.2 597.5,276.7 626.2,268.9 655.0,261.0 683.8,252.7 712.5,244.3 741.2,235.5 770.0,226.6"/>
+<text x="780.0" y="227.6" font-size="17" fill="#191919" text-anchor="start" font-weight="600">Forventet</text>
+<text x="780.0" y="247.6" font-size="17" fill="#191919" text-anchor="start" font-weight="400">237</text>
+<polyline fill="none" stroke="#257de0" stroke-width="3.5" stroke-linejoin="round" points="80.0,405.0 108.8,413.6 137.5,400.6 166.2,392.1 195.0,380.0 223.8,371.4 252.5,369.7 281.2,410.0 310.0,380.7 338.8,369.0 367.5,377.7 396.2,360.1 425.0,335.1 453.8,322.5 482.5,318.7 511.2,307.3 540.0,281.0 568.8,300.6 597.5,259.0 626.2,230.9 655.0,204.1 683.8,269.2 712.5,235.9 741.2,205.7 770.0,165.0"/>
+<text x="780.0" y="166.0" font-size="17" fill="#191919" text-anchor="start" font-weight="600">Faktisk</text>
+<text x="780.0" y="186.0" font-size="17" fill="#191919" text-anchor="start" font-weight="400">285</text>
+<text x="30.0" y="535.0" font-size="14" fill="#666666" text-anchor="start" font-weight="400">Kilde: Norges Bank Investment Management, årsrapportene 2006–2025. Vår beregning.</text>
+</svg>

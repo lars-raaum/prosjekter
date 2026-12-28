@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 590" width="900" height="590" font-family="Inter, Arial, sans-serif">
+<rect width="900" height="590" fill="#fff"/>
+<text x="30.0" y="42.0" font-size="25" fill="#191919" text-anchor="start" font-weight="600">Fondet svinger mye, men har slått forventningen i snitt</text>
+<text x="30.0" y="72.0" font-size="17" fill="#666666" text-anchor="start" font-weight="400">Realavkastning per år etter kostnader, prosent. Målt i fondets valutakurv.</text>
+<rect x="30" y="93" width="14" height="14" rx="2" fill="#257de0"/>
+<text x="52.0" y="106.0" font-size="16" fill="#666666" text-anchor="start" font-weight="400">Faktisk</text>
+<line x1="130" x2="158" y1="100" y2="100" stroke="#191919" stroke-width="3"/>
+<text x="168.0" y="106.0" font-size="16" fill="#666666" text-anchor="start" font-weight="400">Handlingsregelens forventning</text>
+<line x1="70" x2="850" y1="490" y2="490" stroke="#e8e8e8"/>
+<text x="60.0" y="495.0" font-size="16" fill="#666666" text-anchor="end" font-weight="400">−20</text>
+<line x1="70" x2="850" y1="410" y2="410" stroke="#e8e8e8"/>
+<text x="60.0" y="415.0" font-size="16" fill="#666666" text-anchor="end" font-weight="400">−10</text>
+<line x1="70" x2="850" y1="330" y2="330" stroke="#666666"/>
+<text x="60.0" y="335.0" font-size="16" fill="#666666" text-anchor="end" font-weight="400">0</text>
+<line x1="70" x2="850" y1="250" y2="250" stroke="#e8e8e8"/>
+<text x="60.0" y="255.0" font-size="16" fill="#666666" text-anchor="end" font-weight="400">10</text>
+<line x1="70" x2="850" y1="170" y2="170" stroke="#e8e8e8"/>
+<text x="60.0" y="175.0" font-size="16" fill="#666666" text-anchor="end" font-weight="400">20</text>
+<rect x="80" y="330.0" width="24" height="53.0" rx="2" fill="#257de0"><title>2002: -6.6 prosent</title></rect>
+<text x="92.0" y="555.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">2002</text>
+<rect x="112" y="244.0" width="24" height="86.0" rx="2" fill="#257de0"><title>2003: 10.8 prosent</title></rect>
+<rect x="144" y="279.6" width="24" height="50.4" rx="2" fill="#257de0"><title>2004: 6.3 prosent</title></rect>
+<rect x="176" y="262.3" width="24" height="67.7" rx="2" fill="#257de0"><title>2005: 8.5 prosent</title></rect>
+<text x="188.0" y="555.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">2005</text>
+<rect x="208" y="285.6" width="24" height="44.4" rx="2" fill="#257de0"><title>2006: 5.5 prosent</title></rect>
+<rect x="240" y="321.6" width="24" height="8.4" rx="2" fill="#257de0"><title>2007: 1.1 prosent</title></rect>
+<rect x="272" y="330.0" width="24" height="195.0" rx="2" fill="#257de0"><title>2008: -24.4 prosent</title></rect>
+<text x="284.0" y="545.0" font-size="16" fill="#191919" text-anchor="middle" font-weight="600">−24</text>
+<rect x="304" y="142.4" width="24" height="187.6" rx="2" fill="#257de0"><title>2009: 23.4 prosent</title></rect>
+<text x="316.0" y="134.4" font-size="16" fill="#191919" text-anchor="middle" font-weight="600">23</text>
+<rect x="336" y="269.4" width="24" height="60.6" rx="2" fill="#257de0"><title>2010: 7.6 prosent</title></rect>
+<text x="348.0" y="555.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">2010</text>
+<rect x="368" y="330.0" width="24" height="42.0" rx="2" fill="#257de0"><title>2011: -5.2 prosent</title></rect>
+<rect x="400" y="240.6" width="24" height="89.4" rx="2" fill="#257de0"><title>2012: 11.2 prosent</title></rect>
+<rect x="432" y="215.7" width="24" height="114.3" rx="2" fill="#257de0"><title>2013: 14.3 prosent</title></rect>
+<rect x="464" y="279.5" width="24" height="50.5" rx="2" fill="#257de0"><title>2014: 6.3 prosent</title></rect>
+<rect x="496" y="315.6" width="24" height="14.4" rx="2" fill="#257de0"><title>2015: 1.8 prosent</title></rect>
+<text x="508.0" y="555.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">2015</text>
+<rect x="528" y="287.8" width="24" height="42.2" rx="2" fill="#257de0"><title>2016: 5.3 prosent</title></rect>
+<rect x="560" y="237.6" width="24" height="92.4" rx="2" fill="#257de0"><title>2017: 11.6 prosent</title></rect>
+<rect x="592" y="330.0" width="24" height="61.9" rx="2" fill="#257de0"><title>2018: -7.7 prosent</title></rect>
+<rect x="624" y="187.8" width="24" height="142.2" rx="2" fill="#257de0"><title>2019: 17.8 prosent</title></rect>
+<text x="636.0" y="179.8" font-size="16" fill="#191919" text-anchor="middle" font-weight="600">18</text>
+<rect x="656" y="248.7" width="24" height="81.3" rx="2" fill="#257de0"><title>2020: 10.2 prosent</title></rect>
+<text x="668.0" y="555.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">2020</text>
+<rect x="688" y="259.5" width="24" height="70.5" rx="2" fill="#257de0"><title>2021: 8.8 prosent</title></rect>
+<rect x="720" y="330.0" width="24" height="157.2" rx="2" fill="#257de0"><title>2022: -19.6 prosent</title></rect>
+<text x="732.0" y="507.2" font-size="16" fill="#191919" text-anchor="middle" font-weight="600">−20</text>
+<rect x="752" y="230.1" width="24" height="99.9" rx="2" fill="#257de0"><title>2023: 12.5 prosent</title></rect>
+<rect x="784" y="249.2" width="24" height="80.8" rx="2" fill="#257de0"><title>2024: 10.1 prosent</title></rect>
+<rect x="816" y="231.1" width="24" height="98.9" rx="2" fill="#257de0"><title>2025: 12.4 prosent</title></rect>
+<text x="828.0" y="555.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400">2025</text>
+<polyline fill="none" stroke="#fff" stroke-width="6" points="76,298 588,298 588,306 844,306"/>
+<polyline fill="none" stroke="#191919" stroke-width="3" points="76,298 588,298 588,306 844,306"/>
+<text x="284.0" y="289.0" font-size="16" fill="#191919" text-anchor="middle" font-weight="600">4 %</text>
+<text x="732.0" y="297.0" font-size="16" fill="#191919" text-anchor="middle" font-weight="600">3 %</text>
+<text x="30.0" y="582.0" font-size="14" fill="#666666" text-anchor="start" font-weight="400">Kilde: Norges Bank Investment Management, årsrapportene 2006–2025.</text>
+</svg>

@@ -239,3 +239,28 @@ Hullet i 2060 går fra 5,8 ([Finansdepartementet 2026, NB 2027, s. 46](https://k
 *Feilen kan også gå motsatt vei:* Bruker vi 3 og fondet gir 3,5, er fondet 18 prosent større i 2060. Da har dagens innbyggere brukt mindre enn regelen ga rom for.
 
 *Vår vurdering:* Et halvt prosentpoeng avgjør om de neste årene ser ut som kutt eller vekst. Fortegnet på rommet hviler altså på et anslag departementet ikke har endret siden 2017, og vi har ikke funnet at det har vurdert det på nytt. Det bør meldingen vise. Men høyere avkastning løser ikke 2060 alene.
+
+## 12. Faktisk realavkastning mot handlingsregelen
+
+**Kort svar:** Fondet har gitt 4,5 prosent i året fra 2002 til 2025. Handlingsregelen ventet 4 til og med 2017 og 3 etterpå. Men de første årene traff anslaget godt. Gevinsten kom etter at det ble satt ned (vår beregning, [realavkastning.py](realavkastning.py)).
+
+![Realavkastning per år mot handlingsregelens forventning](figur-realavkastning.svg)
+
+![Hundre kroner fra 2001, faktisk og forventet](figur-realavkastning-samlet.svg)
+
+| Periode | Forventet per år | Faktisk per år |
+|---|---|---|
+| 2002–2016, før anslaget ble satt ned | 4 | 3,8 |
+| 2002–2017, hele perioden med 4 prosent | 4 | 4,3 |
+| 2018–2025, med 3 prosent | 3 | 4,8 |
+| **2002–2025** | **3,7** | **4,5** |
+
+*Årstallene er Norges Banks egne, etter prisvekst og kostnader, for eksempel ([Norges Bank Investment Management 2026, s. 17](https://www.nbim.no/contentassets/6db259ec684645ebbf171cacbe7cc7de/annual-report-2025.pdf#page=17)). Kilde og side for hvert år står i [data/realavkastning.csv](data/realavkastning.csv). Snittene er regnet ut av oss og treffer Norges Banks egne snitt innenfor 0,03 prosentpoeng.*
+
+- **Nedsettelsen i 2017 virket rimelig da.** Fondet hadde ligget bak de 4 prosentene ved hvert årsskifte fra 2008 til 2016.
+- **Etterpå snudde det.** 100 kroner fra 2001 var blitt 285 i 2025, mot 237 etter regelen. Det er 20 prosent mer. Selv med 4 prosent hele veien ville summen vært 256.
+- **Ett dårlig år spiser mye.** Etter 2022 lå fondet bak forventningen igjen, selv etter tre svært gode år.
+
+*Vår vurdering:* Figuren støtter ikke at 4 prosent var galt, og heller ikke at 3 var det i 2017. Den viser at snitt over ti–femten år kan peke feil vei. Tallene bakover er derfor et svakt argument for å heve anslaget. Rentene er et bedre argument (punkt 10).
+
+**Forbehold:** Avkastningen er målt i utenlandsk valuta, slik regelen forutsetter. Kronekursen er ikke med. Startåret betyr noe: 2002 var et tapsår.
