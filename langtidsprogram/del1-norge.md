@@ -14,7 +14,8 @@
 3. **Programmet var svekket lenge før plattformene ble lange.** Historikeren Einar Lie daterer [nedturen til slutten av 1970-tallet (Lie 2013)](http://www.aftenposten.no/meninger/Lang-tid-og-lite-ull-7121528.html). Den første lange plattformen kom [i 1989 (Askim og Karlsson 2022, PDF-s. 13)](https://hdl.handle.net/10852/92463).
 4. **En hovedsvakhet var tidspunktet.** Programmet kom rett før valget, og nye regjeringer la det bort. Plattformen kommer rett etter valget. Det kan forklare hvorfor den overtok (vår vurdering).
 5. **Det som forsvant, var også opposisjonens verktøy.** Partier som ville regjere sammen, brukte behandlingen av programmet til å vise fram en felles plattform før valget.
-6. **Delingen i 1997 var ikke starten på perspektivmeldingen.** Den ga det mest politiske programmet i hele rekken, og i 2001 var delene slått sammen igjen.
+6. **Flerårige rammer ble vurdert og avvist to ganger,** i 2003 og 2015. Nå er saken i bevegelse igjen (punkt 6).
+7. **Delingen i 1997 var ikke starten på perspektivmeldingen.** Den ga det mest politiske programmet i hele rekken, og i 2001 var delene slått sammen igjen.
 
 ## 1. Hvorfor ble programmet erstattet?
 
@@ -127,14 +128,30 @@ Tre forhold trakk trolig i samme retning:
 
 **En smalere hypotese passer bedre:** Programmet hadde vært svekket i over 20 år, blant annet fordi det kom på feil tidspunkt. Da Bondevik II skulle bestemme seg, fantes plattformen, og Finansdepartementet trengte langsiktige budsjettall. Koalisjonen gjorde det lett å slippe programmet. Den var neppe grunnen alene.
 
-**En test finnes nå.** Ap har styrt alene [siden februar 2025 (Wikipedia u.å.)](https://no.wikipedia.org/wiki/Jonas_Gahr_St%C3%B8res_regjering). Kommer det ikke et politisk langtidsprogram fram mot 2029, svekker det forklaringen om koalisjoner ytterligere.
+**En test finnes nå.** Ap har styrt alene [siden februar 2025 (Wikipedia u.å.)](https://no.wikipedia.org/wiki/Jonas_Gahr_St%C3%B8res_regjering). I desember 2025 kom Regjeringens plan for Norge 2025–2029, på 14 PDF-sider. Støre sier den [erstatter regjeringsplattformen og justeres hvert år (Stortinget 2026, s. 1555–1556)](https://www.stortinget.no/globalassets/pdf/referater/stortinget/2025-2026/refs-202526-01-08.pdf#page=4). Langtidsprogrammet kom altså ikke tilbake da koalisjonen forsvant, men en kort, politisk fireårsplan gjorde det. Den [bygger på Aps partiprogram (Regjeringen 2025)](https://www.regjeringen.no/contentassets/66a93755b6f04e0494d842ec64d42fd9/regjeringens-plan-for-norge.pdf#page=2). Det svekker koalisjonsforklaringen, men avgjør den ikke.
+
+## 6. Hvorfor ble det ikke flerårige budsjettrammer?
+
+**Kort svar (vår vurdering):** Vi har ikke funnet at Norge noen gang har hatt bindende rammer for hele budsjettet. Det hadde ikke-bindende langtidsbudsjetter i 1970–1985, og politikerne brukte dem ikke. Bindende rammer ble vurdert i 2003 og 2015 og avvist begge ganger. Handlingsregelen ble regnet som nok, og oljepengene gjorde at behovet virket lite.
+
+- **1970–1985, prøvd og avviklet:** Stortinget fattet aldri vedtak om langtidsbudsjettene. De krevde mye arbeid, møtte liten politisk interesse og ble lagt ned fordi [nytten ikke forsvarte kostnaden (Finansdepartementet 2003b, s. 113)](https://kudos.dfo.no/dokument/23aed74a-7450-44b3-888c-fbf3b431b8ed/filer/4f4f6349-3e8f-43a1-8cb2-e0c2cd59b624.pdf#page=113).
+- **Politikerne ville ikke binde seg:** Ifølge Lie nølte Gerhardsen-regjeringen fordi statsrådene ville beholde handlingsrommet. Borten innførte ordningen, men [fulgte den ikke (NOU 2015: 14, PDF-s. 146)](https://kudos.dfo.no/dokument/9a6d9cf5-1da0-4547-93b5-5e691ab683f1/filer/3685ce2c-6388-42ac-844c-faf316f9f85f.pdf#page=146).
+- **Mindretallsregjeringer trekkes fram som forklaring:** Etter 1965 hadde Finansdepartementet ikke lenger [en ettpartiregjering med flertall å planlegge for (NOU 2015: 14, PDF-s. 147)](https://kudos.dfo.no/dokument/9a6d9cf5-1da0-4547-93b5-5e691ab683f1/filer/3685ce2c-6388-42ac-844c-faf316f9f85f.pdf#page=147).
+- **2003, utvalget åpnet døren på gløtt:** Stoltenberg I satte ned Statsbudsjettutvalget [i september 2001 (Finansdepartementet 2003b, s. 99)](https://kudos.dfo.no/dokument/23aed74a-7450-44b3-888c-fbf3b431b8ed/filer/4f4f6349-3e8f-43a1-8cb2-e0c2cd59b624.pdf#page=99). Det pekte på bindende rammer som en mulighet, men [anbefalte dem ikke (Finansdepartementet 2003b, s. 119)](https://kudos.dfo.no/dokument/23aed74a-7450-44b3-888c-fbf3b431b8ed/filer/4f4f6349-3e8f-43a1-8cb2-e0c2cd59b624.pdf#page=119). Det ville ha framskrivinger og flerårige vedtak for utvalgte områder.
+- **2003, departementet sa nei til alt bindende:** Skjermes noen områder, øker presset på resten. Og problemet var regelstyrte ordninger, som [rammer ikke primært løser (Finansdepartementet 2003b, s. 124)](https://kudos.dfo.no/dokument/23aed74a-7450-44b3-888c-fbf3b431b8ed/filer/4f4f6349-3e8f-43a1-8cb2-e0c2cd59b624.pdf#page=124). Departementet skrev samtidig at mange land hadde gode erfaringer med slike tak, blant annet Sverige og Finland.
+- **Stortinget var enig:** Ap, H, KrF, V og Sp fryktet at hver sektor ville kreve sin opptrappingsplan. [FrP, SV, Sp og Kystpartiet ville utrede saken videre (Finanskomiteen 2003, kap. 3.2)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Budsjett/2003-2004/innb-200304-006/3/).
+- **2015, nytt nei:** Børmer-utvalget mente rammer kunne gi bedre prioritering. Men så lenge oljepengebruken økte, kunne [et tak lett bli et gulv (NOU 2015: 14, PDF-s. 157)](https://kudos.dfo.no/dokument/9a6d9cf5-1da0-4547-93b5-5e691ab683f1/filer/3685ce2c-6388-42ac-844c-faf316f9f85f.pdf#page=157).
+- **Grunnloven var ikke hinderet:** Utvalget la til grunn at modellene [ikke stred mot § 75 (Finansdepartementet 2003b, s. 119)](https://kudos.dfo.no/dokument/23aed74a-7450-44b3-888c-fbf3b431b8ed/filer/4f4f6349-3e8f-43a1-8cb2-e0c2cd59b624.pdf#page=119).
+- **Nå er saken i bevegelse:** Finansdepartementet skriver at de aller fleste OECD-land har et slikt rammeverk, og at OECD anbefalte det for Norge [senest i juni 2026 (Finansdepartementet 2026a, PDF-s. 89)](https://www.regjeringen.no/contentassets/a3f3b731f8fe42408c1eedb031003a98/no/pdfs/prp202620270001guldddpdfs.pdf#page=89). Svaret er foreløpig bedre framskrivinger, ikke bindende rammer.
+- **Begrunnelsen fra 2015 holder på å falle bort (vår vurdering):** Departementet venter at [perioden med stadig mer oljepenger nærmer seg slutten (Finansdepartementet 2026b, PDF-s. 44)](https://www.regjeringen.no/contentassets/32e980a96c9c41ea95d413a12b5fc942/no/pdfs/stm202620270001000dddpdfs.pdf#page=44).
+- **Et opplegg finnes:** Stortingets utredningsseksjon har skissert fireårige utgiftstak etter svensk mønster. Seksjonen mener vedtaket bør ligge i Stortinget, fordi [mindretallsregjeringer er vanlige (Stortingets utredningsseksjon 2022, s. 5)](https://www.stortinget.no/globalassets/pdf/utredningsseksjonen/utredningsnotater/2022/notat-om-flerarige-bindende-utgiftstak-for-statsbudsjettet-2021026.pdf#page=5).
 
 ## Betydning for del 2
 
 - **Mot hypotesen om Norge:** Langtidsprogrammet var aldri noe sterkt styringsverktøy. Det var i praksis [ingen klar kobling til budsjettene (Thorsvik 2014, utdrag)](https://www.nb.no/items/URN:NBN:no-nb_digibok_2018013048144?page=101), og langtidsbudsjettene ble avviklet etter 1985 fordi [nytten ikke forsvarte kostnaden (Finansdepartementet 2003b, s. 113)](https://kudos.dfo.no/dokument/23aed74a-7450-44b3-888c-fbf3b431b8ed/filer/4f4f6349-3e8f-43a1-8cb2-e0c2cd59b624.pdf#page=113). Norge mistet et sted å *vise fram* langsiktig politikk, mer enn et sted å *bestemme* den.
 - **Også mot:** Lie beskriver nedturen for langtidsplanlegging som [felles for Vest-Europa (Lie 2013)](http://www.aftenposten.no/meninger/Lang-tid-og-lite-ull-7121528.html). Del 2 må vise om Norge likevel skiller seg ut.
 - **Nytt spørsmål til hvert land:** Når i valgperioden kommer dokumentet, og overlever det et regjeringsskifte?
-- **For hypotesen:** I 2003 vurderte Norge flerårige rammer og sa nei. Det valget kan bety mer for politisk styring enn navnebyttet, og bør sammenlignes med de andre landene.
+- **For hypotesen:** Norge har vurdert bindende flerårige rammer to ganger og sagt nei. Det kan bety mer for politisk styring enn navnebyttet, og bør sammenlignes med de andre landene (punkt 6).
 
 ## Det vi ikke vet
 
@@ -150,6 +167,8 @@ Tre forhold trakk trolig i samme retning:
 - [Thorsvik, J. og Jensen (2002). Regjeringens 4-årige langtidsprogram i Norge 1945–2005](https://www.nb.no/items/URN:NBN:no-nb_digibok_2011060806106?page=20). Bare utdrag. Kan leses med norsk IP-adresse.
 - [*Plan* nr. 1 2007](https://www.nb.no/items/URN:NBN:no-nb_digitidsskrift_2023061480058_001?page=54), artikkel om det siste programmet og den første meldingen. Bare utdrag.
 - [Finansdepartementets pressemelding fra 2004](https://www.regjeringen.no/en/historical-archive/Bondeviks-2nd-Government/ministry-of-finance/Nyheter-og-pressemeldinger/2004/macroeconomic_perspectives_for/id253689/). Nettstedet avviste oss.
+- [OECDs gjennomgang av Norge 2026](https://www.oecd.org/en/publications/oecd-economic-surveys-norway-2026_5cc02644-en/full-report/preparing-for-long-term-challenges_b3a8411e.html). Robotsperre. Anbefalingen er gjengitt slik Finansdepartementet omtaler den.
+- [DFØs kartlegging av budsjettprosessen (2023)](https://www.google.com/search?q=DF%C3%98+Evaluering+av+statsbudsjettprosessen+Kartlegging+fase+1). Sammenligner med andre land. Bør leses i del 2.
 - [Idunn, artikkel om handlingsregelen (2024)](https://www.idunn.no/doi/10.18261/nst.40.4.1) og [Civita](https://www.civita.no/?s=langtidsprogrammet). Robotsperre, og den går vi ikke rundt.
 - Nasjonalbudsjettet 2003 (oktober 2002). Ikke funnet i Kudos. Vi kan derfor ikke utelukke et tidligere varsel der.
 - [Bondevik IIs Sem-erklæring på regjeringen.no](https://www.google.com/search?q=Sem-erkl%C3%A6ringen+2001+Bondevik+II). Ikke lest, bare omtalt gjennom Askim og Karlsson.
