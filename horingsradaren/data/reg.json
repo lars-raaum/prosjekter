@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T15:55+01:00",
+ "generated": "2026-12-28T06:45+01:00",
  "items": [
   {
    "id": "reg-3197714",
@@ -680,16 +680,6 @@
    "dep": "Kunnskapsdepartementet",
    "desc": "Kunnskapsdepartementet sender med dette på høring forslag til endringer i opplæringsloven § 14-5 om å presisere at skolene kan tilby elevene å være med på gudstjenester og andre seremonier knyttet til religioner og livssyn",
    "frist": "06.01.2027"
-  },
-  {
-   "id": "reg-3173007",
-   "src": "reg",
-   "type": "Høring",
-   "title": "Høring - endringer i sykepleieres og farmasøyters rett til å rekvirere vaksiner",
-   "url": "https://www.regjeringen.no/no/dokumenter/horing-endringer-i-sykepleieres-og-farmasoyters-rett-til-a-rekvirere-vaksiner/id3173007/",
-   "dep": "Helse- og omsorgsdepartementet",
-   "desc": "Helse- og omsorgsdepartementet sender med dette på høring forslag til endringer i sykepleieres og farmasøyters rett til å rekvirere vaksiner. Endringene foreslås gjennomført ved endringer i forskrift om rekvirering og utlevering av legemidler m.m.",
-   "frist": "23.12.2026"
   },
   {
    "id": "reg-3173330",
