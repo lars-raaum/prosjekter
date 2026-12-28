@@ -105,6 +105,7 @@ Tre forhold trakk trolig i samme retning:
 - **Koalisjoner laget også langtidsprogrammer,** i 1969, 1973 og 1985.
 - **Bondevik I hadde den lengste plattformen til da,** og startet likevel arbeidet med [et nytt program (Finansdepartementet 1999, s. 11)](https://kudos.dfo.no/dokument/139840f2-f132-471f-8851-555dd2c0de09/filer/be8503e2-042d-44ad-81cf-75d0eb310d0b.pdf#page=11). Det er det sterkeste motbeviset.
 - **Programmet og plattformen var ikke bare konkurrenter.** Fellesmerknader til programmet ble grunnlag for samarbeidsavtaler i 1981, 1989 og [1997 (Karlsson 2017, PDF-s. 45–56)](https://nva.sikt.no/registration/019c92d88f61-0e98bea2-646f-45f3-84bb-93b8135782de). I 1997 skrev sentrum at merknaden viste vilje til å forhandle om [en politisk plattform (Finanskomiteen 1997, kap. 8)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/1996-1997/inns-199697-211/8/).
+- **Det var delvis meningen.** Ett av målene med programmene var å gjøre det [lettere for opposisjonen å vise fram alternativer (Store norske leksikon u.å.)](https://snl.no/Per_Schreiner).
 - **Tapet av tyngde kom først.** Lie daterer det til 1980-tallet, da de fleste regjeringene kom fra ett parti.
 - **Varselet i 2003 handlet om budsjettet,** ikke om regjeringens arbeidsform.
 
@@ -123,7 +124,7 @@ Tre forhold trakk trolig i samme retning:
 
 - **Hvem som foreslo skiftet,** og om det var omstridt i regjeringen. Svaret ligger trolig i Finansdepartementets arkiv fra 2002–2003.
 - **Hva finanskomiteens gjennomgang fra 2002 endte med.**
-- **Hvem du kan spørre:** Per-Kristian Foss (finansminister), Tore Eriksen (Finansdepartementet), Siv Jensen (komitéleder) og Jan Thorsvik (tidligere Planleggingsavdelingen).
+- **Hvem du kan spørre:** Per-Kristian Foss (finansminister), Tore Eriksen (Finansdepartementet), Siv Jensen (komitéleder), Jan Thorsvik (tidligere Planleggingsavdelingen) og Tom Rådahl, som [ledet prosjektgruppen for det siste programmet (Store norske leksikon 2023)](https://snl.no/Tom_R%C3%A5dahl).
 
 ## Ikke åpnet eller bare delvis lest
 
@@ -133,6 +134,7 @@ Tre forhold trakk trolig i samme retning:
 - [Thorsvik, J. og Jensen (2002). Regjeringens 4-årige langtidsprogram i Norge 1945–2005](https://www.nb.no/items/URN:NBN:no-nb_digibok_2011060806106?page=20). Bare utdrag. Kan leses med norsk IP-adresse.
 - [*Plan* nr. 1 2007](https://www.nb.no/items/URN:NBN:no-nb_digitidsskrift_2023061480058_001?page=54), artikkel om det siste programmet og den første meldingen. Bare utdrag.
 - [Finansdepartementets pressemelding fra 2004](https://www.regjeringen.no/en/historical-archive/Bondeviks-2nd-Government/ministry-of-finance/Nyheter-og-pressemeldinger/2004/macroeconomic_perspectives_for/id253689/). Nettstedet avviste oss.
+- [Idunn, artikkel om handlingsregelen (2024)](https://www.idunn.no/doi/10.18261/nst.40.4.1) og [Civita](https://www.civita.no/?s=langtidsprogrammet). Robotsperre, og den går vi ikke rundt.
 - Nasjonalbudsjettet 2003 (oktober 2002). Ikke funnet i Kudos. Vi kan derfor ikke utelukke et tidligere varsel der.
 - [Bondevik IIs Sem-erklæring på regjeringen.no](https://www.google.com/search?q=Sem-erkl%C3%A6ringen+2001+Bondevik+II). Ikke lest, bare omtalt gjennom Askim og Karlsson.
 
@@ -141,6 +143,6 @@ Tre forhold trakk trolig i samme retning:
 - **Høy vekt, offisielle dokumenter:** budsjettdokumentene, programmene, perspektivmeldingene, innstillingene og referatene.
 - **Høy vekt, fagfellevurdert:** Askim, J. og Karlsson, B. R. (2022), *Tidsskrift for samfunnsforskning*.
 - **Middels vekt:** Karlsson (2017), masteroppgave ved UiO. NOU 2015: 14 siterer Lie (2010). Lie og Venneslan (2010) og Thorsvik (2014) er bare lest i utdrag.
-- **Lav vekt:** Wikipedia, brukt til [valgdatoer](https://no.wikipedia.org/wiki/Stortingsvalg) og dagens regjering.
+- **Lav vekt:** Store norske leksikon og Wikipedia, der Wikipedia er brukt til [valgdatoer](https://no.wikipedia.org/wiki/Stortingsvalg) og dagens regjering.
 - **Koalisjoner til og med 2021** følger tabell 1 hos [Askim og Karlsson (2022, PDF-s. 5)](https://hdl.handle.net/10852/92463).
 - **Tellingen** kan kjøres på nytt med `hent_tekst.py` og `telling2.py`. Alle tall ligger i `telling2.csv`.
