@@ -557,4 +557,4 @@ Utfall for folketrygden er også hentet fra [SSB, tabell 10486](https://www.ssb.
 
 ## Kjør på nytt
 
-`python3 beregn.py && python3 fondsavvik.py && python3 pmavvik.py && python3 realinntekt.py && python3 kjopekraft.py && python3 helse.py && python3 oljepengebruk.py && python3 sysselsetting.py && python3 avkastning.py && python3 figurer.py`. Inndata ligger i `data/`. Fondstabellen i NB 2019 har trykkfeil for 2024 og 2025 (10 299,9 og 10 915,3). De er rettet til 11 299,9 og 11 915,3, som stemmer med tabellens egne 3 prosent.
+`python3 beregn.py && python3 fondsavvik.py && python3 pmavvik.py && python3 realinntekt.py && python3 kjopekraft.py && python3 helse.py && python3 oljepengebruk.py && python3 sysselsetting.py && python3 avkastning.py && python3 pm24_avkastning35.py && python3 figurer.py`. Inndata ligger i `data/`. Fondstabellen i NB 2019 har trykkfeil for 2024 og 2025 (10 299,9 og 10 915,3). De er rettet til 11 299,9 og 11 915,3, som stemmer med tabellens egne 3 prosent.

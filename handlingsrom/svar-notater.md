@@ -200,3 +200,42 @@ De 67 milliardene er trukket fra fondet, men ikke med i budsjettinntektene. Regn
 *Vår vurdering:* Rettesnoren bør ikke heves på ett års rentetall. Men lave renter var hovedgrunnen til å sette tallet ned ([Sverdrup-utvalget 2022, NOU 2022: 12, PDF-side 211](https://www.regjeringen.no/contentassets/64bb4d38fdfb4d3c99e7a35b234f2fa2/no/pdfs/nou202220220012000dddpdfs.pdf#page=211)). Da bør høyere renter i det minste utløse en ny vurdering. Neste melding bør vise baner med 2,5, 3, 3,5 og 4 prosent, og si hva som skal til for å endre tallet. I dag framstår 3 prosent som en regnestørrelse, enda det er et av de største valgene i meldingen.
 
 **Usikkerhet:** Tallet er foreløpig. Markedstallene er hentet fra søketreff, ikke åpnet i kilden, og datoen på MSCI-tallene er uklar. Realrentene utenfor USA er avlest i Ekspertrådets figur per desember 2025 og skjønnsmessig oppjustert. Landvektene er våre. Norges Bank har de riktige tallene og kan kjøre modellen på nytt.
+
+## 11. Banene med 3,5 prosent
+
+**Kort svar:** Hullet i 2060 blir en tredel mindre, 4,0 i stedet for 6,2 prosent av fastlandsøkonomien. Det åpner seg også rundt ti år senere. Men det lukkes ikke (vår beregning, [pm24_avkastning35.py](pm24_avkastning35.py)).
+
+![Bruk av fondet og hullet i budsjettet med 3 og 3,5 prosent](figur-pm24-avkastning35.svg)
+
+**Rommet i Perspektivmeldingen 2024,** mrd. 2024-kroner i året ([Finansdepartementet 2024, PM 2024, s. 140](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=140)):
+
+| | 2025–2029 | 2030–2033 | 2025–2033 |
+|---|---|---|---|
+| Handlingsrom, 3 prosent | 24 | 10 | 17 |
+| Handlingsrom, 3,5 prosent | 35 | 22 | 28 |
+| Etter eldre og forsvar, 3 prosent | 11 | −4 | 3 |
+| Etter eldre og forsvar, 3,5 prosent | 22 | 8 | 14 |
+
+*Linjene med 3,5 er vår beregning. Uttaket trappes opp like mye hvert år til 2033. Da er det rundt 100 mrd. høyere enn i meldingen.*
+
+**Oppdatert til i dag.** NB 2027 mangler 8 mrd. i året for 2028–2030 ([Finansdepartementet 2026, NB 2027, s. 46](https://kudos.dfo.no/dokument/a2ec6469-27ca-4e9a-8be3-66620699936c/filer/a2ec646a-70ed-4fb2-a464-766929a981b2.pdf#page=46)). Med 3,5 prosent, der 3,2 brukes i normale tider, blir det slik (vår beregning):
+
+| Opptrapping over | Rom per år 2028–2030 | Samlet i 2030 |
+|---|---|---|
+| Ingen, 3 prosent som nå | −8 mrd. | −24 mrd. |
+| Åtte år | +7 mrd. | +20 mrd. |
+| Fem år | +15 mrd. | +46 mrd. |
+
+Hullet i 2060 går fra 5,8 ([Finansdepartementet 2026, NB 2027, s. 46](https://kudos.dfo.no/dokument/a2ec6469-27ca-4e9a-8be3-66620699936c/filer/a2ec646a-70ed-4fb2-a464-766929a981b2.pdf#page=46)) til rundt 3,6. Der har vi antatt at fondet er like stort mot økonomien som i 2024-meldingen.
+
+**Hvorfor det er enkelt å regne ut.** Når fondet både tjener og bruker et halvt prosentpoeng mer, blir fondet like stort som før. Uttaket blir en sjettedel høyere hvert år.
+
+**Tre forbehold:**
+
+- **Løftet kommer én gang.** Etter opptrappingen vokser hullet omtrent like fort som før. Brukes pengene på varige tiltak underveis, blir ikke hullet mindre.
+- **Bommer vi, taper vi gevinsten.** Bruker vi 3,5 og fondet bare gir 3, er fondet 14 prosent mindre i 2060. Da er uttaket tilbake der det ville vært med 3 prosent, og faller videre.
+- **Et fondsfall gjør det samme.** Faller fondet varig med 14 prosent, er hele gevinsten borte.
+
+*Feilen kan også gå motsatt vei:* Bruker vi 3 og fondet gir 3,5, er fondet 18 prosent større i 2060. Da har dagens innbyggere brukt mindre enn regelen ga rom for.
+
+*Vår vurdering:* Et halvt prosentpoeng avgjør om de neste årene ser ut som kutt eller vekst. Fortegnet på rommet hviler altså på et anslag departementet ikke har endret siden 2017, og vi har ikke funnet at det har vurdert det på nytt. Det bør meldingen vise. Men høyere avkastning løser ikke 2060 alene.
