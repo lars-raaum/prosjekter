@@ -164,7 +164,7 @@ Hvert felt er summen av tre kriterier med 0–2 poeng, altså 0–6.
 ## Det vi ikke vet
 
 - Om vaktorganer og regler faktisk har stoppet navngitte forslag. Vi fant få rene eksempler, bortsett fra Storbritannia i 2025 og Sverige i 2015.
-- Om gjennomregningen i Nederland snevrer inn debatten. Agenten fant ingen effektstudie.
+- Om gjennomregningen i Nederland snevrer inn debatten. *Rettet 29. desember:* Vi har siden funnet en doktoravhandling om virkningen, se [del 3](del3-uavhengig-kontroll.md).
 - Hva Finlands riksdag gjør med planen, og om målet for 2031 ble oppdatert i desember 2026.
 - Om kostnadsberegningen av valgløfter i Australia virker før valget. Funnet bygger på søkesammendrag.
 - Hva regjeringsgrunnlaget i Danmark fra 2026 sier selv. Vi har bare vismennenes gjengivelse.
