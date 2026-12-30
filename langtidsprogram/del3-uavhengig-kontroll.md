@@ -3,9 +3,9 @@
 **Slik er dette laget**
 
 - **Lars** ba om eksempler på ekstern disiplinering og uavhengige prognoser, og om nøyaktig hvordan nederlenderne regner på partiprogrammene. **KI (Claude, laget av Anthropic)** leste kildene og skrev utkastet. Ingen nye agenter ble brukt.
-- **Lest om Nederland:** planbyrået CPBs regelbok (det meste), metodekapitlet og VVD-kapitlet i 2025-utgaven, evalueringen fra 2026 (alt), to artikler av CPBs egne folk (store deler) og en doktoravhandling (sammendraget, tesene og deler av konklusjonen).
+- **Lest om Nederland:** planbyrået CPBs regelbok (det meste), metodekapitlet og VVD-kapitlet i 2025-utgaven, evalueringen fra 2026 (alt), to artikler av CPBs egne folk (store deler) og en doktoravhandling (sammendraget, tesene, avsnittet om andre land og deler av konklusjonen).
 - **Eksemplene fra andre land** er hentet fra del 2 og kontrollert der.
-- Ingen uavhengig leser har kontrollert notatet. Status per 29. desember 2026.
+- Ingen uavhengig leser har kontrollert notatet. Status per 30. desember 2026.
 
 ## Svaret
 
@@ -31,7 +31,8 @@ Tallene gjelder valget 29. oktober 2025. Hele løpet tok [vel tre måneder, fra 
 
 - **To måter:** Partiet kan [oppgi beløpet, så tilpasser CPB satsene. Eller partiet oppgir satsene, så regner CPB ut beløpet (CPB 2025a, PDF-s. 7)](https://www.cpb.nl/system/files/cpbmedia/CPB-publicatie-startnotitie-keuzes-in-kaart-2027-2030.pdf#page=7).
 - **Hvorfor ikke programmet:** Det er for [uklart og overordnet til å regne på (Bos og Teulings 2011, PDF-s. 28)](https://mpra.ub.uni-muenchen.de/31536/1/MPRA_paper_31536.pdf#page=28).
-- **Dette slipper ikke gjennom:** tiltak [staten ikke kan gjøre alene, tiltak under 0,2 milliarder euro og åpenbart ulovlige tiltak (CPB 2025a, PDF-s. 4)](https://www.cpb.nl/system/files/cpbmedia/CPB-publicatie-startnotitie-keuzes-in-kaart-2027-2030.pdf#page=4).
+- **De fleste tiltak slipper inn.** CPB førte opp rundt 1 000 tiltak fra ti partier (vår telling av tiltaksnumrene [fra PDF-s. 167 (CPB 2025b)](https://www.cpb.nl/system/files/cpbmedia/CPB-Keuzes-in-Kaart-2027-2030.pdf#page=167)). Det som faller ut, er tiltak [staten ikke kan gjøre alene, tiltak under 0,2 milliarder euro og åpenbart ulovlige tiltak (CPB 2025a, PDF-s. 4)](https://www.cpb.nl/system/files/cpbmedia/CPB-publicatie-startnotitie-keuzes-in-kaart-2027-2030.pdf#page=4).
+- **Ikke bland to regler:** 0,2 milliarder euro er et *gulv* for alle tiltak, men et *tak* bare for generelle kutt i statsapparatet. Taket omtales under.
 - **For komplisert?** Da kan tiltaket forenkles eller stå uten tall. D66 ville senke egenandelen for kronisk syke, men forslaget var [for komplisert å regne på i tide og ble holdt utenfor (CPB 2025b, PDF-s. 210)](https://www.cpb.nl/system/files/cpbmedia/CPB-Keuzes-in-Kaart-2027-2030.pdf#page=210).
 
 **4. Hvert tiltak får en prislapp (august)**
@@ -52,6 +53,13 @@ Tallene gjelder valget 29. oktober 2025. Hele løpet tok [vel tre måneder, fra 
 
 - Fram til da er alt [hemmelig, og partiet kan trekke seg til 7. oktober (CPB 2025a, PDF-s. 6)](https://www.cpb.nl/system/files/cpbmedia/CPB-publicatie-startnotitie-keuzes-in-kaart-2027-2030.pdf#page=6). Partiene får ikke se [hverandres forslag (Bos og Teulings 2011, PDF-s. 26)](https://mpra.ub.uni-muenchen.de/31536/1/MPRA_paper_31536.pdf#page=26).
 - CPB holder hemmelig hva partiene [strøk eller endret etter å ha sett tallene (CPB 2025b, PDF-s. 152)](https://www.cpb.nl/system/files/cpbmedia/CPB-Keuzes-in-Kaart-2027-2030.pdf#page=152).
+
+**8. Valget og avtalen**
+
+- **29. oktober 2025:** [Valget (CPB 2025a, PDF-s. 2)](https://www.cpb.nl/system/files/cpbmedia/CPB-publicatie-startnotitie-keuzes-in-kaart-2027-2030.pdf#page=2), 19 dager etter publiseringen.
+- **30. januar 2026:** [Koalisjonsavtalen mellom D66, VVD og CDA (D66, VVD og CDA 2026, PDF-s. 1)](https://www.tweedekamer.nl/downloads/document?id=2026D04554).
+- **Februar 2026:** CPB og PBL publiserer [regnestykket på avtalen (CPB og PBL 2026, PDF-s. 4)](https://www.cpb.nl/system/files/cpbmedia/CPB_publicatie-analyse-coalitieakkoord-2026-2030.pdf#page=4), på bestilling fra partiene.
+- **23. februar 2026:** [Regjeringen Jetten tiltrer (Rijksoverheid 2026)](https://www.rijksoverheid.nl/regering/over-de-regering/kabinetten-sinds-1945/kabinet-jetten).
 
 **Hva resultatet ikke er:** en spådom. CPB regner som om partiet [styrer alene med alle setene (Bos og Teulings 2011, PDF-s. 26)](https://mpra.ub.uni-muenchen.de/31536/1/MPRA_paper_31536.pdf#page=26).
 
@@ -138,7 +146,7 @@ Avhandlingen til Bolhuis dekker ni valg fra 1986 til 2017.
 
 - Hva partiene strøk etter å ha sett tallene. Det er hemmelig, og kan være den viktigste virkningen.
 - Om velgerne bryr seg. Bolhuis fant [ikke bevis for at deltakelse gir flere stemmer (Bolhuis 2018, sammendraget, PDF-s. 5)](https://scholarlypublications.universiteitleiden.nl/download/1887/66127/15#page=5).
-- Hvordan Australia og Belgia gjør det. Bolhuis skriver at de har innført [en lovfestet plikt (Bolhuis 2018, sammendraget, PDF-s. 4)](https://scholarlypublications.universiteitleiden.nl/download/1887/66127/15#page=4). Vi har ikke lest de ordningene.
+- Hvordan ordningene i andre land har virket. Bolhuis beskriver [Irland og England (Bolhuis 2018, kap. 3, PDF-s. 8)](https://scholarlypublications.universiteitleiden.nl/download/1887/66127/6#page=8) og [Australia og Belgia (Bolhuis 2018, kap. 3, PDF-s. 9)](https://scholarlypublications.universiteitleiden.nl/download/1887/66127/6#page=9), men måler ikke virkningen der. *Rettet 30. desember:* Avsnittet er nå lest.
 
 ## Ikke åpnet
 
