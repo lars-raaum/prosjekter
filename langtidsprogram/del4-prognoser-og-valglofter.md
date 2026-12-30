@@ -2,7 +2,7 @@
 
 ## Slik er dette laget
 
-- **Lars** valgte temaene, landene og de to hovedpunktene, og skaffet rapportene fra Australia, Irland og Institute for Fiscal Studies (IFS). **KI (Claude, laget av Anthropic)** fant og leste kildene, valgte eksemplene og skrev utkastet.
+- **Lars** valgte temaene, landene og de to hovedpunktene, og skaffet rapportene fra Australia, Irland og Institute for Fiscal Studies (IFS). **KI (Claude, laget av Anthropic)** fant og leste kildene, valgte eksemplene og skrev utkastet. En egen KI-agent samlet eksemplene i tillegget om typer løfter, og de er kontrollert mot kildene.
 - **Lest:** Dokumentene er stort sett lest i utvalgte deler. Den belgiske loven og de aktuelle paragrafene i den australske er lest i originalen, i gjeldende versjon for Australia. Den kanadiske er lest slik budsjettkontoret gjengir den.
 - **Påstander uten lenke** er merket som vår vurdering, vår lesning eller vår telling.
 - **Ikke gjort:** Ingen uavhengig leser har kontrollert dokumentet.
@@ -123,7 +123,7 @@ Kilder: [Belgia (lovendring 2018, PDF-s. 2–3)](https://www.dekamer.be/FLWB/pdf
 Omfang og bemanning er fra [valgene i 2021, 2019, 2021 og 2022 (OECD 2023, PDF-s. 91)](https://www.plan.be/sites/default/files/documents/REP_OECD2023MAIN_EN.pdf#page=91). Hva som måles, er fra [samme rapport (OECD 2023, PDF-s. 77)](https://www.plan.be/sites/default/files/documents/REP_OECD2023MAIN_EN.pdf#page=77). Tallet på årsverk gjelder egne ansatte som deltok.
 
 - **Reglene former løftene.** Nederland og Belgia har tak på hvor mye partiene kan hente inn på generelle kutt i statens drift. Nederland godtar [høyst 0,2 milliarder euro i 2030 (CPB 2025a, PDF-s. 24)](https://www.cpb.nl/system/files/cpbmedia/CPB-publicatie-startnotitie-keuzes-in-kaart-2027-2030.pdf#page=24), Belgia [0,5 prosent av driften per år (Federaal Planbureau 2024b, PDF-s. 8)](https://www.plan.be/sites/default/files/documents/oth_dc2024_12965_nl.pdf#page=8).
-- **Store systemendringer faller lett utenfor.** Belgia regner [ikke på systemreformer (Federaal Planbureau 2024b, PDF-s. 8)](https://www.plan.be/sites/default/files/documents/oth_dc2024_12965_nl.pdf#page=8). I 2024 ble [301 tiltak beregnet, mens 41 ikke lot seg tallfeste (Federaal Planbureau 2024a, PDF-s. 1)](https://www.plan.be/sites/default/files/documents/PRESS_20240507_FR.pdf#page=1).
+- **Helt nye systemer faller lett utenfor.** Belgia regner [ikke på dype systemendringer uten erfaringstall (Federaal Planbureau 2024b, PDF-s. 8)](https://www.plan.be/sites/default/files/documents/oth_dc2024_12965_nl.pdf#page=8). I 2024 ble [301 tiltak beregnet, mens 41 ikke lot seg tallfeste (Federaal Planbureau 2024a, PDF-s. 1)](https://www.plan.be/sites/default/files/documents/PRESS_20240507_FR.pdf#page=1).
 - **Estland lar være å summere per parti,** fordi [ikke alle løfter kan tallfestes (ERR 2019)](https://news.err.ee/911449/ministry-analysis-brings-clarity-to-parties-manifesto-promises-costs).
 
 ### Australia i 2025: tidshorisonten snur svaret
@@ -171,11 +171,56 @@ Alt her er vår vurdering.
 
 - **Vis alternativene i perspektivmeldingen.** Standardvekst betyr mer enn de fleste reformene. To eller tre likestilte baner ville gjort valget politisk, ikke teknisk.
 - **La noen andre enn departementet lage eller godkjenne prognosen.** Uten en felles grunnlinje blir regnestykker over valgløfter en strid om forutsetninger.
-- **Beregning av valgløfter er mulig uten lang erfaring.** Belgia og Canada kom i gang i 2019. Belgia viser også svakhetene: Partiene velger tiltakene selv, og systemreformer faller ut.
+- **Beregning av valgløfter er mulig uten lang erfaring.** Belgia og Canada kom i gang i 2019. Belgia viser også svakhetene: Partiene velger tiltakene selv, og helt nye systemer faller ut.
 - **Norge har én fordel: faste valgdatoer.** Stortinget sitter i [fire sammenhengende år (Grunnloven § 71)](https://lovdata.no/dokument/NL/lov/1814-05-17/KAPITTEL_3). Da slipper vi problemet Canada og Nederland har med korte frister.
 - **En norsk variant** kan være frivillig, med levering rundt 100 dager før valget, publisering 30 dager før og likt utvalg av temaer for alle partier. Det siste er OECDs råd til Belgia: [faste kategorier (OECD 2023, PDF-s. 96)](https://www.plan.be/sites/default/files/documents/REP_OECD2023MAIN_EN.pdf#page=96).
 - **Regn på minst ti år.** Australia viser at et løfte kan se ansvarlig ut i fire år og dyrt ut i elleve.
 - **Prisen:** Den som bestemmer hva som kan regnes på, får makt over hva som kan loves. Tiltak som ikke kan tallfestes, bør derfor vises, ikke skjules.
+
+## Tillegg: Hva slags løfter blir regnet på?
+
+Det regnes mest på løfter med en sats, et volum eller et beløp: skatt, ytelser, egenandeler og bevilgninger. Mål uten virkemiddel og helt nye ordninger faller oftest ut. Inndelingen i åtte typer er vår. Alle nederlandske tall gjelder 2030 der ikke annet står.
+
+| Type | Løfte | Beregnet virkning |
+|---|---|---|
+| **1. Skatt og avgift** | Laveste skattesats fra 15 til 14 prosent (Liberal, Canada 2025) | [Koster 28,3 milliarder kanadiske dollar på fem år (PBO Canada 2025a)](https://www.pbo-dpb.ca/en/epc-estimates--estimations-cpe/45/EL-45-1024567-P) |
+| | Rentefradraget for bolig fases ut over tolv år (GroenLinks-PvdA, Nederland 2025) | [Gir 4,2 milliarder euro (CPB 2025b, PDF-s. 177)](https://www.cpb.nl/system/files/cpbmedia/CPB-Keuzes-in-Kaart-2027-2030.pdf#page=177) |
+| **2. Ytelser** | Dagpenger i høyst ett år (VVD, Nederland 2025) | [Sparer 0,6 milliarder euro (CPB 2025b, PDF-s. 185)](https://www.cpb.nl/system/files/cpbmedia/CPB-Keuzes-in-Kaart-2027-2030.pdf#page=185) |
+| | Høyere tillegg til eldre med lav inntekt (NDP, Canada 2025) | [Koster 10,1 milliarder kanadiske dollar på fem år (PBO Canada 2025b)](https://www.pbo-dpb.ca/en/epc-estimates--estimations-cpe/45/EL-45-1064997-P) |
+| **3. Tjenester og egenbetaling** | Fire dager gratis barnehage og gratis SFO (GroenLinks-PvdA, Nederland 2025) | [Koster 2,6 milliarder euro (CPB 2025b, PDF-s. 167)](https://www.cpb.nl/system/files/cpbmedia/CPB-Keuzes-in-Kaart-2027-2030.pdf#page=167) |
+| | Legemidler dekket for alle (NDP, Canada 2021) | [Koster 38,5 milliarder kanadiske dollar på fem år (PBO Canada 2021b)](https://www.pbo-dpb.ca/en/epc-estimates--estimations-cpe/44/470127) |
+| **4. Rammebevilgninger** | Mer til forsvar og mindre til bistand (BBB, Nederland 2025) | [6,3 milliarder euro mer og 3,9 mindre (CPB 2025b, PDF-s. 230)](https://www.cpb.nl/system/files/cpbmedia/CPB-Keuzes-in-Kaart-2027-2030.pdf#page=230) |
+| **5. Lån, fond og salg av aksjer** | Selge statens aksjer i ABN Amro, Volksbank og TenneT Duitsland (VVD, Nederland 2025) | [31,8 milliarder euro lavere gjeld (CPB 2025b, PDF-s. 191)](https://www.cpb.nl/system/files/cpbmedia/CPB-Keuzes-in-Kaart-2027-2030.pdf#page=191) |
+| | 100 000 boliger og 5 prosent egenkapital for førstegangskjøpere (Labor, Australia 2025) | [Opptil 8 milliarder australske dollar i rimelige lån (PBO Australia 2025, PDF-s. 35)](https://www.pbo.gov.au/sites/default/files/2025-06/PBO%20-%202025%20Election%20Commitments%20Report.pdf#page=35) |
+| **6. Generelle kutt i staten** | Færre statsansatte ved naturlig avgang (Koalisjonen, Australia 2025) | [Sparer 7,4 milliarder australske dollar i året fra 2029–30 (PBO Australia 2025, PDF-s. 14)](https://www.pbo.gov.au/sites/default/files/2025-06/PBO%20-%202025%20Election%20Commitments%20Report.pdf#page=14) |
+| **7. Krav og forbud** | Varmepumpe når kjelen byttes (GroenLinks-PvdA, Nederland 2025) | [Listet uten beløp (CPB 2025b, PDF-s. 183)](https://www.cpb.nl/system/files/cpbmedia/CPB-Keuzes-in-Kaart-2027-2030.pdf#page=183) |
+| **8. Strukturreformer** | Pensjonsalderen følger levealderen fullt ut (VVD, Nederland 2025) | [Null i 2030, sparer 2,7 milliarder euro i 2060 (CPB 2025b, PDF-s. 187)](https://www.cpb.nl/system/files/cpbmedia/CPB-Keuzes-in-Kaart-2027-2030.pdf#page=187) |
+| | Innholdet i helseforsikringen fryses (D66, Nederland 2025) | [Sparer 0,5 milliarder euro i 2030 og 7,7 i 2060 (CPB 2025b, PDF-s. 211)](https://www.cpb.nl/system/files/cpbmedia/CPB-Keuzes-in-Kaart-2027-2030.pdf#page=211) |
+
+### Hva det er mest av
+
+- **Nederland:** Av 1 102 punkter i tiltakslistene for 2025 gjelder 53 prosent utgifter, 38 prosent skatt, 8 prosent klima- og nitrogenkrav uten beløp og 1 prosent gjeld. Trygd (170) og helse (121) er størst på utgiftssiden (vår telling av [kapittel 13 (CPB 2025b, PDF-s. 167)](https://www.cpb.nl/system/files/cpbmedia/CPB-Keuzes-in-Kaart-2027-2030.pdf#page=167)).
+- **Australia:** Tre av fire løfter, 481 av 637, påvirker bare utgiftene (vår sum av tallene for [Labor (PBO Australia 2025, PDF-s. 35)](https://www.pbo.gov.au/sites/default/files/2025-06/PBO%20-%202025%20Election%20Commitments%20Report.pdf#page=35), [Koalisjonen (PBO Australia 2025, PDF-s. 46)](https://www.pbo.gov.au/sites/default/files/2025-06/PBO%20-%202025%20Election%20Commitments%20Report.pdf#page=46), [De grønne (PBO Australia 2025, PDF-s. 58)](https://www.pbo.gov.au/sites/default/files/2025-06/PBO%20-%202025%20Election%20Commitments%20Report.pdf#page=58) og [den uavhengige kandidaten (PBO Australia 2025, PDF-s. 67)](https://www.pbo.gov.au/sites/default/files/2025-06/PBO%20-%202025%20Election%20Commitments%20Report.pdf#page=67)).
+- **Belgia:** Nesten hvert fjerde tiltak i 2024 gjaldt [skatt og avgift (Federaal Planbureau 2024a, PDF-s. 1)](https://www.plan.be/sites/default/files/documents/PRESS_20240507_FR.pdf#page=1), som var den største gruppen.
+- **Canada:** Vi har ikke funnet tall for typer. Budsjettkontoret beregnet [92 forslag før valget i 2025, og 60 ble offentliggjort (PBO Canada 2026, PDF-s. 13)](https://distribution-a617274656661637473.pbo-dpb.ca/3553faeca5c180373c123eb94c943e8516fa14073b112b673897ab1c9c79a6d8#page=13).
+
+### Hva som faller utenfor
+
+- **Mål uten virkemiddel:** Belgia godtar ikke [en bestemt sysselsettingsandel (Federaal Planbureau 2024b, PDF-s. 6)](https://www.plan.be/sites/default/files/documents/oth_dc2024_12965_nl.pdf#page=6) som tiltak. Australia utelot et sykehusløfte fordi [tid og statlig bidrag ikke var oppgitt (PBO Australia 2025, PDF-s. 73)](https://www.pbo.gov.au/sites/default/files/2025-06/PBO%20-%202025%20Election%20Commitments%20Report.pdf#page=73).
+- **Kompliserte nye ordninger:** I Nederland var [lavere egenandel for kronisk syke (D66) (CPB 2025b, PDF-s. 210)](https://www.cpb.nl/system/files/cpbmedia/CPB-Keuzes-in-Kaart-2027-2030.pdf#page=210) og [skatt på realiserte formuesgevinster (BBB) (CPB 2025b, PDF-s. 232)](https://www.cpb.nl/system/files/cpbmedia/CPB-Keuzes-in-Kaart-2027-2030.pdf#page=232) for komplekse til å bli tallfestet i tide.
+- **Det staten ikke bestemmer alene:** Nederland utelater forslag som avhenger av [kommuner, EU eller private (CPB 2025a, PDF-s. 4)](https://www.cpb.nl/system/files/cpbmedia/CPB-publicatie-startnotitie-keuzes-in-kaart-2027-2030.pdf#page=4).
+- **Rene lovendringer:** Australia tok ikke med [forbud mot politiske donasjoner fra enkelte bransjer (PBO Australia 2025, PDF-s. 24)](https://www.pbo.gov.au/sites/default/files/2025-06/PBO%20-%202025%20Election%20Commitments%20Report.pdf#page=24).
+- **Inntekter fra mer kontroll:** Nederland regner [aldri netto gevinst av strengere tilsyn (CPB 2025a, PDF-s. 27)](https://www.cpb.nl/system/files/cpbmedia/CPB-publicatie-startnotitie-keuzes-in-kaart-2027-2030.pdf#page=27). Belgia krever at partiet oppgir [hvilken skatt eller svindel det gjelder (Federaal Planbureau 2024b, PDF-s. 8)](https://www.plan.be/sites/default/files/documents/oth_dc2024_12965_nl.pdf#page=8).
+- **Hele politikkområder:** Belgia holder [utenriks, undervisning, sikkerhet og etiske spørsmål (Federaal Planbureau 2024a, PDF-s. 2)](https://www.plan.be/sites/default/files/documents/PRESS_20240507_FR.pdf#page=2) utenfor.
+
+### Hva vi leser ut av dette
+
+- **Strukturreformer kan beregnes** når de kan uttrykkes som satser eller aldersgrenser. Men gevinsten kommer ofte etter 2030. Med kort horisont ser de verdiløse ut (vår vurdering).
+- **Et beløp er ikke alltid en beregning.** I Nederland har partiet selv satt summen i minst 217 av 1 003 utgifts- og skattepunkter (vår telling). Canada [beregner ikke faste beløp (PBO Canada 2023, PDF-s. 21)](https://distribution-a617274656661637473.pbo-dpb.ca/b8441f9fba4284af9b1e8ab7bf4c11fde44dff291fd6f42e9214915b86576f37#page=21). I 2019 ble de [listet uten analyse, og mange forvekslet dem med ekte beregninger (PBO Canada 2019, PDF-s. 12)](https://distribution-a617274656661637473.pbo-dpb.ca/46fb96f142c3712466ffcad29bc7b93dc86b40ea7d7f7c9c817f8a7c0c99d2ea#page=12).
+- **Grensen flytter seg.** Belgia manglet verktøy for formuesskatt i 2019. Planbyrået bestilte en studie og [laget et verktøy til valget i 2024 (Federaal Planbureau 2024c, PDF-s. 5)](https://www.plan.be/sites/default/files/documents/wp_dc202408_12957_fr.pdf#page=5).
+- **For en norsk ordning** bør partiene oppgi virkemiddel, og tabellene bør skille mellom beregnet virkning og partiets eget beløp (vår vurdering).
+
+**Forbehold:** Et punkt er ikke det samme som et løfte, for ett løfte kan være delt i flere. Partier med lange lister teller mest. De kanadiske eksemplene er funnet ved søk og er ikke et representativt utvalg. Fra Belgia har vi ikke funnet beløp per parti.
 
 ## Det vi ikke vet
 
@@ -188,6 +233,7 @@ Alt her er vår vurdering.
 
 - **Belgia:** [resultatsiden for 2024](https://www.dc2024.be) og [resultatsiden for 2019](https://www.dc2019.be). Nettstedene avviser oss. Loven, regelboka, pressemeldingene og evalueringene er åpnet.
 - **Irland:** [oversiktssiden for partienes beregninger](https://www.gov.ie/en/department-of-finance/publications/political-party-costings-2026/). Vi har bare tre av filene, og nettstedet avviser oss.
+- **Canada:** budsjettkontorets [samlede liste over beregninger](https://www.pbo-dpb.ca/en/epc-estimates--estimations-cpe). Listen lastes fra en adresse vi ikke har tilgang til.
 - **Storbritannia:** Fra IFS har vi åpningsinnlegget og fire presentasjoner, ikke [resten av sidene om valget i 2024](https://ifs.org.uk/election-2024).
 - **New Zealand og New South Wales:** nettstedene til [New Zealands finansdepartement](https://www.treasury.govt.nz) og [budsjettkontoret i New South Wales](https://www.parliament.nsw.gov.au/pbo) avviser oss. De er derfor ikke med i sammenligningen.
 
