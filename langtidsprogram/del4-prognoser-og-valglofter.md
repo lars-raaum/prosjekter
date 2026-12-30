@@ -1,0 +1,188 @@
+# Langtidsprognoser og valgløfter: hvem regner, når og for hvem?
+
+## Slik er dette laget
+
+- **Lars** valgte temaene, landene og de to hovedpunktene. **KI (Claude, laget av Anthropic)** fant og leste kildene, valgte eksemplene og skrev utkastet.
+- **Lest:** Dokumentene er stort sett lest i utvalgte deler. Den belgiske loven og de aktuelle paragrafene i den australske er lest i originalen. Den kanadiske er lest slik budsjettkontoret gjengir den.
+- **Påstander uten lenke** er merket som vår vurdering, vår lesning eller vår telling.
+- **Ikke gjort:** Ingen uavhengig leser har kontrollert dokumentet.
+- PDF-s. betyr sidetallet i PDF-filen. Status per 30. desember 2026.
+
+## Svaret
+
+1. **Langtidsprognoser er regnestykker over dagens politikk, ikke spådommer.** Én forutsetning kan doble problemet. I Norge går inndekningsbehovet i 2060 fra 6,2 til 13,8 prosent av BNP for Fastlands-Norge hvis standarden i tjenestene vokser som før.
+2. **Den som velger forutsetningene, setter rammen for debatten.** I Norge er det Finansdepartementet. I Nederland og Storbritannia er det uavhengige organer. I Danmark lager vismennene et konkurrerende anslag.
+3. **Fire OECD-land har uavhengig beregning av valgløfter i nasjonale valg:** Nederland, Belgia, Canada og Australia. De har løst det ulikt, og bare Belgia har gjort det pliktig før valget.
+4. **Tidspunktet skiller mest.** Nederland publiserte 19 dager før valget i 2025, Belgia 33 dager før i 2024. Canada publiserer løfte for løfte. Australias samlede regnskap kommer først etter valget.
+5. **Alle fire har en fortrolig fase.** Partiene kan endre eller trekke forslag før tallene blir offentlige. Vi ser derfor ikke hele virkningen.
+
+Punkt 2, 4 og 5 er vår vurdering. Belegget står under.
+
+## 1. Langtidsprognoser: slik lages og brukes de
+
+Alle sju landene starter med befolkningen, viderefører dagens politikk og ser om pengene strekker til. Forskjellene ligger i hvem som velger forutsetningene, og hva tallet brukes til (vår vurdering).
+
+### Slik lages de: Norge som eksempel
+
+1. **Befolkningen:** Perspektivmeldingen 2024 bygger på [hovedalternativet til SSB, justert for flyktninger fra Ukraina (Finansdepartementet 2024, PDF-s. 8)](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=8).
+2. **Uendret politikk:** Dagens [velferdsordninger og skattesystem videreføres (Finansdepartementet 2024, PDF-s. 141)](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=141). Kostbare velferdsreformer og [effektiviserende reformer er ikke regnet med (Finansdepartementet 2024, PDF-s. 144)](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=144).
+3. **Standard og produktivitet:** Departementet antar at standarden i offentlige tjenester vokser [0,1 prosent i året. Fra 2010 til 2020 var veksten 0,6 (Finansdepartementet 2024, PDF-s. 155)](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=155).
+4. **Resultatet:** Utgifter og inntekter settes mot hverandre. Gapet kalles inndekningsbehov og er [0 i 2033 og 6,2 prosent av BNP for Fastlands-Norge i 2060 (Finansdepartementet 2024, PDF-s. 143)](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=143). Meldingen understreker selv at det ikke er en prognose.
+
+### Ett valg kan flytte hele svaret
+
+| Hva endres? | Virkning på inndekningsbehovet i 2060 (6,2 prosent) |
+|---|---|
+| Standarden vokser som før | [Opp til 13,8, altså mer enn doblet (Finansdepartementet 2024, PDF-s. 155)](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=155) |
+| Fondet er 30 prosent mindre verdt | [Opp 2,7 (Finansdepartementet 2024, PDF-s. 145)](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=145) |
+| Sysselsettingen øker 10 prosent | [Ned 4,1 (Finansdepartementet 2024, PDF-s. 146)](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=146) |
+| Offentlig forvaltning blir mer effektiv | [Ned 3,2 (Finansdepartementet 2024, PDF-s. 146)](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=146) |
+| Færre går over til uføretrygd | [Ned 2,2 (Finansdepartementet 2024, PDF-s. 146)](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=146) |
+
+Den største usikkerheten er altså et politisk valg: hvor mye bedre tjenestene skal bli (vår vurdering).
+
+### Hvem velger forutsetningene?
+
+| Land | Hvem regner? | Eksempel på forutsetning eller resultat |
+|---|---|---|
+| Norge | Finansdepartementet | [Lav standardvekst (Finansdepartementet 2024, PDF-s. 155)](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=155) |
+| Danmark | Finansministeriet, med vismennene som motstemme | [Høyere ventet innvandring løftet handlingsrommet i 2026 (Finansministeriet 2026)](https://fm.dk/nyheder/nyhedsarkiv/2026/august/regeringen-fremsaetter-teknisk-finanslovforslag-og-kan-praesentere-opjustering-af-det-finanspolitiske-raaderum) |
+| Sverige | Konjunkturinstitutet og departementet, hver for seg | [Uendret bemanning i tjenestene fram til 2060 (Konjunkturinstitutet 2026, PDF-s. 6)](https://www.konj.se/media/pepjpihc/specialstudie-124-hallbarhetsrapport-2026-for-de-offentliga-finanserna.pdf#page=6) |
+| Finland | En uavhengig enhet i Finansdepartementet lager makroprognosen | [Rådet for finanspolitikk bekrefter prognosen (Finansministeriet i Finland 2026, PDF-s. 8)](https://julkaisut.valtioneuvosto.fi/server/api/core/bitstreams/6e8a57bd-821c-465c-94ef-57a15222ddbf/content#page=8) |
+| Nederland | Planbyrået CPB | [Uendret politikk gir en gjeld på 126 prosent av BNP i 2060 (CPB 2025b, PDF-s. 16)](https://www.cpb.nl/system/files/cpbmedia/CPB-Keuzes-in-Kaart-2027-2030.pdf#page=16) |
+| Storbritannia | Office for Budget Responsibility (OBR), 50 år fram | [Skattegrensene følger lønningene, selv om loven sier prisene (OBR 2026)](https://obr.uk/frs/fiscal-risks-and-sustainability-july-2026/) |
+| Australia | Finansdepartementet, 40 år fram | [Skattene holdes under et tak på 24,2 prosent av BNP (Australian Treasury 2026, PDF-s. 288)](https://treasury.gov.au/sites/default/files/2026-09/p2026-797917.pdf#page=288) |
+
+- **Faget er også omstridt:** En nederlandsk økonom mener at prognosene for folkepensjonen har vært [for pessimistiske i førti år (de Beer 2025, PDF-s. 2)](https://pure.uva.nl/ws/files/357403266/292-295_deBeer.pdf#page=2).
+- **Politikken kan ligge i forutsetningen:** I Australia var skattetaket i 2021 [regjeringens eget løfte på 23,9 prosent (Australian Treasury 2021, PDF-s. 12)](https://treasury.gov.au/sites/default/files/2021-06/p2021_182464.pdf#page=12). Sjefen for departementet sier at 40-årstall [bare kan være illustrative (Kennedy 2023)](https://treasury.gov.au/speech/2023-intergenerational-report).
+
+### Slik brukes de
+
+- **Som handlingsrom:** Danske vismenn anslår rommet fram til 2035 til 86 milliarder kroner, [18 milliarder lavere enn ministeriet (De Økonomiske Råd 2026b, PDF-s. 3)](https://dors.dk/files/media/E26_Hovedkonklusioner.pdf#page=3). Da får opposisjonen to tall å velge mellom.
+- **Som utløser for kutt:** I mars 2025 viste OBRs prognose at regjeringens regel ville bli brutt. Regjeringen svarte med tiltak verdt [14 milliarder pund (OBR 2025a, PDF-s. 19)](https://obr.uk/docs/dlm_uploads/OBR_Economic_and_fiscal_outlook_March_2025.pdf#page=19). En del ble [reversert samme sommer (OBR 2025b, PDF-s. 142)](https://obr.uk/docs/dlm_uploads/OBR_Economic_and_fiscal_outlook_November_2025.pdf#page=142).
+- **Som startpunkt for valget:** I Nederland gir en gruppe embetsfolk råd om handlingsrommet [drøyt ett år før valget, ut fra CPBs framskriving (Federaal Planbureau 2019, PDF-s. 11)](https://www.plan.be/sites/default/files/documents/WP_201912_12111_FR.pdf#page=11). I Finland forbereder partiene sammen [mål for budsjettbalansen over flere valgperioder (Parlamentarisk arbeidsgruppe 2026, PDF-s. 4)](https://julkaisut.valtioneuvosto.fi/server/api/core/bitstreams/1bae1435-04e6-4e5d-8ed5-0e4d14e17f36/content#page=4).
+- **Som grunnlag for reformer:** OECD mener at de belgiske rapportene om aldring har fått regjeringer til å [endre kurs i flere pensjonsreformer (OECD 2023, PDF-s. 10)](https://www.plan.be/sites/default/files/documents/REP_OECD2023MAIN_EN.pdf#page=10).
+- **Som felles virkelighet i Norge:** Teknologirådet fant at stortingsdebatten i 2013 [holdt seg innenfor meldingens rammer (Teknologirådet 2014, PDF-s. 21)](https://media.wpd.digital/teknologiradet/uploads/2018/05/Perspektivmeldingen-en-enighetsmaskin-WEB.pdf#page=21). Rådgivende utvalg minner om at handlingsrommet bare viser [hva man har hvis man ikke endrer noe (Rådgivende utvalg 2026, PDF-s. 3)](https://www.regjeringen.no/contentassets/780c856a11be4b79b8d933e7c5c2fb40/radgivende-utvalg-for-finanspolitiske-analyser-uttalelse-2026.pdf#page=3).
+- **Mot:** Partiene bruker også modellen selv. Rødt og SV viste i 2025 til departementets egne tall for å [dekke hele behovet med økt skatt (Finanskomiteen 2025, PDF-s. 34)](https://www.stortinget.no/globalassets/pdf/innstillinger/stortinget/2024-2025/inns-202425-180s.pdf#page=34).
+
+### Fra prognose til bindende ramme
+
+Fem av landene kobler anslagene til tak på utgiftene. Norge og Australia har ikke samlede flerårige rammer (vår vurdering). Takene binder, men alle kan endres:
+
+| Land | Hvem kan endre? | Eksempel |
+|---|---|---|
+| Danmark | Folketinget, ved ny lov | Grensen for underskudd ble hevet [fra 0,5 til 1,0 prosent av BNP (lov 886/2022)](https://www.retsinformation.dk/eli/lta/2022/886) |
+| Sverige | Riksdagen | Ny regjering foreslo [126 milliarder kroner mer for 2023 (Finansutskottet 2022)](https://data.riksdagen.se/dokument/HA01FiU1.html) |
+| Finland | Regjeringen selv | Hevet med [900 millioner euro for 2022 (Finansministeriet i Finland 2022, PDF-s. 16)](https://julkaisut.valtioneuvosto.fi/server/api/core/bitstreams/36d3a37b-d452-4765-84bf-6de17d808560/content#page=16) |
+| Nederland | Regjeringen selv | Senket i 2026, blant annet for å [gi skattelette (Raad van State 2026, PDF-s. 44)](https://www.rijksoverheid.nl/site/binaries/site-content/collections/documents/2026/09/15/advies-raad-van-state-miljoenennota-2027/advies-raad-van-state-miljoenennota-2027-en-septemberrapportage.pdf#page=44) |
+| Storbritannia | Regjeringen, men nye regler må [godkjennes av Underhuset (Budget Responsibility and National Audit Act 2011, PDF-s. 4)](https://obr.uk/download/budget-responsibility-and-national-audit-act-2011/#page=4) | Reglene vurderes nå [én gang i året, ikke to (Finance Act 2026, § 254)](https://obr.uk/download/finance-act-2026-section254/#page=1) |
+
+Styrken er at en endring blir synlig og må begrunnes, ikke at den er umulig (vår vurdering).
+
+## 2. Ordninger for å beregne valgløfter
+
+OECD fant i 2023 at bare fire medlemsland har [uavhengig beregning av valgløfter (OECD 2023, PDF-s. 76)](https://www.plan.be/sites/default/files/documents/REP_OECD2023MAIN_EN.pdf#page=76): Nederland (fra 1986), Australia (fra 2013), Belgia og Canada (begge fra 2019). Estland har en variant der Finansdepartementet regner.
+
+### Oversikt
+
+| Land og organ | Frivillig eller pliktig? | Når blir tallene offentlige? | Offentlig eller fortrolig? |
+|---|---|---|---|
+| **Nederland**, CPB | [Frivillig, uten lov. Å stå utenfor oppfattes negativt (Federaal Planbureau 2019, PDF-s. 9)](https://www.plan.be/sites/default/files/documents/WP_201912_12111_FR.pdf#page=9) | [19 dager før valget i 2025 (CPB 2025a, PDF-s. 7)](https://www.cpb.nl/system/files/cpbmedia/CPB-publicatie-startnotitie-keuzes-in-kaart-2027-2030.pdf#page=7), alle partier samtidig | [Fortrolig til publisering (CPB 2025a, PDF-s. 6)](https://www.cpb.nl/system/files/cpbmedia/CPB-publicatie-startnotitie-keuzes-in-kaart-2027-2030.pdf#page=6), deretter alt |
+| **Belgia**, Federaal Planbureau | [Pliktig for partier i Kammeret (lov 22.5.2014, art. 3, PDF-s. 1)](https://www.plan.be/sites/default/files/documents/LAW_20140722_01_MIX.pdf#page=1) | [Senest 30 dager før valget (lovendring 2018, art. 5, PDF-s. 3)](https://www.dekamer.be/FLWB/pdf/54/3227/54K3227005.pdf#page=3). I 2024: 33 dager | Fortrolig underveis. [Endrede og trukne tiltak oppgis ikke (Federaal Planbureau 2024a, PDF-s. 2)](https://www.plan.be/sites/default/files/documents/PRESS_20240507_FR.pdf#page=2) |
+| **Canada**, budsjettkontoret PBO | [Frivillig, på forespørsel (PBO Canada 2023, PDF-s. 7)](https://distribution-a617274656661637473.pbo-dpb.ca/b8441f9fba4284af9b1e8ab7bf4c11fde44dff291fd6f42e9214915b86576f37#page=7) | Løpende i valgkampen, [etter at partiet har kunngjort løftet (PBO Canada 2023, PDF-s. 7)](https://distribution-a617274656661637473.pbo-dpb.ca/b8441f9fba4284af9b1e8ab7bf4c11fde44dff291fd6f42e9214915b86576f37#page=7) | [Fortrolig til løftet er kunngjort (PBO Canada 2023, PDF-s. 10)](https://distribution-a617274656661637473.pbo-dpb.ca/b8441f9fba4284af9b1e8ab7bf4c11fde44dff291fd6f42e9214915b86576f37#page=10) |
+| **Australia**, budsjettkontoret PBO: før valget | [Frivillig, på forespørsel (Parliamentary Service Act 1999, § 64H og § 64J)](https://www.legislation.gov.au/C2004A00536/2019-03-01/2019-03-01/text/original/epub/OEBPS/document_1/document_1.html) | [I valgkampen: så snart som mulig, og før valgdagen (§ 64L)](https://www.legislation.gov.au/C2004A00536/2019-03-01/2019-03-01/text/original/epub/OEBPS/document_1/document_1.html) | [Kan være fortrolig før valgkampen, men ikke under den (§ 64H og § 64L)](https://www.legislation.gov.au/C2004A00536/2019-03-01/2019-03-01/text/original/epub/OEBPS/document_1/document_1.html) |
+| **Australia**, PBO: etter valget | [Pliktig for partier med minst fem medlemmer i parlamentet (§ 64MA)](https://www.legislation.gov.au/C2004A00536/2019-03-01/2019-03-01/text/original/epub/OEBPS/document_1/document_1.html) | [Tidligst rundt 30 dager etter valgkampperioden (§ 64MA)](https://www.legislation.gov.au/C2004A00536/2019-03-01/2019-03-01/text/original/epub/OEBPS/document_1/document_1.html) | [Offentlig (§ 64MC)](https://www.legislation.gov.au/C2004A00536/2019-03-01/2019-03-01/text/original/epub/OEBPS/document_1/document_1.html) |
+| **Estland**, Finansdepartementet | Ikke partienes valg (vår lesning). [Departementet gjør det på eget initiativ (ERR 2019)](https://news.err.ee/911449/ministry-analysis-brings-clarity-to-parties-manifesto-promises-costs) | [Før valget, siden 2007 (ERR 2026)](https://news.err.ee/1610159518/finance-ministry-to-use-artificial-intelligence-in-its-election-promises-analysis). I 2019: om lag to uker | [Offentlig. Partiene får kommentere først (ERR 2019)](https://news.err.ee/911449/ministry-analysis-brings-clarity-to-parties-manifesto-promises-costs) |
+
+### Tidslinjen: dager før valget
+
+| Steg | Belgia (loven) | Nederland (2025) | Canada (fast valgdato) |
+|---|---|---|---|
+| Partiene leverer | 115 | 98 | Løpende fra [120 (PBO Canada 2019, PDF-s. 14)](https://distribution-a617274656661637473.pbo-dpb.ca/46fb96f142c3712466ffcad29bc7b93dc86b40ea7d7f7c9c817f8a7c0c99d2ea#page=14) |
+| Partiene får se tallene | 75 | 35 | Etter hvert som de er klare |
+| Siste frist for endringer | 45 | 31 | Kan trekkes til rapporten er levert |
+| Siste frist for å trekke seg | Ikke mulig for partiet, bare for tiltak | 22 | Samme |
+| Publisering | Senest 30 | 19 | Etter kunngjøring |
+
+Kilder: [Belgia (lovendring 2018, PDF-s. 2–3)](https://www.dekamer.be/FLWB/pdf/54/3227/54K3227005.pdf#page=2), [Nederland (CPB 2025a, PDF-s. 6–7)](https://www.cpb.nl/system/files/cpbmedia/CPB-publicatie-startnotitie-keuzes-in-kaart-2027-2030.pdf#page=7) og [Canada (PBO Canada 2019, PDF-s. 14–15)](https://distribution-a617274656661637473.pbo-dpb.ca/46fb96f142c3712466ffcad29bc7b93dc86b40ea7d7f7c9c817f8a7c0c99d2ea#page=14). Dagene for Nederland har vi regnet ut fra valget 29. oktober 2025.
+
+- **Belgia har flyttet fristene fram.** I 2014-loven skulle partiene levere [100 dager før, og tallene komme 15 dager før (lov 22.5.2014, art. 5, PDF-s. 1)](https://www.plan.be/sites/default/files/documents/LAW_20140722_01_MIX.pdf#page=1).
+- **Uventede valg er svakheten.** Ved valget i 2021 fikk Canadas budsjettkontor [35 dager i stedet for 120 (PBO Canada 2021, PDF-s. 4)](https://distribution-a617274656661637473.pbo-dpb.ca/7039b1e75c9a995eb0c6bfa8bfc0e5d18bc435c2b159ab30a405c34fcb95bd76#page=4). Kontoret nedprioriterte da tiltak [under 100 millioner dollar over fem år (PBO Canada 2021, PDF-s. 11)](https://distribution-a617274656661637473.pbo-dpb.ca/7039b1e75c9a995eb0c6bfa8bfc0e5d18bc435c2b159ab30a405c34fcb95bd76#page=11).
+- **Loven sier ikke hva som skjer ved brudd.** Vi fant ingen sanksjon i den belgiske loven mot partier som ikke leverer (vår lesning).
+
+### Hva blir regnet på?
+
+| Land | Utvalg | Hva måles? | Omfang og bemanning |
+|---|---|---|---|
+| Nederland | Bredt, men tiltak må være verdt [minst 0,2 milliarder euro (CPB 2025a, PDF-s. 4)](https://www.cpb.nl/system/files/cpbmedia/CPB-publicatie-startnotitie-keuzes-in-kaart-2027-2030.pdf#page=4) | Budsjett, økonomi, fordeling og gjeld i 2060 | 1 457 tiltak, 60 årsverk |
+| Belgia | Partiet velger [3–5 prioriteringer (lovendring 2018, PDF-s. 2)](https://www.dekamer.be/FLWB/pdf/54/3227/54K3227005.pdf#page=2), høyst [30 tiltak (Federaal Planbureau 2024b, PDF-s. 9)](https://www.plan.be/sites/default/files/documents/oth_dc2024_12965_nl.pdf#page=9) | Budsjett, vekst, jobb, kjøpekraft og CO2 | 314 tiltak, 35 årsverk |
+| Canada | Ett løfte om gangen | Mest budsjett | 130 tiltak, 30 årsverk |
+| Australia | Alle løfter av betydning, etter valget | Bare budsjett | 316 tiltak, 43 årsverk |
+
+Omfang og bemanning er fra [valgene i 2021, 2019, 2021 og 2022 (OECD 2023, PDF-s. 91)](https://www.plan.be/sites/default/files/documents/REP_OECD2023MAIN_EN.pdf#page=91). Hva som måles, er fra [samme rapport (OECD 2023, PDF-s. 77)](https://www.plan.be/sites/default/files/documents/REP_OECD2023MAIN_EN.pdf#page=77). Tallet på årsverk gjelder egne ansatte som deltok.
+
+- **Reglene former løftene.** Nederland og Belgia har tak på hvor mye partiene kan hente inn på generelle kutt i statens drift. Nederland godtar [høyst 0,2 milliarder euro i 2030 (CPB 2025a, PDF-s. 24)](https://www.cpb.nl/system/files/cpbmedia/CPB-publicatie-startnotitie-keuzes-in-kaart-2027-2030.pdf#page=24), Belgia [0,5 prosent av driften per år (Federaal Planbureau 2024b, PDF-s. 8)](https://www.plan.be/sites/default/files/documents/oth_dc2024_12965_nl.pdf#page=8).
+- **Store systemendringer faller lett utenfor.** Belgia regner [ikke på systemreformer (Federaal Planbureau 2024b, PDF-s. 8)](https://www.plan.be/sites/default/files/documents/oth_dc2024_12965_nl.pdf#page=8). I 2024 ble [301 tiltak beregnet, mens 41 ikke lot seg tallfeste (Federaal Planbureau 2024a, PDF-s. 1)](https://www.plan.be/sites/default/files/documents/PRESS_20240507_FR.pdf#page=1).
+- **Estland lar være å summere per parti,** fordi [ikke alle løfter kan tallfestes (ERR 2019)](https://news.err.ee/911449/ministry-analysis-brings-clarity-to-parties-manifesto-promises-costs).
+
+### Land uten fast, uavhengig ordning
+
+- **Storbritannia:** OBR har [ikke lov til å vurdere alternativ politikk (Budget Responsibility and National Audit Act 2011, PDF-s. 5)](https://obr.uk/download/budget-responsibility-and-national-audit-act-2011/#page=5). Finansdepartementet publiserte derimot egne beregninger av [opposisjonens forslag fra februar til mai 2024 (HM Treasury 2024)](https://www.gov.uk/government/publications/opposition-policy-costings-2024). I selve valgkampperioden [skal departementene ikke gjøre det (Cabinet Office 2024)](https://www.gov.uk/government/publications/election-guidance-for-civil-servants/general-election-guidance-2024-guidance-for-civil-servants-html). Evalueringen av OBR fra 2025 [fraråder å gi OBR oppgaven (van Geest mfl. 2025, PDF-s. 13)](https://obr.uk/docs/dlm_uploads/External-review-of-the-Office-for-Budget-Responsibility-2025.pdf#page=13). Et privat institutt, IFS, regner [uoppfordret på de største partiene (Bolhuis 2018, kap. 3, PDF-s. 8)](https://scholarlypublications.universiteitleiden.nl/download/1887/66127/6#page=8).
+- **Irland:** Partiene kan få forslag beregnet [i fortrolighet hos Finansdepartementet (Bolhuis 2018, kap. 3, PDF-s. 8)](https://scholarlypublications.universiteitleiden.nl/download/1887/66127/6#page=8). Ifølge søketreff blir svarene offentlige først etter valget. Det har vi ikke fått bekreftet.
+- **Sverige:** Riksdagens utredningstjänst regner på [oppdrag fra representanter og partikontorer (Riksdagen u.å.)](https://www.riksdagen.se/sv/sa-fungerar-riksdagen/riksdagsforvaltningen/kammaravdelningen/). Vi har ikke funnet en egen ordning for valg.
+- **Danmark og Finland:** Vi har ikke funnet noen offisiell ordning for valgløfter.
+- **Norge:** Departementene regner på spørsmål fra partiene. Til budsjettet for 2025 var det [over 3 500 spørsmål fra partigruppene (Stortinget 2024)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Referater/Stortinget/2024-2025/refs-202425-12-05/?all=true). Det er knyttet til budsjettet, ikke valget. Finansdepartementet har offentlige regneregler for skatt, som skal være [uavhengige av hvem som foreslår endringen (Finansdepartementet 2026, PDF-s. 3)](https://www.regjeringen.no/contentassets/4555aa40fc5247de9473e99a5452fdfd/beregningskonvensjoner-2027.pdf#page=3). Vi har ikke funnet noe tilsvarende for utgifter eller valgløfter.
+
+### Virker det?
+
+**For**
+
+- **Bedre forslag:** Belgiske partier sier at de [spisset tiltakene i dialogen med planbyrået (OECD 2023, PDF-s. 89)](https://www.plan.be/sites/default/files/documents/REP_OECD2023MAIN_EN.pdf#page=89), og at det ble dyrere å love uten belegg.
+- **Lettere forhandlinger:** Partier som havnet i regjering, sier at tallene [gjorde forhandlingene raskere (OECD 2023, PDF-s. 90)](https://www.plan.be/sites/default/files/documents/REP_OECD2023MAIN_EN.pdf#page=90). I Nederland regner CPB også på [koalisjonsavtalen (CPB og PBL 2026, PDF-s. 4)](https://www.cpb.nl/system/files/cpbmedia/CPB_publicatie-analyse-coalitieakkoord-2026-2030.pdf#page=4).
+- **Et varsel om politikken:** Bolhuis finner at regnestykkene i Nederland [varsler godt hva regjeringen gjør (Bolhuis 2018, kap. 12, PDF-s. 10)](https://scholarlypublications.universiteitleiden.nl/download/1887/66127/15#page=10).
+
+**Mot**
+
+- **Partiene velger det som ser bra ut.** Nesten alle de spurte i Belgia mener at fritt valg av tiltak [undergraver øvelsen (OECD 2023, PDF-s. 91)](https://www.plan.be/sites/default/files/documents/REP_OECD2023MAIN_EN.pdf#page=91). I 2019 varierte det [fra 3 til 47 tiltak per parti (OECD 2023, PDF-s. 83)](https://www.plan.be/sites/default/files/documents/REP_OECD2023MAIN_EN.pdf#page=83).
+- **Ansvarligheten kommer ikke av seg selv.** I Belgia i 2019 dominerte [lavere inntekter og høyere utgifter (Federaal Planbureau 2019, PDF-s. 5)](https://www.plan.be/sites/default/files/documents/WP_201912_12111_FR.pdf#page=5).
+- **Store reformer taper.** Modellene måler kort sikt best. Noen partier mener det [belønner raske gevinster framfor sosiale reformer (OECD 2023, PDF-s. 93)](https://www.plan.be/sites/default/files/documents/REP_OECD2023MAIN_EN.pdf#page=93).
+- **Velgerne ser det bare delvis.** Nettstedet i Belgia fikk [rundt 5 000 besøk første dag, og så falt det raskt (OECD 2023, PDF-s. 86)](https://www.plan.be/sites/default/files/documents/REP_OECD2023MAIN_EN.pdf#page=86).
+
+OECD-rapporten er EU-finansiert og bygger på svar fra partier, eksperter og journalister. Den måler tilfredshet, ikke virkning. Vi har ikke funnet noen studie som måler virkningen på tvers av land.
+
+### Fra løfte til avtale: ett eksempel
+
+- Egenandelen i den nederlandske helseforsikringen var 170 euro i grunnlinjen for 2030. Før valget i 2025 fikk D66 regnet på [385 euro (CPB 2025b, PDF-s. 210)](https://www.cpb.nl/system/files/cpbmedia/CPB-Keuzes-in-Kaart-2027-2030.pdf#page=210), VVD på [440 (CPB 2025b, PDF-s. 187)](https://www.cpb.nl/system/files/cpbmedia/CPB-Keuzes-in-Kaart-2027-2030.pdf#page=187) og CDA på [440 (CPB 2025b, PDF-s. 235)](https://www.cpb.nl/system/files/cpbmedia/CPB-Keuzes-in-Kaart-2027-2030.pdf#page=235).
+- I avtalen mellom de tre ble den ventet å bli [520 euro (CPB og PBL 2026, PDF-s. 24)](https://www.cpb.nl/system/files/cpbmedia/CPB_publicatie-analyse-coalitieakkoord-2026-2030.pdf#page=24). Regnestykket varslet retningen, men ikke nivået (vår vurdering).
+
+## Hva det kan bety for Norge
+
+Alt her er vår vurdering.
+
+- **Vis alternativene i perspektivmeldingen.** Standardvekst betyr mer enn de fleste reformene. To eller tre likestilte baner ville gjort valget politisk, ikke teknisk.
+- **La noen andre enn departementet lage eller godkjenne prognosen.** Uten en felles grunnlinje blir regnestykker over valgløfter en strid om forutsetninger.
+- **Beregning av valgløfter er mulig uten lang erfaring.** Belgia og Canada kom i gang i 2019. Belgia viser også svakhetene: Partiene velger tiltakene selv, og systemreformer faller ut.
+- **Norge har én fordel: faste valgdatoer.** Stortinget sitter i [fire sammenhengende år (Grunnloven § 71)](https://lovdata.no/dokument/NL/lov/1814-05-17/KAPITTEL_3). Da slipper vi problemet Canada og Nederland har med korte frister.
+- **En norsk variant** kan være frivillig, med levering rundt 100 dager før valget, publisering 30 dager før og likt utvalg av temaer for alle partier. Det siste er OECDs råd til Belgia: [faste kategorier (OECD 2023, PDF-s. 96)](https://www.plan.be/sites/default/files/documents/REP_OECD2023MAIN_EN.pdf#page=96).
+- **Prisen:** Den som bestemmer hva som kan regnes på, får makt over hva som kan loves. Tiltak som ikke kan tallfestes, bør derfor vises, ikke skjules.
+
+## Det vi ikke vet
+
+- **Hva partiene strøk** etter å ha sett tallene. Det er fortrolig i både Nederland og Belgia, og kan være den viktigste virkningen.
+- **Hvor mye Australias ordning ble brukt i 2025.** Et søketreff sier at ingen ba om beregning i valgkampen. Vi har ikke fått åpnet rapporten.
+- **Om australsk lov er endret etter 2019.** Vi har lest versjonen fra 1. mars 2019.
+- **Hva som er årsak.** Politikere kan ha endret kurs av andre grunner enn prognosen.
+
+## Ikke åpnet
+
+- **Australia:** [budsjettkontorets rapport om valgløftene i 2025](https://www.pbo.gov.au/sites/default/files/2025-06/PBO%20-%202025%20Election%20Commitments%20Report.pdf). Nettstedet avviser oss.
+- **Irland:** [Finansdepartementets beregninger for partiene i 2026](https://www.gov.ie/en/department-of-finance/publications/political-party-costings-2026/). Nettstedet avviser oss.
+- **Storbritannia:** [Institute for Fiscal Studies om valget i 2024](https://ifs.org.uk/election-2024). Nettstedet avviser oss.
+- **Belgia:** [resultatsiden for 2024](https://www.dc2024.be). Arbeidsmiljøet slipper ikke gjennom til nettstedet. Loven, regelboka, pressemeldingene og evalueringene er åpnet.
+- **New Zealand og New South Wales:** nettstedene til [New Zealands finansdepartement](https://www.treasury.govt.nz) og [budsjettkontoret i New South Wales](https://www.parliament.nsw.gov.au/pbo) avviser oss. De er derfor ikke med i sammenligningen.
+
+## Kilder etter vekt
+
+- **Høy vekt:** lover, stortingsmeldinger, budsjettdokumenter og regelbøkene til organene som regner.
+- **Middels vekt:** OECD 2023, som bygger på svar fra de involverte. Federaal Planbureau 2019 og PBO Canada 2019 og 2021, som vurderer egen virksomhet. Bolhuis 2018, en doktoravhandling. van Geest mfl. 2025, der lederen selv har ledet CPB. Teknologirådet 2014, som bygger på én workshop.
+- **Lav vekt:** ERR 2019 og 2026, nyhetssaker fra estisk allmennkringkasting. Søketreff er merket i teksten.
