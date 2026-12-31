@@ -2,11 +2,11 @@
 
 ## Slik er dette laget
 
-- **Lars** valgte temaene, landene og de to hovedpunktene, og skaffet rapportene fra Australia, Irland og Institute for Fiscal Studies (IFS). **KI (Claude, laget av Anthropic)** fant og leste kildene, valgte eksemplene og skrev utkastet. En egen KI-agent samlet eksemplene i tillegget om typer løfter, og de er kontrollert mot kildene.
+- **Lars** valgte temaene, landene og de to hovedpunktene, og skaffet rapportene fra Australia, Irland og Institute for Fiscal Studies (IFS). **KI (Claude, laget av Anthropic)** fant og leste kildene, valgte eksemplene og skrev utkastet. En egen KI-agent samlet eksemplene i tillegget om typer løfter, og de er kontrollert mot kildene. Lars ba om delen om debatten i Norge og pekte på det norske utvalget.
 - **Lest:** Dokumentene er stort sett lest i utvalgte deler. Den belgiske loven og de aktuelle paragrafene i den australske er lest i originalen, i gjeldende versjon for Australia. Den kanadiske er lest slik budsjettkontoret gjengir den.
 - **Påstander uten lenke** er merket som vår vurdering, vår lesning eller vår telling.
 - **Ikke gjort:** Ingen uavhengig leser har kontrollert dokumentet.
-- PDF-s. betyr sidetallet i PDF-filen. Status per 30. desember 2026.
+- PDF-s. betyr sidetallet i PDF-filen. Status per 31. desember 2026.
 
 ## Svaret
 
@@ -165,6 +165,47 @@ OECD-rapporten er EU-finansiert og bygger på svar fra partier, eksperter og jou
 - Egenandelen i den nederlandske helseforsikringen var 170 euro i grunnlinjen for 2030. Før valget i 2025 fikk D66 regnet på [385 euro (CPB 2025b, PDF-s. 210)](https://www.cpb.nl/system/files/cpbmedia/CPB-Keuzes-in-Kaart-2027-2030.pdf#page=210), VVD på [440 (CPB 2025b, PDF-s. 187)](https://www.cpb.nl/system/files/cpbmedia/CPB-Keuzes-in-Kaart-2027-2030.pdf#page=187) og CDA på [440 (CPB 2025b, PDF-s. 235)](https://www.cpb.nl/system/files/cpbmedia/CPB-Keuzes-in-Kaart-2027-2030.pdf#page=235).
 - I avtalen mellom de tre ble den ventet å bli [520 euro (CPB og PBL 2026, PDF-s. 24)](https://www.cpb.nl/system/files/cpbmedia/CPB_publicatie-analyse-coalitieakkoord-2026-2030.pdf#page=24). Regnestykket varslet retningen, men ikke nivået (vår vurdering).
 
+## Norge: et faglig utvalg, men ikke et uavhengig råd
+
+Norge har et faglig utvalg som vurderer finanspolitikken hvert år: Rådgivende utvalg for finanspolitiske analyser. Det begynte som et metodeutvalg og fikk en større oppgave i 2021. Det er ikke et uavhengig finanspolitisk råd, og Stortinget har stemt ned to forslag om å gå lenger. Vi har ikke funnet noe norsk forslag om uavhengig beregning av valgløfter.
+
+### Fra metodeutvalg til finanspolitisk utvalg
+
+| Når | Hva skjedde |
+|---|---|
+| **1963–2003** | Finansdepartementet hadde [et eget Modellutvalg (Finanskomiteen 2011, PDF-s. 4)](https://www.stortinget.no/globalassets/pdf/innstillinger/stortinget/2010-2011/inns-201011-358.pdf#page=4). |
+| **31. mai 2011** | Et nytt utvalg for modell- og metodespørsmål [ble opprettet (Stortingets utredningsseksjon 2012, PDF-s. 7)](https://www.stortinget.no/globalassets/pdf/utredningsseksjonen/perspektiv/perspektiv-04-12.pdf#page=7), samme dag som Stortinget sa nei til et uavhengig råd. Det skulle [ikke gi råd om eller evaluere den økonomiske politikken (Finanskomiteen 2011, PDF-s. 4)](https://www.stortinget.no/globalassets/pdf/innstillinger/stortinget/2010-2011/inns-201011-358.pdf#page=4). |
+| **Sommeren 2021** | Utvalget fikk [utvidet mandat (Holden 2022, PDF-s. 2)](https://www.regjeringen.no/contentassets/2b11df1aa5464a31a8e912b8a9e5a651/presentasjon-uttalelse-2022.pdf#page=2): Det skal vurdere om finanspolitikken er bærekraftig på lang sikt, gi råd og komme med en årlig uttalelse. |
+| **Februar 2026** | Utvalget kritiserte budsjettavtalen direkte. Inndekning på over 5 milliarder kroner [strider mot intensjonen bak handlingsregelen (Rådgivende utvalg 2026, PDF-s. 3)](https://www.regjeringen.no/contentassets/780c856a11be4b79b8d933e7c5c2fb40/radgivende-utvalg-for-finanspolitiske-analyser-uttalelse-2026.pdf#page=3), mente det. |
+
+### Hva som skiller det fra et råd
+
+- **Utvalget sier det selv:** Det er [ikke et finanspolitisk råd slik OECD definerer det (Rådgivende utvalg 2022, PDF-s. 4)](https://www.regjeringen.no/contentassets/7b4babe05ca54578bee9dde5336db534/uttalelse-2022.pdf#page=4). Men det skriver også at oppgaven det har fått, vanligvis er sentral for slike råd.
+- **Uavhengigheten:** Medlemmene er forskere på deltid, sekretariatet kommer fra Finansdepartementet, og utvalget har [ikke egne ressurser (Holden 2026, PDF-s. 4)](https://www.uio.no/om/aktuelt/universitetsplassen/domus-bibliotheca/arrangementer/2026/vedlegg/pres_steinar.pdf#page=4). Holden ledet utvalget i 2022.
+- **Oppgavene:** Mandatet, slik [Holden gjengir det (Holden 2026, PDF-s. 3)](https://www.uio.no/om/aktuelt/universitetsplassen/domus-bibliotheca/arrangementer/2026/vedlegg/pres_steinar.pdf#page=3), nevner verken egne prognoser eller beregning av valgløfter (vår lesning).
+- **Gjennomslaget:** I 2023 ba utvalget om [en grundig faglig utredning av handlingsregelen (Rådgivende utvalg 2023, PDF-s. 4)](https://www.regjeringen.no/contentassets/d6a1db4d04db41fab4646a90317b0961/uttalelse_2023.pdf#page=4). I 2026 [etterlyste det den fortsatt (Rådgivende utvalg 2026, PDF-s. 3)](https://www.regjeringen.no/contentassets/780c856a11be4b79b8d933e7c5c2fb40/radgivende-utvalg-for-finanspolitiske-analyser-uttalelse-2026.pdf#page=3).
+
+### To forslag som falt
+
+- **2011, et uavhengig råd:** Fire representanter fra Høyre ville utrede det. Forslaget falt med [53 mot 47 stemmer (Stortinget 2011, PDF-s. 53)](https://www.stortinget.no/globalassets/pdf/referater/stortinget/2010-2011/s110531.pdf#page=53). [H, FrP, KrF og V var for, Ap, SV og Sp imot (Finanskomiteen 2011, PDF-s. 2)](https://www.stortinget.no/globalassets/pdf/innstillinger/stortinget/2010-2011/inns-201011-358.pdf#page=2).
+- **2025, en større rolle for dagens utvalg:** H, V og KrF ville at utvalget skulle [uttale seg om budsjettforslaget, med behandling i finanskomiteen (Finanskomiteen 2025, PDF-s. 3)](https://www.stortinget.no/globalassets/pdf/innstillinger/stortinget/2024-2025/inns-202425-180s.pdf#page=3). Det falt med [74 mot 29 stemmer (Stortinget 2025, PDF-s. 51)](https://www.stortinget.no/globalassets/pdf/referater/stortinget/2024-2025/refs-202425-04-08.pdf#page=51). Det ble stemt over sammen med tre andre forslag. FrP sto ikke bak denne gangen.
+- **Argumentet for:** Fagøkonomer trenger en fast arena for å [se myndighetene i kortene (Stortinget 2011, PDF-s. 22)](https://www.stortinget.no/globalassets/pdf/referater/stortinget/2010-2011/s110531.pdf#page=22). En BI-professor med plass i det svenske rådet [gjentok kravet i 2016 (BI 2016)](https://www.bi.no/forskning/business-review/articles/2016/06/norge-trenger-et-finanspolitisk-rad/).
+- **Argumentet mot:** Finansminister Sigbjørn Johnsen (Ap) ville ikke [flytte politikken ut av stortingssalen (Stortinget 2011, PDF-s. 26)](https://www.stortinget.no/globalassets/pdf/referater/stortinget/2010-2011/s110531.pdf#page=26). Han mente også at [SSB, IMF og OECD alt ga nok faglige råd (Finanskomiteen 2011, PDF-s. 4)](https://www.stortinget.no/globalassets/pdf/innstillinger/stortinget/2010-2011/inns-201011-358.pdf#page=4).
+- **En kobling:** Jan Tore Sanner (H) sto bak forslaget i 2011 og var [finansminister fra januar 2020 til oktober 2021 (Stortinget u.å.)](https://www.stortinget.no/no/Representanter-og-komiteer/Representantene/Representant/?perid=JTS&tab=Biography), da mandatet ble utvidet. Vi har ikke funnet regjeringens begrunnelse for å velge utvidelse framfor et nytt råd.
+
+### Valgløfter og utgiftsrammer
+
+- **Valgløfter:** Stortingets utredningsseksjon kjente den nederlandske ordningen i 2012. Den mente at beregning av alle forslag trolig var [lite aktuelt for et norsk råd, blant annet fordi det krever mye ressurser (Stortingets utredningsseksjon 2012, PDF-s. 4)](https://www.stortinget.no/globalassets/pdf/utredningsseksjonen/perspektiv/perspektiv-04-12.pdf#page=4).
+- **Flerårige rammer, 2003:** Finansdepartementet sa nei. [FrP, SV, Sp og Kystpartiet ville utrede saken videre (Finanskomiteen 2003)](https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Budsjett/2003-2004/innb-200304-006/3/).
+- **Flerårige rammer, 2015:** Et regjeringsoppnevnt utvalg sa nei fordi [et tak lett kunne bli et gulv (NOU 2015: 14, PDF-s. 157)](https://kudos.dfo.no/dokument/9a6d9cf5-1da0-4547-93b5-5e691ab683f1/filer/3685ce2c-6388-42ac-844c-faf316f9f85f.pdf#page=157) så lenge oljepengebruken økte.
+- **Flerårige rammer, 2026:** Finansdepartementet viser til at [OECD anbefalte dem for Norge i juni (Finansdepartementet 2026a, PDF-s. 89)](https://www.regjeringen.no/contentassets/a3f3b731f8fe42408c1eedb031003a98/no/pdfs/prp202620270001guldddpdfs.pdf#page=89).
+
+### Vår vurdering
+
+- **Norge har gått halve veien.** Utvalget skulle i 2011 ikke evaluere politikken. Nå gjør det nettopp det. Det som mangler, er egne ressurser og en fast plass i Stortingets budsjettbehandling.
+- **Det korteste skrittet videre er å bygge ut utvalget,** ikke å starte et nytt organ. Forslaget fra 2025 pekte den veien.
+- **Beregning av valgløfter er et større sprang.** Det krever en stab utvalget ikke har. Til gjengjeld har ingen partier bundet seg til et nei, så langt vi har funnet.
+
 ## Hva det kan bety for Norge
 
 Alt her er vår vurdering.
@@ -236,9 +277,10 @@ Det regnes mest på løfter med en sats, et volum eller et beløp: skatt, ytelse
 - **Canada:** budsjettkontorets [samlede liste over beregninger](https://www.pbo-dpb.ca/en/epc-estimates--estimations-cpe). Listen lastes fra en adresse vi ikke har tilgang til.
 - **Storbritannia:** Fra IFS har vi åpningsinnlegget og fire presentasjoner, ikke [resten av sidene om valget i 2024](https://ifs.org.uk/election-2024).
 - **New Zealand og New South Wales:** nettstedene til [New Zealands finansdepartement](https://www.treasury.govt.nz) og [budsjettkontoret i New South Wales](https://www.parliament.nsw.gov.au/pbo) avviser oss. De er derfor ikke med i sammenligningen.
+- **Norge:** [mandatet på utvalgets egen side](https://finanspolitikkutvalget.no/mandat/) og [departementets side om utvalget](https://www.regjeringen.no/no/dep/fin/org/styrer-rad-og-utvalg-oppnevnt-av-finansdepartementet2/radgivende-utvalg-for-finanspolitiske-analyser/id2577103/). Mandatet er gjengitt etter utvalgets presentasjoner og uttalelser.
 
 ## Kilder etter vekt
 
 - **Høy vekt:** lover, stortingsmeldinger, budsjettdokumenter og regelbøkene til organene som regner. PBO Australia 2025 og de irske svarene hører også hit.
-- **Middels vekt:** OECD 2023, som bygger på svar fra de involverte. Federaal Planbureau 2019 og PBO Canada 2019 og 2021, som vurderer egen virksomhet. Bolhuis 2018, en doktoravhandling. IFS 2024, et privat forskningsinstitutt. van Geest mfl. 2025, der lederen selv har ledet CPB. Teknologirådet 2014, som bygger på én workshop.
+- **Middels vekt:** OECD 2023, som bygger på svar fra de involverte. Federaal Planbureau 2019 og PBO Canada 2019 og 2021, som vurderer egen virksomhet. Bolhuis 2018, en doktoravhandling. IFS 2024, et privat forskningsinstitutt. van Geest mfl. 2025, der lederen selv har ledet CPB. Teknologirådet 2014, som bygger på én workshop. Holden 2026 og BI 2016, innlegg fra økonomer som selv har sittet i slike organer.
 - **Lav vekt:** ERR 2019 og 2026, nyhetssaker fra estisk allmennkringkasting. Søketreff er merket i teksten.
