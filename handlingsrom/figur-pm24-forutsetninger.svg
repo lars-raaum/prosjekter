@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 762" width="900" height="762" font-family="Inter, Arial, sans-serif">
+<rect width="900" height="762" fill="#fff"/>
+<text x="30.0" y="42.0" font-size="25" fill="#191919" text-anchor="start" font-weight="600">Bemanningen flytter hullet mest</text>
+<text x="30.0" y="72.0" font-size="17" fill="#666666" text-anchor="start" font-weight="400">Hullet i 2060 når én forutsetning endres. Prosent av fastlandsøkonomien.</text>
+<rect x="30" y="91" width="16" height="16" rx="3" fill="#f47230"/>
+<text x="54.0" y="104.0" font-size="16" fill="#666666" text-anchor="start" font-weight="400">Hullet blir større</text>
+<rect x="300" y="91" width="16" height="16" rx="3" fill="#257de0"/>
+<text x="324.0" y="104.0" font-size="16" fill="#666666" text-anchor="start" font-weight="400">Hullet blir mindre</text>
+<text x="588.4" y="144.0" font-size="16" fill="#191919" text-anchor="middle" font-weight="600">Meldingen: 6,2</text>
+<text x="380.0" y="180.0" font-size="16" fill="#191919" text-anchor="end" font-weight="400">Bemanningen vokser som i 1993–2020</text>
+<rect x="588.4" y="162" width="243.2" height="25" rx="3" fill="#f47230"><title>Bemanningen vokser som i 1993–2020: 13,8</title></rect>
+<text x="839.6" y="180.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">13,8</text>
+<text x="380.0" y="216.0" font-size="16" fill="#191919" text-anchor="end" font-weight="400">Bemanningen vokser som i 2010–2019*</text>
+<rect x="588.4" y="198" width="147.2" height="25" rx="3" fill="#f47230"><title>Bemanningen vokser som i 2010–2019: 10,8</title></rect>
+<text x="743.6" y="216.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">10,8</text>
+<text x="380.0" y="252.0" font-size="16" fill="#191919" text-anchor="end" font-weight="400">Fondet er 30 prosent mindre</text>
+<rect x="588.4" y="234" width="86.4" height="25" rx="3" fill="#f47230"><title>Fondet er 30 prosent mindre: 8,9</title></rect>
+<text x="682.8" y="252.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">8,9</text>
+<text x="380.0" y="288.0" font-size="16" fill="#191919" text-anchor="end" font-weight="400">Eldre blir ikke friskere</text>
+<rect x="588.4" y="270" width="73.6" height="25" rx="3" fill="#f47230"><title>Eldre blir ikke friskere: 8,5</title></rect>
+<text x="670.0" y="288.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">8,5</text>
+<text x="380.0" y="324.0" font-size="16" fill="#191919" text-anchor="end" font-weight="400">Eldre jobber ikke lenger*</text>
+<rect x="588.4" y="306" width="67.2" height="25" rx="3" fill="#f47230"><title>Eldre jobber ikke lenger: 8,3</title></rect>
+<text x="663.6" y="324.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">8,3</text>
+<text x="380.0" y="360.0" font-size="16" fill="#191919" text-anchor="end" font-weight="400">Høyere innvandring</text>
+<rect x="569.2" y="342" width="19.2" height="25" rx="3" fill="#257de0"><title>Høyere innvandring: 5,6</title></rect>
+<text x="561.2" y="360.0" font-size="16" fill="#191919" text-anchor="end" font-weight="600">5,6</text>
+<text x="380.0" y="396.0" font-size="16" fill="#191919" text-anchor="end" font-weight="400">Fondet er 10 prosent større*</text>
+<rect x="559.6" y="378" width="28.8" height="25" rx="3" fill="#257de0"><title>Fondet er 10 prosent større: 5,3</title></rect>
+<text x="551.6" y="396.0" font-size="16" fill="#191919" text-anchor="end" font-weight="600">5,3</text>
+<text x="380.0" y="432.0" font-size="16" fill="#191919" text-anchor="end" font-weight="400">Skatten holder følge med økonomien</text>
+<rect x="556.4" y="414" width="32.0" height="25" rx="3" fill="#257de0"><title>Skatten holder følge med økonomien: 5,2</title></rect>
+<text x="548.4" y="432.0" font-size="16" fill="#191919" text-anchor="end" font-weight="600">5,2</text>
+<text x="380.0" y="468.0" font-size="16" fill="#191919" text-anchor="end" font-weight="400">Ingen krisebuffer</text>
+<rect x="546.8" y="450" width="41.6" height="25" rx="3" fill="#257de0"><title>Ingen krisebuffer: 4,9</title></rect>
+<text x="538.8" y="468.0" font-size="16" fill="#191919" text-anchor="end" font-weight="600">4,9</text>
+<text x="380.0" y="504.0" font-size="16" fill="#191919" text-anchor="end" font-weight="400">Forsvaret holder andelen fra 2024</text>
+<rect x="546.8" y="486" width="41.6" height="25" rx="3" fill="#257de0"><title>Forsvaret holder andelen fra 2024: 4,9</title></rect>
+<text x="538.8" y="504.0" font-size="16" fill="#191919" text-anchor="end" font-weight="600">4,9</text>
+<text x="380.0" y="540.0" font-size="16" fill="#191919" text-anchor="end" font-weight="400">Innkjøp og investeringer følger bemanningen</text>
+<rect x="518.0" y="522" width="70.4" height="25" rx="3" fill="#257de0"><title>Innkjøp og investeringer følger bemanningen: 4,0</title></rect>
+<text x="510.0" y="540.0" font-size="16" fill="#191919" text-anchor="end" font-weight="600">4,0</text>
+<text x="380.0" y="576.0" font-size="16" fill="#191919" text-anchor="end" font-weight="400">Færre blir uføretrygdet</text>
+<rect x="518.0" y="558" width="70.4" height="25" rx="3" fill="#257de0"><title>Færre blir uføretrygdet: 4,0</title></rect>
+<text x="510.0" y="576.0" font-size="16" fill="#191919" text-anchor="end" font-weight="600">4,0</text>
+<text x="380.0" y="612.0" font-size="16" fill="#191919" text-anchor="end" font-weight="400">Bemanningen vokser ¼ prosent saktere</text>
+<rect x="518.0" y="594" width="70.4" height="25" rx="3" fill="#257de0"><title>Bemanningen vokser ¼ prosent saktere: 4,0</title></rect>
+<text x="510.0" y="612.0" font-size="16" fill="#191919" text-anchor="end" font-weight="600">4,0</text>
+<text x="380.0" y="648.0" font-size="16" fill="#191919" text-anchor="end" font-weight="400">Handlingsregelen er 3½ prosent*</text>
+<rect x="518.0" y="630" width="70.4" height="25" rx="3" fill="#257de0"><title>Handlingsregelen er 3½ prosent: 4,0</title></rect>
+<text x="510.0" y="648.0" font-size="16" fill="#191919" text-anchor="end" font-weight="600">4,0</text>
+<line x1="588.4" x2="588.4" y1="152" y2="666" stroke="#191919" stroke-width="2"/>
+<text x="30.0" y="694.0" font-size="14" fill="#666666" text-anchor="start" font-weight="400">* Vår beregning eller avlesning. Endringene overlapper og kan ikke legges sammen.</text>
+<text x="30.0" y="716.0" font-size="14" fill="#666666" text-anchor="start" font-weight="400">De andre bygger på meldingens egne tall, noen lagt til eller trukket fra 6,2.</text>
+<text x="30.0" y="738.0" font-size="14" fill="#666666" text-anchor="start" font-weight="400">Kilde: Finansdepartementet, Perspektivmeldingen 2024, kapittel 7.</text>
+</svg>

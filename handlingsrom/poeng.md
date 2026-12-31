@@ -88,7 +88,7 @@ Bemanningen per bruker i offentlige tjenester er forutsatt å vokse med 0,1 pros
 
 Meldingen kaller selv utviklingen «et markert brudd med utviklingen de siste 40 årene», i kapittelet om ulikhet ([Finansdepartementet 2024, PM 2024, s. 133](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=133)). Husholdningenes inntekter kan vokse med rundt 43 prosent per innbygger til 2060 uten økt skatt. Dekker skatten hullet på 6,2, blir det rundt 24. Skal velferden også vokse i gammel takt, blir det rundt 7 (vår beregning fra [Finansministeren 2024, svar på spørsmål 2558](https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qnid=95647)). Valget står altså mellom privat og felles velstand.
 
-**Forbehold:** 0,1 er en forutsetning, ikke et vedtak. Alternativene i meldingen er ulikt store, og ikke alle forutsetninger er prøvd. Hullet på 6,2 er senere justert til 5,8 ([Finansdepartementet 2026, NB 2027, s. 46](https://kudos.dfo.no/dokument/a2ec6469-27ca-4e9a-8be3-66620699936c/filer/a2ec646a-70ed-4fb2-a464-766929a981b2.pdf#page=46)). Tjenestene kan også bli bedre med mer effektiv drift.
+**Forbehold:** 0,1 er en forutsetning, ikke et vedtak. Alternativene i meldingen er ulikt store, og ikke alle forutsetninger er prøvd. Hullet på 6,2 er senere justert til 5,8 ([Finansdepartementet 2026, NB 2027, s. 46](https://kudos.dfo.no/dokument/a2ec6469-27ca-4e9a-8be3-66620699936c/filer/a2ec646a-70ed-4fb2-a464-766929a981b2.pdf#page=46)). Tjenestene kan også bli bedre med mer effektiv drift. Alle forutsetningene er vurdert i [pm24-forutsetninger.md](pm24-forutsetninger.md).
 
 ## 10. I 2014–2021 gikk en tredel av rommet til det oljepengene skulle brukes til
 
