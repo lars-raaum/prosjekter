@@ -85,7 +85,11 @@ Lite, ifølge meldingen ([Finansdepartementet 2024, PM 2024, s. 149](https://www
 
 Skatten øker med 4,5. Av dette går 4 til lønn og trygd. Hadde lønn og trygd stått stille, ville alt vært til overs. Da hadde offentlig ansatte og trygdede sakket akterut. At de følger med, er derfor både en regneforutsetning og et politisk valg (vår vurdering).
 
-**Høyere produktivitet i det offentlige er noe annet.** Da kan staten levere det samme med færre folk. Meldingens eksempel på effektivisering gir 3,2 prosentenheter mindre utgifter i 2060 ([Finansdepartementet 2024, PM 2024, s. 150](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=150)).
+**I det offentlige er spørsmålet hva gevinsten brukes til.** Meldingen regner allerede med at produktiviteten der øker 0,6 prosent i året ([Finansdepartementet 2024, PM 2024, s. 150](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=150)). Men alt går til bedre tjenester, og ingenting til å fylle hullet ([Finansdepartementet 2024, PM 2024, s. 150](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=150)).
+
+- **En mindre del er nok til å halvere hullet.** Brukes ¼ prosent i året til færre ansatte, innkjøp og investeringer, blir hullet 3,2 mindre i 2060 ([Finansdepartementet 2024, PM 2024, s. 150](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=150)).
+- **Arbeid betyr enda mer.** Meldingens sju grep for høyere sysselsetting gir til sammen 5,1, før overlapp mellom dem ([Finansdepartementet 2024, PM 2024, s. 147](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=147)).
+- **Tallet 0,6 er usikkert.** Det finnes ikke gode mål på hva det offentlige produserer ([Finansdepartementet 2024, PM 2024, s. 83](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=83)).
 
 To ting trekker hver sin vei:
 
