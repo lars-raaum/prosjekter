@@ -319,3 +319,28 @@ Hullet i 2060 går fra 5,8 ([Finansdepartementet 2026, NB 2027, s. 46](https://k
 **Sterkeste innvending:** Departementet skrev at anslaget skal være langsiktig og «ikke måtte justeres løpende» ([Finansdepartementet 2017, Meld. St. 26 (2016–2017), PDF-side 42](https://www.regjeringen.no/contentassets/114c28f5daba461e95ed0f2ec42ebb47/no/pdfs/stm201620170026000dddpdfs.pdf#page=42)). Og dyre aksjer kan bety at tillegget på 3 er for høyt. Sverdrup-modellen tar hensyn til prisingen og gir 3,5. Det er fortsatt over 3.
 
 *Vår vurdering:* Poengene styrker hverandre. Heves regelen til 3,5, kan bufferen beholdes, og uttaket i normale tider blir 3,2. Det er 112 mrd. mer i året enn i dag, og forsikringen står. Men dyre aksjer øker både faren for fall og verdien av en forsikring. Derfor bør de to tallene avgjøres hver for seg og åpent.
+
+## 14. Går velstandsvekst og sterkere velferd opp samtidig?
+
+**Lars' poeng:** Vanlige folk må få bedre råd, og velferden må følge med. Ellers kjøper noen seg bedre helse og omsorg, og det tapper fellesskapet for fagfolk. Da trengs flere i arbeid, færre nye uføre, høyere produktivitet i det offentlige og noe høyere skatt, eventuelt mer fra fondet.
+
+*Vår vurdering:* **Ja, det går opp. Men «noe høyere skatt» holder bare hvis resten lykkes, eller hvis velferden vokser saktere enn før.**
+
+**Meldingens hovedbane oppfyller ikke det andre kravet.** Standarden på tjenestene skal vokse saktere enn verdiskapingen per innbygger ([Finansdepartementet 2024, PM 2024, s. 141](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=141)). Meldingen skriver selv at omfordelingen gjennom velferdsstaten da «kan bli svekket over tid» ([Finansdepartementet 2024, PM 2024, s. 133](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=133)). Hullet på 6,2 er altså prisen før velferden følger velstanden.
+
+| Bemanning per bruker vokser med | Hull i 2060 | Igjen til skatt når grepene lykkes halvveis | Folks inntekter til 2060 | Det samme med 3,5 prosent uttak |
+|---|---|---|---|---|
+| 0,1 prosent i året (meldingen) | 6,2 | rundt 2 | +37 % | 0 og +43 % |
+| 0,4 prosent (som 2010–2019) | rundt 11 | rundt 7 | +25 % | 4 og +31 % |
+| 0,6 prosent (som 1993–2020) | 13,8 | rundt 10 | +17 % | 7–8 og +23 % |
+
+*Grovt overslag, vår beregning ([pakke.py](pakke.py), [data/pakke_2060.csv](data/pakke_2060.csv)). Hull og skatt er i prosent av fastlandsøkonomien. «Halvveis» er halvparten av meldingens grep for arbeid (5,1) ([Finansdepartementet 2024, PM 2024, s. 147](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=147)) og effektivisering (3,2) ([Finansdepartementet 2024, PM 2024, s. 150](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=150)). Hullet ved 0,4 er rett linje mellom de to andre. Inntektene er realinntekt per innbygger etter skatt, fra ([Finansministeren 2024, svar på spørsmål 2558](https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qnid=95647)).*
+
+- **Uføre er en del av arbeidsgrepene.** Færre nye uføre gir 2,2 av de 5,1 og er størst av dem ([Finansdepartementet 2024, PM 2024, s. 147](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=147)). De to kan ikke legges sammen.
+- **Produktiviteten kan bare brukes én gang.** Meldingen bruker alle 0,6 prosent på bedre tjenester ([Finansdepartementet 2024, PM 2024, s. 150](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=150)). Skal effektivisering også fylle hullet uten at velferden taper, må produktiviteten øke mer enn det.
+- **Folk er knappere enn penger.** Helse og omsorg trenger drøyt 180 000 flere ansatte fram til 2060. Hele økonomien får rundt 75 000 ([Finansdepartementet 2024, PM 2024, s. 14](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=14)). Det er med dagens innsats per bruker. Arbeid og produktivitet må derfor med, uansett skattenivå.
+- **Mer fra fondet** krever at det kaster av seg 3,5 prosent over tid. Gjør det ikke det, tærer vi på det (punkt 13).
+
+**Om todelingen:** Mekanismen har støtte. SSB-forskere skriver at private tilbud mest sannsynlig vokser hvis det offentlige holder igjen ([SSB 2023, Rapporter 2023/3, PDF-side 83](https://www.ssb.no/arbeid-og-lonn/sysselsetting/artikler/arbeidsinnsats-i-offentlig-helse-og-omsorg-fremskrivninger-og-historikk/_/attachment/inline/1be624e3-60a4-40d1-8cf3-431b4ef7d43c:acc9617f7d756c7410e2495cc77136f6cc310df6/RAPP2023-03.pdf#page=83)). Men den synes ikke i pengestrømmen ennå: Den private andelen av helseutgiftene falt fra 17,0 prosent i 2004 til 13,8 i 2023 ([SSB 2026, tabell 10812](https://www.ssb.no/statbank/table/10812)).
+
+**Sterkeste innvending:** Høyere skatt kan gjøre at folk jobber mindre, og da svekkes det viktigste grepet. Overslaget tar ikke hensyn til det. Det regner heller ikke med at arbeidsgrepene gir høyere inntekter, som trekker motsatt vei. Tallene er snitt og sier ikke hvem som får veksten. «Vanlige folk» avhenger av hvordan skatten utformes.
