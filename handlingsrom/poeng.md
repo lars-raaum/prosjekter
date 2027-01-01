@@ -1,10 +1,10 @@
-# Ti poeng om handlingsrommet
+# Elleve poeng om handlingsrommet
 
 ## Slik er dette laget
 
-- **Lars** ba om separate, faktabaserte poeng i stedet for én fortelling. **KI (Claude)** valgte ut og skrev poengene fra det kontrollerte materialet. Hovedpåstandene i poeng 6 og 7 er Lars sine, og KI har prøvd dem mot kildene.
+- **Lars** ba om separate, faktabaserte poeng i stedet for én fortelling. **KI (Claude)** valgte ut og skrev poengene fra det kontrollerte materialet. Hovedpåstandene i poeng 6 og 7 er Lars sine, og KI har prøvd dem mot kildene. Poeng 11 bygger på Lars sin påstand om at produktiviteten i det offentlige er nøkkelen.
 - Hvert poeng kan leses og brukes alene. Rekkefølgen i 1–9 er *vår vurdering* av hvor godt de står seg.
-- **Uavhengig faktasjekk (28. desember 2026):** En kontrollør (KI) som ikke hadde skrevet teksten, sjekket rundt 80 påstander mot kildene. 59 var bekreftet, 16 upresise, 1 feil og 4 ikke kontrollert. Feilen og de upresise er rettet. Den ene feilen gjaldt poeng 2, der 47 og 29 milliarder er rettet til 39 og 25. Rettelsene er ikke sjekket på nytt av kontrolløren, og poeng 6, 7 og 10 er skrevet etterpå og er ikke uavhengig kontrollert. Ikke kontrollert: tallene for skattelettelser i 2024–2026 i poeng 2 og deler av tallgrunnlaget for årsakene i poeng 1.
+- **Uavhengig faktasjekk (28. desember 2026):** En kontrollør (KI) som ikke hadde skrevet teksten, sjekket rundt 80 påstander mot kildene. 59 var bekreftet, 16 upresise, 1 feil og 4 ikke kontrollert. Feilen og de upresise er rettet. Den ene feilen gjaldt poeng 2, der 47 og 29 milliarder er rettet til 39 og 25. Rettelsene er ikke sjekket på nytt av kontrolløren, og poeng 6, 7, 10 og 11 er skrevet etterpå og er ikke uavhengig kontrollert. Ikke kontrollert: tallene for skattelettelser i 2024–2026 i poeng 2 og deler av tallgrunnlaget for årsakene i poeng 1.
 - «Rommet» er veksten per år i skatt og oljepenger når folketrygden er betalt. Der også utgifter til en eldre befolkning eller forsvar er trukket fra, står det.
 
 ## 1. De fem første meldingene undervurderte alle Oljefondet
@@ -110,11 +110,39 @@ Siden er regnestykket ikke oppdatert. Høyre har spurt til hvert statsbudsjett s
 
 **Forbehold:** Postene overlapper, for kommunenes kunnskap og samferdsel er med to steder. De kan derfor ikke summeres. Minst 20 prosent er ikke fordelt på formål. Formålene er vidt definert, og departementet har ikke vurdert om pengene faktisk ga vekst.
 
+## 11. En del av effektiviseringen i det offentlige kan halvere hullet. Meldingen bruker alt på bedre tjenester
+
+Meldingen fra 2024 regner med at produktiviteten i det offentlige øker 0,6 prosent i året ([Finansdepartementet 2024, PM 2024, s. 150](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=150)). Hele gevinsten går til høyere standard på tjenestene. Ingenting går til å fylle hullet i 2060 ([Finansdepartementet 2024, PM 2024, s. 150](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=150)). 2021-meldingen gjorde det samme, og skrev at den «i noen grad» kunne overvurdere ressursene som må til for å føre tjenestene videre ([Finansdepartementet 2021, PM 2021, s. 190](https://www.regjeringen.no/contentassets/91bdfca9231d45408e8107a703fee790/no/pdfs/stm202020210014000dddpdfs.pdf#page=190)).
+
+Settes ressursbruken ned med ¼ prosent i året, krymper hullet fra 6,2 til rundt 3 prosent av fastlandsøkonomien:
+
+| Hva som settes ned | Mindre hull i 2060 |
+|---|---|
+| Ansatte | 2,2 |
+| Innkjøp og investeringer | 1,0 |
+| **Til sammen** | **3,2** |
+
+*Prosentenheter av fastlandsøkonomien ([Finansdepartementet 2024, PM 2024, s. 150](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=150)).*
+
+Høyere produktivitet i privat sektor hjelper langt mindre. Skatteinntektene øker, men det gjør også lønningene i det offentlige og trygdene ([Finansdepartementet 2024, PM 2024, s. 149](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=149)).
+
+*Vår vurdering:* Det avgjørende er hva gevinsten brukes til. Den kan gi bedre tjenester, et mindre hull eller litt av begge. Det er et politisk valg, og det burde stått ved siden av hovedtallet.
+
+**Forbehold:**
+
+- **Arbeid betyr minst like mye.** Meldingens sju grep for høyere sysselsetting gir til sammen 5,1, noe mindre når de overlapper ([Finansdepartementet 2024, PM 2024, s. 147](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=147)).
+- **Det koster noe.** Tjenestene blir bedre i et lavere tempo enn i meldingens hovedbane, med mindre produktiviteten øker mer enn 0,6.
+- **Det er vanskelig å få til.** Historisk har gevinstene gått til bedre tjenester, ikke færre ansatte ([Finansdepartementet 2024, PM 2024, s. 104](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=104)).
+- **0,6 er en forutsetning.** Det finnes ikke gode mål på hva det offentlige produserer ([Finansdepartementet 2024, PM 2024, s. 83](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=83)). Kuttes det uten at produktiviteten øker, blir tjenestene dårligere.
+- **Meldingen er åpen om valget.** Både forutsetningen og regnestykket står i teksten.
+
+Mekanismen er forklart i [pm24-vekst-og-olje.md](pm24-vekst-og-olje.md).
+
 ## Holdt utenfor
 
 - **Meldingens makt over debatten** (Overton-vinduet, langtidsprogrammene, «enighetsmaskinen»): interessant, men mer tolkning enn fakta.
 - **At bommene har svekket politisk styring:** kan ikke vises med tallene.
-- **Skatt, arbeid og strømstøtte som egne poeng:** svakere eller mindre enn de ti.
+- **Skatt, arbeid og strømstøtte som egne poeng:** svakere eller mindre enn de elleve.
 - **Arbeiderpartiets skifte fra 2021 til 2025:** holder, men er en politisk sak for seg.
 
 Belegget står i [historie-ramateriale.md](historie-ramateriale.md) og [svar-notater.md](svar-notater.md). Fortellingen er lagt til side i [historie-utkast.md](historie-utkast.md).
