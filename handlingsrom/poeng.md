@@ -110,13 +110,13 @@ Siden er regnestykket ikke oppdatert. Høyre har spurt til hvert statsbudsjett s
 
 **Forbehold:** Postene overlapper, for kommunenes kunnskap og samferdsel er med to steder. De kan derfor ikke summeres. Minst 20 prosent er ikke fordelt på formål. Formålene er vidt definert, og departementet har ikke vurdert om pengene faktisk ga vekst.
 
-## 11. En del av effektiviseringen i det offentlige kan halvere hullet. Meldingen bruker alt på bedre tjenester
+## 11. En del av effektiviseringen i det offentlige kan halvere hullet. Meldingens hovedbane bruker alt på bedre tjenester
 
-Meldingen fra 2024 regner med at produktiviteten i det offentlige øker 0,6 prosent i året ([Finansdepartementet 2024, PM 2024, s. 150](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=150)). Hele gevinsten går til høyere standard på tjenestene. Ingenting går til å fylle hullet i 2060 ([Finansdepartementet 2024, PM 2024, s. 150](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=150)). 2021-meldingen gjorde det samme, og skrev at den «i noen grad» kunne overvurdere ressursene som må til for å føre tjenestene videre ([Finansdepartementet 2021, PM 2021, s. 190](https://www.regjeringen.no/contentassets/91bdfca9231d45408e8107a703fee790/no/pdfs/stm202020210014000dddpdfs.pdf#page=190)).
+Hovedbanen i meldingen fra 2024 regner med at produktiviteten i det offentlige øker 0,6 prosent i året ([Finansdepartementet 2024, PM 2024, s. 150](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=150)). Hele gevinsten går til høyere standard på tjenestene. Ingenting går til å fylle hullet i 2060 ([Finansdepartementet 2024, PM 2024, s. 150](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=150)). 2021-meldingen gjorde det samme, og skrev at den «i noen grad» kunne overvurdere ressursene som må til for å føre tjenestene videre ([Finansdepartementet 2021, PM 2021, s. 190](https://www.regjeringen.no/contentassets/91bdfca9231d45408e8107a703fee790/no/pdfs/stm202020210014000dddpdfs.pdf#page=190)).
 
-Settes ressursbruken ned med ¼ prosent i året, krymper hullet fra 6,2 til rundt 3 prosent av fastlandsøkonomien:
+Vokser ressursbruken ¼ prosentenhet mindre i året enn i hovedbanen, krymper hullet fra 6,2 til rundt 3 prosent av fastlandsøkonomien:
 
-| Hva som settes ned | Mindre hull i 2060 |
+| Hva som vokser mindre | Mindre hull i 2060 |
 |---|---|
 | Ansatte | 2,2 |
 | Innkjøp og investeringer | 1,0 |
@@ -126,49 +126,50 @@ Settes ressursbruken ned med ¼ prosent i året, krymper hullet fra 6,2 til rund
 
 Høyere produktivitet i privat sektor hjelper langt mindre. Skatteinntektene øker, men det gjør også lønningene i det offentlige og trygdene ([Finansdepartementet 2024, PM 2024, s. 149](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=149)).
 
-*Vår vurdering:* Det avgjørende er hva gevinsten brukes til. Den kan gi bedre tjenester, et mindre hull eller litt av begge. Det er et politisk valg, og det burde stått ved siden av hovedtallet.
+*Vår vurdering:* Det avgjørende er hva gevinsten brukes til. Den kan gi bedre tjenester, et mindre hull eller litt av begge. Det er et politisk valg.
 
 **Forbehold:**
 
 - **Arbeid betyr minst like mye.** Meldingens sju grep for høyere sysselsetting gir til sammen 5,1, noe mindre når de overlapper ([Finansdepartementet 2024, PM 2024, s. 147](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=147)).
-- **Det koster noe.** Tjenestene blir bedre i et lavere tempo enn i meldingens hovedbane, med mindre produktiviteten øker mer enn 0,6.
-- **Det er vanskelig å få til.** Historisk har gevinstene gått til bedre tjenester, ikke færre ansatte ([Finansdepartementet 2024, PM 2024, s. 104](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=104)).
+- **Det koster noe.** Hovedbanen øker bemanningen per bruker med bare 0,1 prosent i året. Med ¼ mindre blir den lavere enn i dag. Tjenestene blir bedre i et lavere tempo, med mindre produktiviteten øker mer enn 0,6.
+- **Det har ikke skjedd før.** Historisk har gevinstene gått til bedre tjenester, ikke lavere kostnader ([Finansdepartementet 2024, PM 2024, s. 105](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=105)).
 - **0,6 er en forutsetning.** Det finnes ikke gode mål på hva det offentlige produserer ([Finansdepartementet 2024, PM 2024, s. 83](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=83)). Kuttes det uten at produktiviteten øker, blir tjenestene dårligere.
-- **Meldingen er åpen om valget.** Både forutsetningen og regnestykket står i teksten.
+- **Meldingen er åpen om valget.** Forutsetningen og de 3,2 prosentenhetene står i sammendraget ([Finansdepartementet 2024, PM 2024, s. 14](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=14)) ([Finansdepartementet 2024, PM 2024, s. 18](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=18)). Der står det ikke at produktiviteten er satt til 0,6.
 
 Mekanismen er forklart i [pm24-vekst-og-olje.md](pm24-vekst-og-olje.md).
 
 ## 12. Nei til høyere skatt er også et velferdsvalg
 
-Folks realinntekt kan vokse med rundt 43 prosent per innbygger til 2060 hvis skattene ikke økes (vår beregning fra [Finansministeren 2024, svar på spørsmål 2558](https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qnid=95647)). Hvor mye bedre skal velferden bli imens?
+Folks realinntekt kan vokse med rundt 40 prosent per innbygger fra 2024 til 2060 hvis hullet dekkes uten høyere skatt (vår beregning fra [Finansministeren 2024, svar på spørsmål 2558](https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qnid=95647)). Hvor mye skal velferden vokse imens?
 
-Tenk deg at 100 ansatte i dag tar seg av en gruppe elever, pasienter og eldre. Hvor mange skal ta seg av en like stor gruppe i 2060?
+Tenk deg at 100 ansatte i dag gir en gruppe innbyggere skole, helse, omsorg og andre tjenester. Hvor mange skal det være for en like stor gruppe med samme alder i 2060?
 
 | Valg | Ansatte i 2060 | Det betyr |
 |---|---|---|
-| Som i 1993–2020 | 124 | Velferden bygges ut i samme takt som før |
-| Som i 2010–2019 | 115 | Velferden bygges ut, men roligere |
+| Som i 1993–2020 | 124 | Bemanningen øker i samme takt som før |
+| Som i 2010–2019 | 115 | Bemanningen øker, men roligere |
 | Perspektivmeldingen 2024 | 104 | «Et markert brudd» med de siste 40 årene ([Finansdepartementet 2024, PM 2024, s. 133](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=133)) |
 
-*Vår beregning fra veksten i bemanning per bruker ([Finansdepartementet 2024, PM 2024, s. 173](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=173)).*
+*Vår beregning. Kilden måler timeverk i det offentlige, justert for folketall og alder ([Finansdepartementet 2024, PM 2024, s. 173](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=173)).*
 
-Flere i arbeid og mer effektiv drift hjelper, men rekker ikke. Uten høyere skatt eller mer fra fondet har vi råd til:
+Flere i arbeid og mindre innkjøp hjelper, men rekker ikke til å bygge ut som før. Uten høyere skatt eller mer fra fondet er det penger til:
 
-- **rundt 99 ansatte** hvis meldingens grep for arbeid og effektivisering lykkes halvveis
-- **rundt 109** hvis de lykkes helt
+- **rundt 96 ansatte** hvis meldingens grep lykkes halvveis
+- **rundt 103** hvis de lykkes helt, omtrent som i meldingen
 
-*Grovt overslag, vår beregning ([pakke.py](pakke.py), [data/pakke_ansatte.csv](data/pakke_ansatte.csv)).*
+*Grovt overslag, vår beregning ([pakke.py](pakke.py), [data/pakke_ansatte.csv](data/pakke_ansatte.csv)). Grepene er flere i arbeid (5,1) ([Finansdepartementet 2024, PM 2024, s. 147](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=147)) og mindre vekst i innkjøp og investeringer (1,0) ([Finansdepartementet 2024, PM 2024, s. 150](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=150)). Å spare på ansatte er ikke med, for de pengene kan ikke også betale for flere ansatte.*
 
-Behovet forsvinner ikke om fellesskapet sier nei. Når folk blir rikere, ønsker de mer helse og omsorg ([Finansdepartementet 2024, PM 2024, s. 92](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=92)). SSB-forskere skriver at private tilbud mest sannsynlig vokser hvis det offentlige holder igjen ([SSB 2023, Rapporter 2023/3, PDF-side 83](https://www.ssb.no/arbeid-og-lonn/sysselsetting/artikler/arbeidsinnsats-i-offentlig-helse-og-omsorg-fremskrivninger-og-historikk/_/attachment/inline/1be624e3-60a4-40d1-8cf3-431b4ef7d43c:acc9617f7d756c7410e2495cc77136f6cc310df6/RAPP2023-03.pdf#page=83)). Da konkurrerer de om de samme fagfolkene.
+Behovet forsvinner ikke om fellesskapet sier nei. Når folk blir rikere, ønsker de mer helse og omsorg ([Finansdepartementet 2024, PM 2024, s. 92](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=92)). SSB-forskere skriver at private tilbud mest sannsynlig vokser hvis det offentlige tilbudet blir vesentlig mindre enn med dagens politikk ([SSB 2023, Rapporter 2023/3, PDF-side 83](https://www.ssb.no/arbeid-og-lonn/sysselsetting/artikler/arbeidsinnsats-i-offentlig-helse-og-omsorg-fremskrivninger-og-historikk/_/attachment/inline/1be624e3-60a4-40d1-8cf3-431b4ef7d43c:acc9617f7d756c7410e2495cc77136f6cc310df6/RAPP2023-03.pdf#page=83)).
 
-*Vår vurdering:* Valget står ikke mellom å betale og å slippe. Det står mellom å betale sammen og å betale hver for seg. Betaler vi sammen, vokser lommeboka litt saktere. Betaler vi hver for seg, avgjør lommeboka hvem som får hjelp.
+*Vår vurdering:* Mye av valget står mellom å betale sammen og å betale hver for seg. Betaler vi sammen, vokser lommeboka klart saktere: rundt 25 prosent i stedet for 40 hvis skatten dekker hele hullet på 6,2. Betaler vi hver for seg, betyr lommeboka mer for hvem som får hjelp, og private og offentlige tilbud konkurrerer om de samme fagfolkene.
 
 **Forbehold:**
 
-- **99 og 109 er usikre,** og 99 er usikrest. De bygger på en rett linje mellom meldingens to hull, 6,2 og 13,8, og på 3 prosent uttak fra fondet.
-- **Færre ansatte er ikke det samme som dårligere tjenester.** Meldingen regner også med 0,6 prosent høyere produktivitet i året. Da kan tjenestene bli bedre uten flere folk, men saktere enn før.
-- **Todelingen synes ikke i betalingen ennå.** Den private andelen av helseutgiftene falt fra 17,0 prosent i 2004 til 13,8 i 2023 ([SSB 2026, tabell 10812](https://www.ssb.no/statbank/table/10812)).
-- **Høyere skatt kan gjøre at folk jobber mindre.** Det er ikke regnet med.
+- **Det trengs folk, ikke bare penger.** Hovedbanen krever rundt 200 000 flere i det offentlige, mens hele økonomien får rundt 75 000 ([Finansdepartementet 2024, PM 2024, s. 103](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=103)). 115 og 124 krever enda flere.
+- **Færre ansatte er ikke det samme som dårligere tjenester.** Hovedbanen regner også med 0,6 prosent høyere produktivitet i året. Tjenestene kan bli bedre også med 96 ansatte, men saktere enn før.
+- **96 og 103 er usikre.** De bygger på en rett linje mellom meldingens to hull, 6,2 og 13,8, og på 3 prosent uttak fra fondet. Arbeidsgrepene overlapper, så 5,1 er trolig litt høyt. Hullet er senere justert til 5,8, som løfter tallene med rundt 1.
+- **Andelen husholdningene betaler av helseutgiftene, har ikke økt.** Den private andelen falt fra 17,0 prosent i 2004 til 13,8 i 2023 ([SSB 2026, tabell 10812](https://www.ssb.no/statbank/table/10812)).
+- **Høyere skatt på arbeid kan gjøre at folk jobber mindre** ([Finansdepartementet 2024, PM 2024, s. 116](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=116)). Det er ikke regnet med.
 
 Overslaget for skatt, fond og inntekt står i [svar-notater.md, punkt 14](svar-notater.md).
 
