@@ -1,10 +1,10 @@
-# Elleve poeng om handlingsrommet
+# Tolv poeng om handlingsrommet
 
 ## Slik er dette laget
 
-- **Lars** ba om separate, faktabaserte poeng i stedet for én fortelling. **KI (Claude)** valgte ut og skrev poengene fra det kontrollerte materialet. Hovedpåstandene i poeng 6 og 7 er Lars sine, og KI har prøvd dem mot kildene. Poeng 11 bygger på Lars sin påstand om at produktiviteten i det offentlige er nøkkelen.
+- **Lars** ba om separate, faktabaserte poeng i stedet for én fortelling. **KI (Claude)** valgte ut og skrev poengene fra det kontrollerte materialet. Hovedpåstandene i poeng 6 og 7 er Lars sine, og KI har prøvd dem mot kildene. Poeng 11 bygger på Lars sin påstand om at produktiviteten i det offentlige er nøkkelen. Poeng 12 bygger på Lars sitt premiss om at folk må få bedre råd og velferden følge med.
 - Hvert poeng kan leses og brukes alene. Rekkefølgen i 1–9 er *vår vurdering* av hvor godt de står seg.
-- **Uavhengig faktasjekk (28. desember 2026):** En kontrollør (KI) som ikke hadde skrevet teksten, sjekket rundt 80 påstander mot kildene. 59 var bekreftet, 16 upresise, 1 feil og 4 ikke kontrollert. Feilen og de upresise er rettet. Den ene feilen gjaldt poeng 2, der 47 og 29 milliarder er rettet til 39 og 25. Rettelsene er ikke sjekket på nytt av kontrolløren, og poeng 6, 7, 10 og 11 er skrevet etterpå og er ikke uavhengig kontrollert. Ikke kontrollert: tallene for skattelettelser i 2024–2026 i poeng 2 og deler av tallgrunnlaget for årsakene i poeng 1.
+- **Uavhengig faktasjekk (28. desember 2026):** En kontrollør (KI) som ikke hadde skrevet teksten, sjekket rundt 80 påstander mot kildene. 59 var bekreftet, 16 upresise, 1 feil og 4 ikke kontrollert. Feilen og de upresise er rettet. Den ene feilen gjaldt poeng 2, der 47 og 29 milliarder er rettet til 39 og 25. Rettelsene er ikke sjekket på nytt av kontrolløren, og poeng 6, 7, 10, 11 og 12 er skrevet etterpå og er ikke uavhengig kontrollert. Ikke kontrollert: tallene for skattelettelser i 2024–2026 i poeng 2 og deler av tallgrunnlaget for årsakene i poeng 1.
 - «Rommet» er veksten per år i skatt og oljepenger når folketrygden er betalt. Der også utgifter til en eldre befolkning eller forsvar er trukket fra, står det.
 
 ## 1. De fem første meldingene undervurderte alle Oljefondet
@@ -138,11 +138,45 @@ Høyere produktivitet i privat sektor hjelper langt mindre. Skatteinntektene øk
 
 Mekanismen er forklart i [pm24-vekst-og-olje.md](pm24-vekst-og-olje.md).
 
+## 12. Nei til høyere skatt er også et velferdsvalg
+
+Folks realinntekt kan vokse med rundt 43 prosent per innbygger til 2060 hvis skattene ikke økes (vår beregning fra [Finansministeren 2024, svar på spørsmål 2558](https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qnid=95647)). Hvor mye bedre skal velferden bli imens?
+
+Tenk deg at 100 ansatte i dag tar seg av en gruppe elever, pasienter og eldre. Hvor mange skal ta seg av en like stor gruppe i 2060?
+
+| Valg | Ansatte i 2060 | Det betyr |
+|---|---|---|
+| Som i 1993–2020 | 124 | Velferden bygges ut i samme takt som før |
+| Som i 2010–2019 | 115 | Velferden bygges ut, men roligere |
+| Perspektivmeldingen 2024 | 104 | «Et markert brudd» med de siste 40 årene ([Finansdepartementet 2024, PM 2024, s. 133](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=133)) |
+
+*Vår beregning fra veksten i bemanning per bruker ([Finansdepartementet 2024, PM 2024, s. 173](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=173)).*
+
+Flere i arbeid og mer effektiv drift hjelper, men rekker ikke. Uten høyere skatt eller mer fra fondet har vi råd til:
+
+- **rundt 99 ansatte** hvis meldingens grep for arbeid og effektivisering lykkes halvveis
+- **rundt 109** hvis de lykkes helt
+
+*Grovt overslag, vår beregning ([pakke.py](pakke.py), [data/pakke_ansatte.csv](data/pakke_ansatte.csv)).*
+
+Behovet forsvinner ikke om fellesskapet sier nei. Når folk blir rikere, ønsker de mer helse og omsorg ([Finansdepartementet 2024, PM 2024, s. 92](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=92)). SSB-forskere skriver at private tilbud mest sannsynlig vokser hvis det offentlige holder igjen ([SSB 2023, Rapporter 2023/3, PDF-side 83](https://www.ssb.no/arbeid-og-lonn/sysselsetting/artikler/arbeidsinnsats-i-offentlig-helse-og-omsorg-fremskrivninger-og-historikk/_/attachment/inline/1be624e3-60a4-40d1-8cf3-431b4ef7d43c:acc9617f7d756c7410e2495cc77136f6cc310df6/RAPP2023-03.pdf#page=83)). Da konkurrerer de om de samme fagfolkene.
+
+*Vår vurdering:* Valget står ikke mellom å betale og å slippe. Det står mellom å betale sammen og å betale hver for seg. Betaler vi sammen, vokser lommeboka litt saktere. Betaler vi hver for seg, avgjør lommeboka hvem som får hjelp.
+
+**Forbehold:**
+
+- **99 og 109 er usikre,** og 99 er usikrest. De bygger på en rett linje mellom meldingens to hull, 6,2 og 13,8, og på 3 prosent uttak fra fondet.
+- **Færre ansatte er ikke det samme som dårligere tjenester.** Meldingen regner også med 0,6 prosent høyere produktivitet i året. Da kan tjenestene bli bedre uten flere folk, men saktere enn før.
+- **Todelingen synes ikke i betalingen ennå.** Den private andelen av helseutgiftene falt fra 17,0 prosent i 2004 til 13,8 i 2023 ([SSB 2026, tabell 10812](https://www.ssb.no/statbank/table/10812)).
+- **Høyere skatt kan gjøre at folk jobber mindre.** Det er ikke regnet med.
+
+Overslaget for skatt, fond og inntekt står i [svar-notater.md, punkt 14](svar-notater.md).
+
 ## Holdt utenfor
 
 - **Meldingens makt over debatten** (Overton-vinduet, langtidsprogrammene, «enighetsmaskinen»): interessant, men mer tolkning enn fakta.
 - **At bommene har svekket politisk styring:** kan ikke vises med tallene.
-- **Skatt, arbeid og strømstøtte som egne poeng:** svakere eller mindre enn de elleve.
+- **Arbeid og strømstøtte som egne poeng:** svakere eller mindre enn de tolv.
 - **Arbeiderpartiets skifte fra 2021 til 2025:** holder, men er en politisk sak for seg.
 
 Belegget står i [historie-ramateriale.md](historie-ramateriale.md) og [svar-notater.md](svar-notater.md). Fortellingen er lagt til side i [historie-utkast.md](historie-utkast.md).

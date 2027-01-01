@@ -16,3 +16,13 @@ with open('data/pakke_2060.csv', 'w') as f:
                 rest = max(0, hull(s) - andel * (ARBEID + EFFEKT) - fond)
                 r = [s, round(hull(s), 1), andel, uttak, round(rest, 1), round(vekst(rest), 2), round(((1 + vekst(rest) / 100) ** 36 - 1) * 100)]
                 w.writerow(r); print(*r)
+
+# Hvor mange ansatte har vi råd til i 2060 per 100 i dag, for like mange brukere? Rett linje også under 0,1 prosent.
+ansatte = lambda s: round(100 * (1 + s / 100) ** 36)
+takt = lambda h: 0.1 + (h - HULL[0.1]) * 0.5 / (HULL[0.6] - HULL[0.1])  # bemanningstakten som gir et hull på h
+with open('data/pakke_ansatte.csv', 'w') as f:
+    w = csv.writer(f, lineterminator='\n')
+    w.writerow(['tilfelle', 'vekst_i_bemanning_per_bruker', 'ansatte_2060'])
+    for navn, s in (('Som 1993-2020', 0.6), ('Som 2010-2019', 0.4), ('Perspektivmeldingen 2024', 0.1),
+                    ('Rad til uten skatt og fond, grepene lykkes halvveis', takt((ARBEID + EFFEKT) / 2)), ('Rad til uten skatt og fond, grepene lykkes helt', takt(ARBEID + EFFEKT))):
+        w.writerow([navn, round(s, 2), ansatte(s)]); print(navn, round(s, 2), ansatte(s))
