@@ -1,0 +1,9 @@
+kilde,omrade,periode,snitt_lav,snitt_hoy,2024_2030,2030_2040,2040_2050,2050_2060,grunnlag
+Perspektivmeldingen 2024,Norge,2024-2060,0.7,0.7,,,,,PM 2024 tabell 5.1 s. 100
+Perspektivmeldingen 2021,Norge,2020-2060,1.1,1.1,,,,,PM 2024 tabell 5.1 s. 100
+OECD 2025 uten oppgang,OECD-landene,2024-2060,0.6,0.6,,,,,Employment Outlook 2025 PDF-side 15; produktiviteten vokser som 2006-2019
+EU-kommisjonen 2026,Norge,2026-2060,1.0,1.0,1.1,0.8,1.0,1.1,vår beregning fra data/eu_2026_vekst_grunnlag.csv (BNP PDF-side 70; folketall PDF-side 179)
+EU-kommisjonen 2026,EU,2026-2060,1.2,1.2,1.2,1.2,1.1,1.3,som over (folketall PDF-side 181)
+OECD 2025,Norge,2024-2060,1.1,1.3,0.7–0.8,1.1–1.3,1.2–1.4,1.2–1.4,Economic Outlook 117 langsiktige scenarier; seks scenarier; vår beregning
+OECD 2025,EU,2024-2060,1.3,1.4,1.3–1.4,1.4–1.5,1.2–1.3,1.2–1.5,som over
+OECD 2025,OECD-landene,2024-2060,1.3,1.5,1.3–1.4,1.4–1.6,1.2–1.4,1.2–1.4,som over
