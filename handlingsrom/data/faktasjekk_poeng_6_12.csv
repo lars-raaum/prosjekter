@@ -1,0 +1,120 @@
+poeng,pastand,kilde_og_side,farge,avvik,merknad
+6,Overskrift: Historien gir liten støtte til krisebufferen,NB 2027 PDF-s. 179; Arbeidsnotat 2025/2 PDF-s. 14 og 21,gul,logikk,"Tallene stemmer, men departementet skriver at perioden ikke kan teste bufferen: tilførsel og svak krone har hindret fondsfall. Historien er mer «ikke en prøve» enn «liten støtte»."
+6,Regelen er 3 prosent,"NB 2027, PDF-s. 42",grønn,,«anslått til 3 pst.»
+6,"Departementet sikter mot 2,7 i normale tider","NB 2024, PDF-s. 59 (bedre: 61)",grønn,,"s. 59: «om lag 2,7 pst. i normale tider». Ordet «sikte mot» står på PDF-s. 61."
+6,Forskjellen er 67 milliarder i året med dagens fond,"22 400 mrd. (NB 2027, PDF-s. 179) × 0,3 %",grønn,,"67,2"
+6,Bufferen skal hindre at vi bruker for mye over tid,Arbeidsnotat 2025/2 PDF-s. 17–18; NB 2027 PDF-s. 42,grønn,,
+6,Vi har ikke brukt for mye over tid,"data/utfall.csv; NB 2027, PDF-s. 179",grønn,,Gjelder prosentsnittet. Snittet ble holdt nede av at fondet vokste raskt med tilførsel og svakere krone.
+6,"Uttaket var i snitt 3,5 prosent i 2001–2017","data/utfall.csv; NB 2027, PDF-s. 179",grønn,,"3,49 (2002–2017: 3,47)"
+6,Regelen var 4 prosent i 2001–2017,"PM 2017, PDF-s. 212",grønn,,«Siden 2001 … 4 pst.» 2001-budsjettet var vedtatt før regelen kom; uten betydning for snittet.
+6,"Uttaket var i snitt 2,8 prosent i 2018–2025, da regelen var 3","data/utfall.csv; NB 2027, PDF-s. 179",grønn,,"2,82. To av årene (2024–2025) var med buffer; 2018–2023 alene gir 2,90."
+6,Pandemien er med,"data/utfall.csv; NB 2027, PDF-s. 179",grønn,,"2020: 3,57; 2021: 3,13"
+6,Slettebø er SSB-økonom og skriver på egne vegne,"Slettebø 2025, byline og note 1",grønn,,"Seniorrådgiver i SSB. «Synspunktene i denne kommentaren er mine, ikke Statistisk sentralbyrås.»"
+6,Sitat: «Det har ikke vært noe merforbruk av fondsmidler over tid»,"Slettebø 2025, innledningen",grønn,,"Ordrett, men kuttet midt i setningen: «…, verken før eller etter bufferen ble innført.» Oppgir 3,5 og 2,9 (2018–2023) fra samme tallkilde, altså ikke uavhengig bekreftelse."
+6,Samfunnsøkonomen nr. 5 2025,samfunnsokonomen.no,grønn,,"«Utgave 5, 2025», publisert 26.11.2025"
+6,Forsikringen er ikke prøvd ennå,Arbeidsnotat 2025/2 PDF-s. 14 og 21,grønn,,s. 21: «Derfor har vi til nå ikke opplevd å måtte redusere bruken av fondsmidler som følge av fall i fondsverdien.»
+6,Fondet tapte 24 prosent av kjøpekraften i 2008,"NBIM årsrapport 2008, PDF-s. 28; data/realavkastning.csv",grønn,,"«Annual net real return −24.38», i valutakurv"
+6,Fondet vokste likevel i kroner i 2008,"NB 2027, PDF-s. 179; data/nbim_fondet.csv",grønn,,"2 018,5 til 2 279,6 mrd."
+6,Olje- og gassinntekter på 20 prosent av fondet i 2008,"NB 2010, PDF-s. 222",grønn,,"Netto 407,5 mrd. = 20,2 % (brutto 415,9 = 20,6 %)"
+6,Innbetaling og svakere krone dekket tapet i 2008,data/nbim_fondet.csv,grønn,,"Avkastning −633, innskudd +384, krone +506 mrd."
+6,I 2025 var innbetalingen bare 3 prosent,"NB 2027, PDF-s. 177; data/fondsstrommer.csv",gul,tall,"3,4 % er kontantstrømmen før uttaket. Etter overføringen til budsjettet (480,2) er det 183,8 mrd. = 0,9 %. Med netto finanstransaksjoner på 139,6 mrd.: 1,6 %, som NBIMs tall. I 2008 var brutto og netto nesten like."
+6,Sitat: politikken har ikke måttet tilpasse seg «et stort fondsfall»,Arbeidsnotat 2025/2 PDF-s. 14,grønn,,«ikke har måttet tilpasse seg et stort fondsfall»
+6,Bufferen er ikke regnet ut som en forsikring,Arbeidsnotat 2025/2 PDF-s. 17–18,grønn,,Den er satt så uttaket over 15 år i snitt treffer 3 %. Men fall i fondet inngår som ett av tre forhold.
+6,Bare rundt en tredel av bufferen skyldes at det er vanskelig å kutte når fondet faller,Arbeidsnotat 2025/2 PDF-s. 19; NB 2024 PDF-s. 60,grønn,,"«gjenstående buffer, 0,2 pst.» NB 2024 viser 0,1 + 0,1 + 0,1. Andelen er avrundet og avhenger av rekkefølgen."
+6,"Bufferen dekker et fall på 10 prosent: 2,7 kroner er 3 prosent av 90",egen beregning,grønn,,Riktig når hele bufferen brukes opp og ikke bygges opp igjen.
+6,"Ved fall på 20 prosent må uttaket ned 67 mrd. med buffer, mot 134 uten",egen beregning,gul,premiss,"604,8−537,6 = 67,2 og 672,0−537,6 = 134,4. Gjelder bare hvis uttaket går til 3 % etter fallet. Holdes 2,7 % også da, må det ned 121. Forutsetningen står ikke i teksten, og kuttet tas over flere år."
+6,"Uttaket var over regelen i 2002–2005, 2020 og 2021","data/utfall.csv; NB 2027, PDF-s. 179",grønn,,"4,8; 5,5; 4,6; 4,2; 3,6; 3,1"
+7,"Overskrift: Metoden som satte handlingsregelen ned, ville nå satt den opp","Meld. St. 26 (2016–2017), PDF-s. 42–43; egen beregning",gul,overskrift sier mer enn belegget,"Laveste rente gir 3,2–3,3. I 2017 ble 2,85 avrundet til «om lag 3». Metoden sa også at anslaget ikke skal følge markedsprisene. Alle dagens rentetall er uåpnede."
+7,I 2017 la departementet sammen ventet obligasjonsavkastning og et tillegg for aksjer,"Meld. St. 26 (2016–2017), PDF-s. 42",grønn,,
+7,"2017: obligasjoner 0,5–1,0","Meld. St. 26 (2016–2017), PDF-s. 42 og 43",grønn,,Tabell 3.2. Inkluderer termin- og kredittpremie.
+7,"2017 og nå: tillegg for aksjer 3, 70 prosent av fondet","Meld. St. 26 (2016–2017), PDF-s. 43",gul,upresis tabell,"Tallene er riktige, men raden kan leses som at 3 skal legges til. Det er 0,7 × 3 = 2,1 som legges til."
+7,2017: fondet rundt 3,"Meld. St. 26 (2016–2017), PDF-s. 43",grønn,,«om lag 3 pst.» med 70 % aksjer
+7,"Nå: fondet 3,3–4,4, sammenlignet med «rundt 3»",egen beregning,gul,skjev sammenligning,"2,1+1,2 = 3,3 og 2,1+2,34 = 4,44. Samme regning for 2017 gir 2,6–3,1. Nedre tall blir 3,2 hvis renten er 1,1. Inndata er uåpnet."
+7,"Nå: laveste obligasjonstall er 1,2, realrenten som følger av den amerikanske sentralbankens anslag",St. Louis Fed 2026,ikke åpnet,"stengt kilde, trolig feil tall","Nettstedet er sperret i sesjonen. Søketreff gjengir artikkelen: 3,1 % minus 2 % = «about 1.1%». Er også en kort styringsrente, ikke obligasjonsavkastning for fondets indeks."
+7,"Nå: høyeste obligasjonstall er 2,3, markedsrentene",svar-notater.md punkt 13; avkastning.py,ikke åpnet,bare intern henvisning,"Regningen stemmer (2,34), men inndata (USA 2,87) er fra søketreff, landvektene er egne, og 0,3 er kredittpåslag. Ingen ekstern kilde i teksten."
+7,Regelen ble satt ned fordi rentene var lave og ventet å bli værende det,"Meld. St. 26 (2016–2017), PDF-s. 42",gul,feil henvisning,"Innholdet er riktig, men s. 42 gjelder obligasjonsanslaget og nevner ikke regelen. Rett kilde: PM 2017, PDF-s. 212, og NOU 2022: 12, PDF-s. 211."
+7,"Realrentene har siden steget kraftig, i flere land med opp mot 3 prosentenheter fra bunnen","Ekspertrådet 2026, s. 30",grønn,,«I flere markeder har økningen vært opp mot og til og med mer enn 3 prosentenheter»
+7,"I departementets modell fra 2025 er obligasjonene satt til 0,8 prosent",Arbeidsnotat 2025/2 PDF-s. 29,grønn,,"Tallet er justert inn for at summen skal bli 3, «i tråd med anslagene». Det er ikke en ny vurdering av rentene. Den lenkede PDF-en er merket «UTKAST»."
+7,3 prosent står i budsjettet for 2027,"NB 2027, PDF-s. 42",grønn,,
+7,Et halvt prosentpoeng er 112 milliarder i året,"22 400 × 0,5 %",grønn,,"112,0"
+7,Departementet skrev i 2017 at anslaget ikke skal justeres løpende etter markedet,"Meld. St. 26 (2016–2017), PDF-s. 42",grønn,,«ikke måtte justeres løpende for å ta hensyn til varierende markedspriser over en konjunktursyklus»; gjelder obligasjonsanslaget
+7,"Aksjene er dyre, og tillegget kan være lavere enn 3",ingen kilde i teksten,gul,uten kilde,"Egen kode gir et tillegg på 1,7 med uåpnede inndata. Da gir 2017-oppskriften 3,5, ikke 4,4."
+7,"Sverdrup-utvalgets modell tar hensyn til prisingen og gir omtrent 3,5","NOU 2022: 12, PDF-s. 155 og 279–280; avkastning.py",gul,inndata ikke kontrollert,"Regnet på nytt: 3,52 (spenn 3,22–3,96). Modellene stemmer med vedlegg 5, men dagens inndata er uåpnet. Lenke til NOU-en mangler."
+10,Overskrift: En tredel av rommet gikk til det oljepengene skulle brukes til,"NB 2021, PDF-s. 57",gul,definisjon og utelatt sammenligning,"33 % stemmer for rommet før folketrygd. Etter folketrygd, som er definisjonen ellers i notatet, er det rundt 44 %. Kilden sier også at andelen var høyere enn i 2006–2013, og det er utelatt."
+10,"I 2001 ville Stortinget at pengene skulle gå til infrastruktur, kunnskap og vekstfremmende skattelettelser","NB 2021, PDF-s. 57",grønn,,«hovedprioriteringen fra 2001». Andrehåndskilde for 2001.
+10,Høsten 2020 stilte Arbeiderpartiet åtte budsjettspørsmål om rommet i 2014–2021,"regjeringen.no, svar 1167–1174",ikke åpnet,stengt kilde,"Cloudflare-sperre. data/budsjettsporsmal.csv har åtte spørsmål (1167–1174), datert 19.10.2020."
+10,"Rommet var om lag 280 mrd. til sammen, 35 i året, før folketrygden er trukket fra","regjeringen.no, svar 1167",ikke åpnet,stengt kilde,"CSV-en gjengir samme tall i 2021-priser, uten pandemiutgifter i 2020. 280/8 = 35."
+10,Folketrygden 25 %,"NB 2021, PDF-s. 57",grønn,,«om lag 25 pst.»
+10,Folketrygden 70 mrd.,egen beregning,grønn,,"0,25 × 280. Bygger på 280, som ikke er åpnet."
+10,Kommunene 21 %,"NB 2021, PDF-s. 57",grønn,,«Rundt 21 pst.»
+10,Kommunene 60 mrd.,egen beregning,gul,tall,"0,21 × 280 = 58,8, altså 59. 60 krever om lag 21,4 %."
+10,"Kunnskap 11,6 %, 32 mrd.","NB 2021, PDF-s. 57",grønn,,"32,5"
+10,"Samferdsel 11,5 %, 32 mrd.","NB 2021, PDF-s. 57",grønn,,"32,2"
+10,Skattelettelser 10 %,"NB 2021, PDF-s. 57",gul,upresis,"Kilden sier «vel 10 pst.» 29,5/280 = 10,5 %."
+10,"Skattelettelser 29,5 mrd.","regjeringen.no, svar 1173",ikke åpnet,stengt kilde,"CSV-en gjengir «om lag 29,5 mrd. 2021-kr»."
+10,"Kunnskap, samferdsel og skattelettelser tok rundt 33 prosent","NB 2021, PDF-s. 57",grønn,,"33,1–33,6"
+10,"Kommunene fikk 21 prosent, mot 38 i 2006–2013","regjeringen.no, svar 1169",ikke åpnet,stengt kilde,21 % er bekreftet i NB 2021. 38 står bare i CSV-en («vel 38 pst.»).
+10,Siden er regnestykket ikke oppdatert,"NB 2022, PDF-s. 62 og 64",rød,feil,"Det ble oppdatert høsten 2021 for 2014–2022: folketrygden 26 %, kommunene 17 %, kunnskap i underkant av 12 %, samferdsel om lag 11 %, skatt vel 10 %. Neste setning i teksten viser selv til denne beregningen."
+10,Høyre har spurt til hvert statsbudsjett siden,regjeringen.no,ikke åpnet,stengt kilde,CSV-en har H-spørsmål til budsjettene 2022–2027. Lenken dekker bare 2027.
+10,"Departementet viser til beregningen fra høsten 2021, senest for 2027","regjeringen.no, svar 13 (2027)",ikke åpnet,stengt kilde,CSV-en gjengir «I Nasjonalbudsjettet 2022 ble det lagt frem beregninger …».
+10,Ukraina-støtten har tatt rundt 29 prosent av rommet i 2023–2026,"data/utfall.csv; NB 2027, tabell 3.7",grønn,,"57,1/198,6 = 28,8 %. Bevilgningene stemmer med tabellen. 2026 er anslag, og det bør stå."
+10,Folketrygden har tatt 21 prosent i 2023–2026,"data/utfall.csv; Gul bok 2027, PDF-s. 66",gul,henvisning,"21,1 % med 1,9 % årlig realvekst fra Gul bok 2027, tabell 4.2. Veksttallet er snitt for 2021–2026 og står ikke i utfall.csv. SSB-serien i samme fil, prisjustert, gir 51 mrd. alt for 2023–2025, over 25 %."
+10,Skattelettelser har tatt omtrent null i 2023–2026,data/utfall.csv; svar 13 (2027) slik CSV-en gjengir det,gul,tall,"−0,3 % med utfall.csv, som for 2025 bruker regjeringens forslag fullt innfaset (17,5; NB 2025). Svar 13, som teksten selv viser til, har +20,6, +0,5, −9,8 og −1,1: netto skatteøkning på rundt 10 mrd., eller −5 %. Svaret året før (+32,5, −4,6, −18,1, 0) gir også rundt +10. Avviket kan skyldes ulik regnemåte og er ikke avklart."
+10,"Postene overlapper, for kommunenes kunnskap og samferdsel er med to steder","NB 2021, PDF-s. 57",grønn,,«medregnet satsinger på kunnskap og samferdsel i kommunal regi»
+10,De kan derfor ikke summeres,logikk,gul,selvmotsigelse,"Teksten summerer selv kunnskap, samferdsel og skatt til 33. Det er lov; bare kommuneraden overlapper med de to første."
+10,Minst 20 prosent er ikke fordelt på formål,"NB 2021, PDF-s. 57",grønn,,"100 − 25 − 21 − 33,6 = 20,4; mer når overlappet trekkes ut"
+10,"Formålene er vidt definert, og departementet har ikke vurdert om pengene ga vekst","NB 2021, PDF-s. 59",grønn,henvisning mangler,"«bredt definert i beregningene, uten at den vekstfremmende virkningen av de enkelte tiltakene er vurdert»"
+11,Overskrift: en del av effektiviseringen kan halvere hullet,"PM 2024, PDF-s. 150 (tab. 7.4), 143",grønn,"3,2/6,2 = 52 %; 0,25 av 0,6 = 42 %","Forutsetter uendret produktivitet på 0,6 (s. 150: «i stedet tas ut ved lavere sysselsetting»)."
+11,Overskrift: Meldingen bruker alt på bedre tjenester,"PM 2024, PDF-s. 150, 14, 18, 105, 173",gul,Gjelder bare referanseforløpet,"Meldingen viser selv et forløp der gevinsten brukes til færre ansatte og mindre hull (s. 14, 18, 105, 150). Skriv «i hovedbanen»."
+11,"Produktiviteten i det offentlige øker 0,6 prosent i året","PM 2024, PDF-s. 150, 83",grønn,,"«en årlig produktivitetsvekst i offentlig forvaltning på 0,6 pst.»"
+11,Hele gevinsten går til høyere standard,"PM 2024, PDF-s. 150, 173",grønn,,s. 173: «all produktivitetsvekst i offentlig sektor antas i modellen å tas ut i økt standard».
+11,Ingenting går til å fylle hullet i 2060,"PM 2024, PDF-s. 150",grønn,,«fremfor å frigjøre ressurser til andre formål eller til å redusere inndekningsbehovet». Gjelder referanseforløpet.
+11,2021-meldingen gjorde det samme,"PM 2021, PDF-s. 190, jf. 204",grønn,,s. 190 støtter. Nyanse: s. 204 sier at ½ pst. produktivitetsvekst «hentes allerede ut igjennom ABE-reformen» i staten.
+11,Sitat: «i noen grad» overvurdere ressursene,"PM 2021, PDF-s. 190",grønn,,"Ordrett riktig. Står under demografiforløpet, men er formulert om «fremskrivingene»."
+11,Settes ressursbruken ned med ¼ prosent i året,"PM 2024, PDF-s. 150, 105",gul,"0,25 er målt mot referanseforløpet, ikke mot dagens nivå",s. 150: «redusere veksten i offentlig sysselsetting som antatt over»; s. 105: helse og omsorg øker fortsatt med rundt 135 000. Leses lett som absolutt nedgang.
+11,"Hullet krymper fra 6,2 til rundt 3","PM 2024, PDF-s. 143, 150",grønn,"6,2 − 3,2 = 3,0",Regnet på nytt.
+11,"Tabell: ansatte 2,2","PM 2024, PDF-s. 150, tab. 7.4",grønn,,"«Redusert offentlig sysselsetting −2,2»."
+11,"Tabell: innkjøp og investeringer 1,0","PM 2024, PDF-s. 150, tab. 7.4",grønn,,
+11,"Tabell: til sammen 3,2","PM 2024, PDF-s. 150, tab. 7.4; 146; 18",grønn,,
+11,Høyere produktivitet i privat sektor hjelper langt mindre,"PM 2024, PDF-s. 149",grønn,,«begrenset betydning for offentlige finanser».
+11,"Skatteinntektene øker, men det gjør også lønningene i det offentlige og trygdene","PM 2024, PDF-s. 149",grønn,,«motsvares dermed langt på vei av høyere vekst i offentlige utgifter». Kjøp av varer og tjenester blir likevel relativt billigere.
+11,Vurdering: Det avgjørende er hva gevinsten brukes til; et politisk valg,"PM 2024, PDF-s. 149–150",grønn,,Vurdering. Følger av tallene.
+11,Vurdering: det burde stått ved siden av hovedtallet,"PM 2024, PDF-s. 18 (fig. 1.12), jf. 14",rød,"3,2 står på samme side som 6,2 i sammendraget","s. 18 har «6,2 prosent i 2060» i teksten og figur 1.12 med «Mer effektiv offentlig forvaltning −3,2», med fotnote om 0,25 pst. s. 14 sier at gevinsten går til standard «fremfor færre ansatte». Bare tallet 0,6 mangler."
+11,"Sju grep for høyere sysselsetting gir til sammen 5,1","PM 2024, PDF-s. 147, tab. 7.3",grønn,,"Sju rader. Sum −5,1."
+11,Noe mindre når de overlapper,"PM 2024, PDF-s. 147 (fotn. 2), 149 (fotn. 15)",grønn,,«trolig er noe lavere enn summen».
+11,Arbeid betyr minst like mye,"PM 2024, PDF-s. 147, 150",grønn,"5,1 mot 3,2","Forsiktig formulert; arbeid betyr mer. Grepene forutsetter måloppnåelse, kostnad er ikke regnet med."
+11,"Det koster noe: saktere bedring med mindre produktiviteten øker mer enn 0,6","PM 2024, PDF-s. 150, jf. 14, 105, 173",gul,Kildeløs og ufullstendig,"Riktig etter s. 150. Men s. 14 og 105 beskriver alternativet som høyere produktivitet, der tilbudet i referanseforløpet opprettholdes. Og 0,25 er større enn hovedbanens 0,1: bemanningen per bruker faller til rundt 95 per 100 i dag."
+11,"Historisk har gevinstene gått til bedre tjenester, ikke færre ansatte","PM 2024, PDF-s. 104; tydeligst 105",grønn,,"s. 105: «ført til høyere standard på tjenestene, og ikke til lavere kostnader»."
+11,Det er vanskelig å få til,"PM 2024, PDF-s. 104–105",gul,"Slutning, ikke i kilden","At det ikke har skjedd før, viser ikke at det er vanskelig. Skriv «Det har ikke skjedd før»."
+11,"0,6 er en forutsetning; det finnes ikke gode mål på produksjonen","PM 2024, PDF-s. 83",grønn,,"«siden det ikke finnes gode mål på størrelsen på produksjonen, og den er forutsatt å være 0,6 pst.»"
+11,"Kuttes det uten at produktiviteten øker, blir tjenestene dårligere",Logikk,grønn,,Følger av regnestykket. Ingen kilde oppgitt.
+11,Meldingen er åpen om valget; forutsetning og regnestykke står i teksten,"PM 2024, PDF-s. 14, 18, 105, 150",grønn,,Men da står forbeholdet i strid med «burde stått ved siden av hovedtallet».
+11,Mekanismen er forklart i pm24-vekst-og-olje.md,Repo,grønn,,Filen finnes og omtaler temaet (linje 88). Ikke brukt som fasit.
+12,Overskrift: Nei til høyere skatt er også et velferdsvalg,"Vurdering; PM 2024, PDF-s. 133, 144",grønn,,Vurdering. Omprioritering er en tredje vei (s. 144).
+12,Realinntekten kan vokse rundt 43 prosent per innbygger til 2060 hvis skattene ikke økes,Svar 2558,gul,"Gjelder fra 2024 og «nær 1,0»","1,010^36 = 43,1 %; 0,95 gir 40,5 %. Fra 2027: 39–40 %. Svaret: gapet «må i så fall dekkes inn på andre måter, som også kan påvirke» inntekten. Hullet på 6,2 er altså ikke dekket i tallet."
+12,"Hvor mange ansatte skal ta seg av elever, pasienter og eldre (ramme for tabellen)","PM 2024, PDF-s. 155 (fotnote), 173",gul,"Timeverk i hele offentlig forvaltning, ikke ansatte hos tre brukergrupper","s. 173: «timeverksbruk i offentlig forvaltning utover demografiske drivere». s. 155: «Omfatter kun sivil tjenesteyting». Administrasjon, politi mv. er med."
+12,Som i 1993–2020: 124,"PM 2024, PDF-s. 173, 144, jf. 155",grønn,"1,006^36 = 124,0","Boks 7.4 (s. 155) kaller samme 0,6 snittet for 2010–2020. Meldingen er ikke samstemt om perioden."
+12,Velferden bygges ut i samme takt som før (124),"PM 2024, PDF-s. 141, 144, 173",gul,"Måler innsats, ikke velferd","Med 0,6 i produktivitet gir 124 ansatte tjenester på rundt 154, hovedbanens 104 gir rundt 129."
+12,Som i 2010–2019: 115,"PM 2024, PDF-s. 173",grønn,"1,004^36 = 115,5","Regnet på nytt (115,46)."
+12,Perspektivmeldingen 2024: 104,"PM 2024, PDF-s. 173, 155",grønn,"1,001^36 = 103,7",
+12,Sitat: «Et markert brudd» med de siste 40 årene,"PM 2024, PDF-s. 133",grønn,,"«vil være et markert brudd med utviklingen de siste 40 årene». Stor E er eneste avvik. Raden sier ikke at også hovedbanen har økt standard (s. 141: 3,5 prosentenheter)."
+12,"Kilde for tabellen: veksten i bemanning per bruker, s. 173","PM 2024, PDF-s. 173",gul,"Kilden sier timeverk, ikke bemanning",«Per bruker» er forenkling av «utover demografiske drivere».
+12,"Flere i arbeid og mer effektiv drift hjelper, men rekker ikke","PM 2024, PDF-s. 147, 150, 143",gul,"Motsies av egne tall: 8,3 > 6,2","Lykkes grepene helt, dekker de hele hullet i hovedbanen. De rekker ikke til 115 eller 124. Målet må stå i setningen."
+12,Råd til rundt 99 ansatte hvis grepene lykkes halvveis,"pakke.py; PM 2024, PDF-s. 143, 144, 147, 150",rød,"Rundt 95–96, ikke 99","Regnestykket er gjengitt riktig (98,8), men 3,2 inneholder 2,2 fra å ha færre ansatte, og brukes så til å ansette. Dobbelttelling. 99 gjelder bare som «tjenester tilsvarende», med produktivitet over 0,6."
+12,Råd til rundt 109 ansatte hvis grepene lykkes helt,"pakke.py; PM 2024, PDF-s. 143, 144, 147, 150",rød,"Rundt 101–103, ikke 109","Regnestykket gir 108,9. Uten dobbelttelling: 5,1 gir 101,0; 5,1 + 1,0 gir 103,4. Det er på eller under meldingens 104, ikke over."
+12,"Når folk blir rikere, ønsker de mer helse og omsorg","PM 2024, PDF-s. 92–93",grønn,Setningen slutter på s. 93,"«ønsker relativt sett mer av slike tjenester etter hvert som velstandsnivået stiger». Kilden nevner utdanning, helse og andre områder, kaller det «en tendens»."
+12,SSB-forskere: private tilbud vokser mest sannsynlig hvis det offentlige holder igjen,"SSB Rapporter 2023/3, PDF-s. 83",gul,Kilden sier «vesentlig»,"«Hvis det offentlige velger å redusere sitt HO-tilbud vesentlig sammenlignet med videreføring av politikken hittil, vil vekst i private tilbud mest sannsynlig kompensere for dette bortfallet.» En vurdering i drøftingen, ikke et funn."
+12,Da konkurrerer de om de samme fagfolkene,Ingen kilde,gul,Ubelagt,"Rimelig, men står ikke på SSB s. 83. Merk som vår vurdering."
+12,Vurdering: valget står mellom å betale sammen og hver for seg,"PM 2024, PDF-s. 144; SSB s. 83",gul,Falsk todeling,SSB støtter at private betalinger «vil komme i stedet for de skattene». Men PM s. 144 nevner omprioritering og flere i arbeid. Noe etterspørsel faller også bort.
+12,"Betaler vi sammen, vokser lommeboka litt saktere",Svar 2558,rød,"Ikke «litt»: fra 43 til 24–26 % (hull 6,2) og rundt 7 % (hull 13,8)","Svaret: nær 1,0 uten skatt, «i overkant av 0,6» med skatt for 6,2, og «i underkant av 0,2» med skatt for 13,8. Egen fil pakke_2060.csv gir 17 % for 0,6-banen med halve grep."
+12,"Betaler vi hver for seg, avgjør lommeboka hvem som får hjelp",Vurdering,gul,For absolutt,"Det offentlige tilbudet består også i hovedbanen, med økt standard. Skriv «i større grad»."
+12,"99 og 109 er usikre, og 99 er usikrest",pakke.py,gul,Forbeholdet dekker ikke hovedfeilen,"Riktig at 99 ligger utenfor spennet 0,1–0,6. Men overlapp i 5,1 og dobbelttellingen nevnes ikke."
+12,"Rett linje mellom hullene 6,2 og 13,8","PM 2024, PDF-s. 143, 144, 155",grønn,,"Linje i nivå i stedet for i takt gir 98,2 og 109,3. Linjen er ikke problemet."
+12,3 prosent uttak fra fondet,"PM 2024, PDF-s. 143 (fotn. 2), 173",grønn,,"Bufferen på 0,3 prosent ligger i de 3."
+12,Færre ansatte er ikke det samme som dårligere tjenester,"Logikk; PM 2024, PDF-s. 105",grønn,,s. 105: «bedre tjenester med samme antall sysselsatte».
+12,"0,6 prosent produktivitet gjør at tjenestene kan bli bedre uten flere folk, men saktere enn før","PM 2024, PDF-s. 150, 173",gul,Gevinsten er alt delvis brukt,"Effektiviseringsgrepet tar 0,25 av de 0,6. Igjen til bedre tjenester er 0,35 når grepet lykkes helt, og 0,475 halvveis."
+12,"Den private andelen av helseutgiftene falt fra 17,0 i 2004 til 13,8 i 2023",SSB tabell 10812,grønn,"16,98 og 13,77","Alt utenom offentlig forvaltning. Siste år i tabellen er 2023, oppdatert 30.4.2026."
+12,Todelingen synes ikke i betalingen ennå,SSB tabell 10812,gul,Andelen måler ikke todeling,"Tallet er mest egenbetalinger (13,64). Egenandeler er med, og rask offentlig vekst kan skjule privat vekst. Flatt siden 2019: 14,3, 14,0, 14,1, 14,3, 13,8."
+12,Høyere skatt kan gjøre at folk jobber mindre,"PM 2024, PDF-s. 116, 86",grønn,,s. 116: «høy skatt på arbeid gjøre det mindre attraktivt å jobbe». Kilden mangler i teksten.
+12,Det er ikke regnet med,pakke.py,grønn,,"Riktig. Men 99 og 109 er uten skatteøkning, så forbeholdet gjelder inntektstallene i notatet, ikke dem."
+12,"Overslaget for skatt, fond og inntekt står i svar-notater.md, punkt 14",Repo,grønn,,Punkt 14 finnes og viser overslaget. Ikke brukt som fasit.

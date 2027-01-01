@@ -307,7 +307,7 @@ Hullet i 2060 går fra 5,8 ([Finansdepartementet 2026, NB 2027, s. 46](https://k
 | Forventning til obligasjoner | Prosent | Fondet |
 |---|---|---|
 | Departementet i 2017, midten | 0,75 | 2,85 |
-| Langsiktig realrente ut fra anslagene til USAs sentralbank ([St. Louis Fed 2026](https://www.stlouisfed.org/on-the-economy/2026/may/comparing-fomc-estimate-r-star-alternative-estimates)) | 1,2 | 3,3 |
+| Langsiktig realrente ut fra anslagene til USAs sentralbank ([St. Louis Fed 2026](https://www.stlouisfed.org/on-the-economy/2026/may/comparing-fomc-estimate-r-star-alternative-estimates)) | 1,1 | 3,2 |
 | Dagens tiårsrenter i flere land (punkt 10) | 2,3 | 4,4 |
 | Dagens tretti års realrente i USA ([Crowdfunded Wealth 2026](https://www.crowdfundedwealth.com/articles/tips-yields-december-2026-real-yield-curve-5-10-30-year-auctions)) | 3,2 | 5,3 |
 
