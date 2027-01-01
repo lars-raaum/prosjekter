@@ -70,7 +70,22 @@ EU-tallene er vår beregning: veksten i BNP minus veksten i folketallet ([EU-kom
 
 ### Hva betyr veksten for hullet?
 
-Lite, ifølge meldingen ([Finansdepartementet 2024, PM 2024, s. 149](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=149)). Lønninger og trygder følger veksten, så utgiftene øker omtrent like mye som skattene.
+Lite, ifølge meldingen ([Finansdepartementet 2024, PM 2024, s. 149](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=149)). Skatteinntektene øker: lønn, overskudd, utbytte og forbruk vokser. Men utgiftene øker omtrent like mye. Lønningene i privat sektor setter normen for lønningene i det offentlige ([Finansdepartementet 2024, PM 2024, s. 101](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=101)), og trygdene følger i stor grad med ([Finansdepartementet 2024, PM 2024, s. 149](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=149)).
+
+**Et konstruert eksempel:** Privat produktivitet og lønninger øker 10 prosent, og alle skatter vokser i takt.
+
+| Økonomien før = 100 | Før | Etter |
+|---|---|---|
+| Økonomien | 100 | 110 |
+| Skatt | 45 | 49,5 |
+| Fra Oljefondet | 5 | 5 |
+| Lønn og trygd | 40 | 44 |
+| Kjøp fra private | 10 | 10 |
+| **Til overs** | **0** | **0,5** |
+
+Skatten øker med 4,5. Av dette går 4 til lønn og trygd. Hadde lønn og trygd stått stille, ville alt vært til overs. Da hadde offentlig ansatte og trygdede sakket akterut. At de følger med, er derfor både en regneforutsetning og et politisk valg (vår vurdering).
+
+**Høyere produktivitet i det offentlige er noe annet.** Da kan staten levere det samme med færre folk. Meldingens eksempel på effektivisering gir 3,2 prosentenheter mindre utgifter i 2060 ([Finansdepartementet 2024, PM 2024, s. 150](https://www.regjeringen.no/contentassets/7400c9d08a5543b8912fbf700f3344fd/no/pdfs/stm202320240031000dddpdfs.pdf#page=150)).
 
 To ting trekker hver sin vei:
 
